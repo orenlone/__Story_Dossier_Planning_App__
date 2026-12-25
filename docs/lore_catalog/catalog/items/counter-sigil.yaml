@@ -1,0 +1,82 @@
+schema_version: 2
+id: item.severed-valleys.counter-sigil
+record_type: item
+title: "Counter-Sigil"
+aliases: []
+status: canon
+visibility: gm-only
+summary: "Magister Vey's obsidian tablet for reversing the Fire Elemental's binding in 1B-v1 (B04) so the furious elemental can be unleashed against the corrupt upstairs guards during the upper-room heist."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- "Counter-Sigil"
+- "Vey's Dungeon"
+- "Vey's Fortress"
+tags:
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.aurel-vey
+- npc.severed-valleys.veys-captive-fire-elemental
+- map.severed-valleys.1b-v1
+- map.severed-valleys.1c-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1b-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+- source_path: catalog/maps/1c-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1b-v1.yaml
+  - catalog/maps/1c-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator-approved Vey's Fortress lore rulings and map records
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reconciled with operator ruling (2026-11-10) on the Fire Elemental upper-room heist mechanics in 1B-v1.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Recovering or using this item is conditional on meeting Magister Vey in 1C-v1."
+item:
+  identity:
+    item_kind: "Obsidian tablet"
+    unique: true
+    rarity_or_significance: Source-described signature item
+    creator_ids:
+    - npc.severed-valleys.aurel-vey
+  ownership:
+    current_owner_ids:
+    - npc.severed-valleys.aurel-vey
+    current_location_ids:
+    - location.severed-valleys.veys-dungeon
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: "Inscribed by Magister Vey out of regret after he kidnapped and mistreated the Fire Elemental for power."
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: "Inscribed with inverted Agromantic equations. Using the tablet at the B04 boiler crucible in 1B-v1 releases the angry Fire Elemental, which does not blow a hole in the roof but slaughters many of the corrupt upstairs guards, enabling the party to rob the upper room."
+  adventure_functions:
+  - "Conditional release mechanism connecting Vey's bargain in 1C-v1 to the Fire Elemental and upper-room heist in 1B-v1."

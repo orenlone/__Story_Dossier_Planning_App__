@@ -1,0 +1,29 @@
+id: 117
+name: Reject live cover placement too close to spawns, actors, or objectives
+technicalName: Placement Clearance Guard for Live Cover Editing
+tier: B
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/117-placement-clearance-guard-for-live-cover-editing.md
+overlapsWith:
+- 116
+- 118
+overlapGuide: 'Local spatial safety check during live map editing; pair with #118 global path-connectivity
+  validation so cover edits neither crush actors nor wall off objectives.'
+description: Protects board edges and spawn cells and enforces radial/cell clearance around relays, turrets,
+  and living enemies before accepting a player-placed rock or cover edit.
+howToUse: Run clearance checks before mutating any tile during live build/cover phases, returning an informative
+  rejection notice when blocked.
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/briarwatch/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- briarwatch

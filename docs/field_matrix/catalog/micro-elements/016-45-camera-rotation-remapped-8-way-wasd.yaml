@@ -1,0 +1,31 @@
+id: 16
+name: Rotate a map while keeping directions intuitive
+technicalName: 45° Camera Rotation & Remapped 8-Way WASD
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/016-45-camera-rotation-remapped-8-way-wasd.md
+aliases:
+- 45 degree camera
+- screen-aligned controls
+description: 'Rotates the camera smoothly in 45° increments, auto-remaps WASD directions, and refreshes
+  vision. Pattern: canvas.stage.rotation + vision sync.'
+howToUse: Enable 45° camera. WASD remains aligned to the screen while the map, walls, player and vision
+  direction rotate.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (016-45-camera-rotation-remapped-8-way-wasd.md)
+  workspacePath: catalog/elements/016-45-camera-rotation-remapped-8-way-wasd.md
+  entryPoints: []
+chimera: []
+demos:
+- hollow-gate

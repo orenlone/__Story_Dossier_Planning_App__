@@ -1,0 +1,29 @@
+id: 83
+name: Stamp high-contrast room and wing labels onto the battlemap
+technicalName: Diegetic On-Map Room & Wing Labels
+tier: B
+domain: vtt-presentation
+track: foundry-pattern
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/083-diegetic-on-map-room-wing-labels.md
+overlapsWith:
+- 7
+- 108
+overlapGuide: 'Data-driven world typography stored inside #108 area manifests and drawn on #7 map layers.'
+description: High-contrast stenciled world-space room labels (`WEST GALLERY`, `ARCHIVE`, `VAULT`, `SERVICE
+  PASSAGE`, `STAGING ROOM`) driven by each area's manifest and scaled proportionally to `tileSize`, anchoring
+  spatial orientation in both Follow Cam and zoomed-out views.
+howToUse: Store `{ text, gx, gy }` in each area manifest and render them directly on the map canvas with
+  crisp rounded stroke outlines (`ctx.lineJoin = "round"`).
+code:
+- label: 2.0 reference (render.ts)
+  workspacePath: src/games/gilded-lock/render.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

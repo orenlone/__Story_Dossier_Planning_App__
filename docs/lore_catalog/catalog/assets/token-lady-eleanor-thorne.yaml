@@ -1,0 +1,74 @@
+schema_version: 2
+id: asset.severed-valleys.token-lady-eleanor-thorne
+record_type: asset
+title: Token — Lady Eleanor Thorne
+aliases:
+- 5N_004_Lady_Eleanor.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Lady Eleanor Thorne. Visual
+  evidence: An older light-skinned human woman with black hair, a dark mourning gown,
+  severe jewelry, and composed grief.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Lady Eleanor Thorne
+- graphic token
+- five-nights-of-horror
+- Lady Eleanor Thorne
+- 5N_004_Lady_Eleanor.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- five-nights-of-horror
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.lady-eleanor
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/5N_004_Lady_Eleanor.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 5N_004_Lady_Eleanor.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/5N_004_Lady_Eleanor.png
+  media_type: image/png
+  sha256: 50134ff97cc2f27d55a958ee588f637b80942e3bf224fd8ff0d838b721f0da1a
+  byte_size: 2138388
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.lady-eleanor
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

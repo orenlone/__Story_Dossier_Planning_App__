@@ -1,0 +1,88 @@
+schema_version: 2
+id: npc.severed-valleys.tobin-rell
+record_type: npc
+title: "Tobin Rell"
+aliases:
+- "Tobin Rell"
+status: canon
+visibility: gm-only
+summary: "Swift halfling post runner carrying sealed wax dispatches and letters between Eagle's Nest and the alpine waystations."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.talon-outpost
+area_ids: []
+keywords:
+- "Tobin Rell"
+- "talon-outpost"
+- "Lightfoot Halfling"
+tags:
+- npc
+- talon-outpost
+- unrendered-token
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.talon-outpost
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/1/NPCs Project/SET_1_AND_OUTPOST_MASTER_NPC_ROSTER.md
+  ingestion_batch_id: ingest-20261111-set-1-and-outpost-roster
+  locator: Tobin Rell
+  evidence_kind: direct
+  notes: Master NPC Workspace & Production Roster.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/1/NPCs Project/SET_1_AND_OUTPOST_MASTER_NPC_ROSTER.md
+  ingestion_batch_ids:
+  - ingest-20261111-set-1-and-outpost-roster
+  creator: ''
+  source: Operator-approved Set 1 & Talon Outpost master roster
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical NPC record for Tobin Rell and marked token as unrendered per operator instruction.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Token status: UNRENDERED (registered filename: SV_175_Tobin_Rell.png; queued on Priority_Token_Render_Schedule.txt)."
+identity:
+  pronouns: "he/him"
+  ancestry_or_species: "Lightfoot Halfling"
+  species_id: null
+  occupation: "Regional message courier"
+  narrative_roles:
+  - "Regional message courier"
+  distinguishing_features:
+  - "Nimble halfling in a weatherproof oiled cape, leather dispatch satchel bearing municipal wax seals, sturdy trail boots."
+continuity:
+  current_status: alive
+  home_location_id: location.severed-valleys.talon-outpost
+  current_location_id: location.severed-valleys.talon-outpost
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: "Active in talon-outpost."
+knowledge:
+  public_facts:
+  - "Known in talon-outpost as Regional message courier."
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: "Hurried, excitable, runs on strong black tea, fiercely protective of his courier mail-pouch."
+  motivations: []
+  voice_notes: "Grounded modern dark fantasy dialogue without faux-Victorian jargon."
+  appearance: "Nimble halfling in a weatherproof oiled cape, leather dispatch satchel bearing municipal wax seals, sturdy trail boots."
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: "Uses WotC SRD 5.1 Commoner (CR 0) statblock. Token status: UNRENDERED (target filename: SV_175_Tobin_Rell.png)."
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

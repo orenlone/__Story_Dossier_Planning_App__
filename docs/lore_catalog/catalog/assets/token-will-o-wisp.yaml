@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-will-o-wisp
+record_type: asset
+title: Token — False Lantern Wisp
+aliases:
+- SRD_010_Will_O_Wisp.png
+status: canon
+visibility: internal
+summary: Graphic token depicting a deceptive marsh wisp mimicking a lantern light.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — False Lantern Wisp
+- graphic token
+- universal-bestiary
+tags:
+- asset
+- token
+- universal-bestiary
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.false-lantern-wisp
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SRD_010_Will_O_Wisp.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SRD_010_Will_O_Wisp.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SRD_010_Will_O_Wisp.png
+  media_type: image/png
+  sha256: 59adaf1c757b8157637310f61c66d8ba23d2f28acfef35a18ca59eea7400d36b
+  byte_size: 1449838
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.false-lantern-wisp
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

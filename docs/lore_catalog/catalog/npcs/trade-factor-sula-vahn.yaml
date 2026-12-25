@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.trade-factor-sula-vahn
+record_type: npc
+title: Trade-Factor Sula Vahn
+aliases:
+- Trade-Factor Sula Vahn
+status: canon
+visibility: internal
+summary: 'Trade-Factor Sula Vahn — Master of the Fortress business front, former friend of Vey turned corrupt Syndicate ally. in Map 1B-v1, Room B01 (Trade Office & Counting House Salon).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Trade-Factor Sula Vahn
+- SV_179_Trade_Factor_Sula_Vahn.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-trade-factor-sula-vahn
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-trade-factor-sula-vahn
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Trade-Factor Sula Vahn
+  lineage: 'Human Woman (she/her), imposing alpine matriarch'
+  occupation: 'Master of the Fortress business front, former friend of Vey turned corrupt Syndicate ally.'
+  location: 'Map 1B-v1, Room B01 (Trade Office & Counting House Salon)'
+appearance:
+  visual_description: 'Master of the Fortress business front, former friend of Vey turned corrupt Syndicate ally. (Human Woman (she/her), imposing alpine matriarch). Depicted in token SV_179_Trade_Factor_Sula_Vahn.png.'
+personality:
+  traits: 'Authoritative, ruthless, cultured, utterly unapologetic about exploiting the mountain passes for profit. Smells of cloves and expensive imported tobacco.'
+background:
+  history: 'Fifty years ago, Ansel Vey granted her family permission to run an alpine trading house from his upper rooms while he pursued his planar studies below. Over decades, as Vey receded into hermit isolation, Sula expanded the operation into an extortionate monopoly, allied with the Syndicate, and began plumbing the lower vaults for ancient star-iron.'
+voice:
+  model_id: '95ae31e706194f69b2d77610d3f86ee0'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

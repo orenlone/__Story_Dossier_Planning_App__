@@ -1,0 +1,124 @@
+schema_version: 2
+id: npc.severed-valleys.high-priestess-zara
+record_type: npc
+title: High Priestess Zara
+aliases: []
+status: canon
+visibility: gm-only
+summary: Zara leads the Parish of the Dawn as Oakhaven's healer, sanctuary keeper,
+  and independent moral voice before the Council.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- High Priestess Zara
+- high priestess
+- leader of the Parish of the Dawn
+- Human
+- SV_039_High_Priestess_Zara_Parish_Of_The_Dawn.png
+- Blackwood Basin Volume 1
+tags:
+- npc
+- group-oakhaven-governance-and-parish
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-high-priestess-zara
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: High Priestess Zara
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: leader of the Parish of the Dawn
+  narrative_roles:
+  - high priestess
+  - leader of the Parish of the Dawn
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A light-brown-skinned human woman with long dark hair, white-and-gold vestments,
+    a sunburst circlet, and golden celestial markings.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.parish-of-the-dawn
+  relationship_ids:
+  - relationship.severed-valleys.zara-and-parish-team
+  event_ids: []
+  chronology_notes: Zara leads the Parish of the Dawn as Oakhaven's healer, sanctuary
+    keeper, and independent moral voice before the Council.
+knowledge:
+  public_facts:
+  - Her wards keep the Parish threshold clear of ordinary Shroud fog, and her clinic
+    serves any lineage or faction.
+  gm_only_facts:
+  - 'Zara leads the Parish of the Dawn as Oakhaven''s healer, sanctuary keeper, and
+    independent moral voice before the Council. Dawn Threshold: create a 20-foot zone
+    that suppresses fear, possession, and magical darkness.'
+  secrets:
+  - She knows the Parish foundation stones were removed from the Reliquary after the
+    Shattering.
+presentation:
+  personality: Gracious, politically astute, and unwilling to confuse mercy with passivity.
+  motivations:
+  - Fulfill the obligations of leader of the Parish of the Dawn without sacrificing
+    Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Warm public cadence; in private, asks direct questions and waits for
+    complete answers.
+  appearance: A light-brown-skinned human woman with long dark hair, white-and-gold
+    vestments, a sunburst circlet, and golden celestial markings.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Human. Class/archetype: Cleric (Light Domain). CR 7; AC 18;
+    HP 104; speed 30 ft.; PB +3. STR 14, DEX 12, CON 16, INT 14, WIS 19, CHA 17. Saves:
+    Wis +7, Cha +6. Skills: Insight +7, Medicine +7, Religion +5. Traits: Spellcasting
+    (9th-level cleric); Channel Divinity (2/rest); Aura of Resolve. Actions: Multiattack
+    or spell; mace +5 (1d6+2 plus 1d8 radiant); spell save DC 15. Signature feature:
+    Dawn Threshold: create a 20-foot zone that suppresses fear, possession, and magical
+    darkness. Languages: Common plus one language appropriate to family or profession.
+    Token source: SV_039_High_Priestess_Zara_Parish_Of_The_Dawn.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

@@ -1,0 +1,34 @@
+id: 80
+name: Define multi-level progressions with a unified LevelSpec schema
+technicalName: Unified LevelSpec Schema
+tier: B
+domain: game-flow
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/080-unified-levelspec-schema.md
+overlapsWith:
+- 79
+- 108
+overlapGuide: '#80 defines multi-level progression parameters, whereas #108 defines per-room spatial manifests
+  (map, walls, guards, portals) inside a multi-room level.'
+description: Consistent, extensible schema shared across games (`id`, `title`, `goalType`, `targetCount`,
+  `scoreThreshold`, `doomSeconds`, `pauseLeadText`, `modifiers[]`) so agents define multi-level progressions
+  without custom boilerplate per game.
+howToUse: Declare levels as pure data arrays matching `LevelSpec` and feed the active spec into `sim.init`.
+code:
+- label: 2.0 reference (types.ts)
+  workspacePath: src/core/types.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock
+- briarwatch
+- hollow-gate
+- reedwater
+- relay-siege
+- signal-runner

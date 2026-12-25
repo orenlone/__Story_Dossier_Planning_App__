@@ -1,0 +1,84 @@
+schema_version: 2
+id: asset.severed-valleys.token-malik-vance
+record_type: asset
+title: Token — Malik Vance
+aliases:
+- SV_014_DFA_Field_Archaeologist_Malik.png
+- 13b_DFA_Field_Archaeologist_Malik.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Malik Vance. Visual evidence:
+  A Black human man with close-cropped hair, dark leather field coat, green shirt,
+  and a glowing brass-and-glass Agromantic instrument.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Malik Vance
+- department-of-forbidden-archaeology
+- graphic token
+- SV_014_DFA_Field_Archaeologist_Malik.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-department-of-forbidden-archaeology
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.malik-vance
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/13b_DFA_Field_Archaeologist_Malik.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: de9443eb3519275cb915c734827fabc9ac36949a6368433a49e1741423871633'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/13b_DFA_Field_Archaeologist_Malik.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 13b_DFA_Field_Archaeologist_Malik.jpg. Original intake
+    SHA-256: de9443eb3519275cb915c734827fabc9ac36949a6368433a49e1741423871633.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_014_DFA_Field_Archaeologist_Malik.png
+  media_type: image/jpeg
+  sha256: de9443eb3519275cb915c734827fabc9ac36949a6368433a49e1741423871633
+  byte_size: 452951
+  width: 936
+  height: 936
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.malik-vance
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

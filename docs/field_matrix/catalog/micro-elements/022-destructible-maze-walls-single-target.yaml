@@ -1,0 +1,33 @@
+id: 22
+name: Break a wall and open a shortcut
+technicalName: Destructible Maze Walls (Single Target Proxy)
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/022-destructible-maze-walls-single-target.md
+aliases:
+- cracked wall
+- destructible cover
+- shortcut
+description: 'Breaks walls mid-fight using one reusable invisible attackable token + Mass Edit prefab
+  swap. Pattern: 1 invisible token swaps wall prefab.'
+howToUse: Press Space beside the cracked passage. A single interaction target swaps the brittle map cell
+  for empty floor and opens a route.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Hollow Gate breakable wall / interaction
+  workspacePath: src/games/hollow-gate/sim.ts
+  entryPoints:
+  - tryInteractOrBreak
+chimera: []
+demos:
+- hollow-gate

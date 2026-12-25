@@ -1,0 +1,43 @@
+id: 58
+name: Walk a first-person view of an overhead maze
+technicalName: 265-Line 2.5D First-Person Grid Raycaster
+tier: B
+domain: shaders-visuals
+track: pixi-renderer
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/058-265-line-2-5d-first-person-grid.md
+aliases:
+- 2.5D
+- corridor renderer
+- raycaster
+- maze walk
+description: 'Compact grid raycaster projecting a claustrophobic 2.5D corridor synced to a top-down Foundry
+  token. Pattern: First-person corridor in pop-out window.'
+howToUse: The Hollow Gate remake opens with a 3D mesh if WebGL is available. Canvas ray columns provide
+  the 2.5D fallback. Both share the overhead maze layout.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Hollow Gate 2.5D raycast renderer
+  workspacePath: src/games/hollow-gate/render.ts
+  entryPoints: []
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/058-265-line-2-5d-first-person-grid.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function project(item) {
+      const x = item.x - p.x, y = item.y - p.y, d = x * cos + y * sin, side = -x * sin + y * cos;
+      const sx = (1 + side / Math.max(.01, d) / f) * W / 2;
+      return { d, sx, seen: d > .14 && sx > 0 && sx < W && d < depth[sx / 3 | 0] + .08 };
+    }
+chimera: []
+demos:
+- hollow-gate

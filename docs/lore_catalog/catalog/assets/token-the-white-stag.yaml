@@ -1,0 +1,64 @@
+schema_version: 2
+id: asset.severed-valleys.token-the-white-stag
+record_type: asset
+title: Token — The White Stag
+aliases:
+- SVB_019_The_White_Stag.png
+status: canon
+visibility: internal
+summary: A radiant celestial stag of pure white fur whose luminous starlight antlers
+  guide lost travelers through the deep valley night.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- The White Stag
+- Token — The White Stag
+- graphic token
+tags:
+- asset
+- token
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.the-white-stag
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SVB_019_The_White_Stag.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Ingested into canonical Lore Catalog asset registry with solid black background.
+  notes: 'Original filename: Stag.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_019_The_White_Stag.png
+  media_type: image/png
+  sha256: 6f09db65b95b720a9bebf9c7535b6da35bb54836eebdac9bc769ab22787f9dd3
+  byte_size: 1536886
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.the-white-stag
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

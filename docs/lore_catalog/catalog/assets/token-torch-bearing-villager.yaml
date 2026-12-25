@@ -1,0 +1,86 @@
+schema_version: 2
+id: asset.severed-valleys.token-torch-bearing-villager
+record_type: asset
+title: Token — Torch-Bearing Villager
+aliases:
+- SV_037_Torch_Bearing_Villager.png
+- SV_026_Torch_Bearing_Villager.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Vesha Korr. Visual evidence:
+  A purple-skinned tiefling woman with curled ram horns, dark cloak, leather work
+  gear, hatchet, and a blazing torch.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Torch-Bearing Villager
+- oakhaven-townspeople-artisans-and-farmers
+- graphic token
+- Vesha Korr
+- SV_037_Torch_Bearing_Villager.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-oakhaven-townspeople-and-trades
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.torch-bearing-villager
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_026_Torch_Bearing_Villager.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 434ce6a4e8bdc954ea03781509932b511cc2719d14539397a3d9d54dd21a7d42'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_026_Torch_Bearing_Villager.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_026_Torch_Bearing_Villager.png. Original intake SHA-256:
+    434ce6a4e8bdc954ea03781509932b511cc2719d14539397a3d9d54dd21a7d42.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_037_Torch_Bearing_Villager.png
+  media_type: image/png
+  sha256: 434ce6a4e8bdc954ea03781509932b511cc2719d14539397a3d9d54dd21a7d42
+  byte_size: 7353417
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.torch-bearing-villager
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

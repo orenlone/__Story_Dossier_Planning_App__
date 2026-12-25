@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.stoker-torga-stone-hand
+record_type: npc
+title: Stoker Torga Stone-Hand
+aliases:
+- Stoker Torga Stone-Hand
+status: canon
+visibility: internal
+summary: 'Stoker Torga Stone-Hand — Heavy coal shovel operator and furnace damper stoker. in Map 1B-v1, Room B04 (Coal Bunkers & Slag Chute).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Stoker Torga Stone-Hand
+- SV_180_Stoker_Torga_Stone_Hand.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-stoker-torga-stone-hand
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-stoker-torga-stone-hand
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Stoker Torga Stone-Hand
+  lineage: 'Half-Orc Woman (she/her), massive frame in charred leather'
+  occupation: 'Heavy coal shovel operator and furnace damper stoker.'
+  location: 'Map 1B-v1, Room B04 (Coal Bunkers & Slag Chute)'
+appearance:
+  visual_description: 'Heavy coal shovel operator and furnace damper stoker. (Half-Orc Woman (she/her), massive frame in charred leather). Depicted in token SV_180_Stoker_Torga_Stone_Hand.png.'
+personality:
+  traits: 'Stoic, blunt, deaf in one ear from steam whistles; respects physical strength and steady nerves under heat.'
+background:
+  history: 'Worked high-pass smelters until an explosion scarred her arms. Sula pays her in double rations of beef and cold ale to shovel slag into the lower chutes.'
+voice:
+  model_id: 'f5f25e66f1ee47db8363b9802efd7e87'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

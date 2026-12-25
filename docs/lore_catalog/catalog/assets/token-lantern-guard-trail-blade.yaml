@@ -1,0 +1,84 @@
+schema_version: 2
+id: asset.severed-valleys.token-lantern-guard-trail-blade
+record_type: asset
+title: Token — Lantern Guard Trail-Blade
+aliases:
+- SV_027_Lantern_Guard_Trail_Blade_Scout.png
+- SV_015_Scout.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Illyra Fenwood, Lantern Trail-Blade.
+  Visual evidence: A light-olive Wood Elf woman with pointed ears, dark braids, green
+  scarf, bronze-and-leather armor, and paired trail weapons.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Lantern Guard Trail-Blade
+- lantern-bearers-caravans-and-traders
+- graphic token
+- Illyra Fenwood, Lantern Trail-Blade
+- SV_027_Lantern_Guard_Trail_Blade_Scout.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-lantern-bearers-and-caravans
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.lantern-guard-trail-blade
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_015_Scout.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: c12fa7526f0abef51bbc4e60d91e78ec73499d3a36a608e3acfaf909aa010c6d'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_015_Scout.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_015_Scout.png. Original intake SHA-256: c12fa7526f0abef51bbc4e60d91e78ec73499d3a36a608e3acfaf909aa010c6d.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_027_Lantern_Guard_Trail_Blade_Scout.png
+  media_type: image/png
+  sha256: c12fa7526f0abef51bbc4e60d91e78ec73499d3a36a608e3acfaf909aa010c6d
+  byte_size: 8623988
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.lantern-guard-trail-blade
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

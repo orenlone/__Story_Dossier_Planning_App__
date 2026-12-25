@@ -1,0 +1,83 @@
+schema_version: 2
+id: asset.severed-valleys.token-sylvas-the-silent
+record_type: asset
+title: Token — Sylvas the Silent
+aliases:
+- SV_012_Sylvas_Moon_Scout.png
+- 12_Sylvas_Moon_Scout.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Sylvas the Silent. Visual evidence:
+  A light-brown-skinned Wood Elf woman with short white hair, pointed ears, teal facial
+  markings, green leathers, fur mantle, and a longbow.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+area_ids: []
+keywords:
+- Sylvas the Silent
+- boundary-rangers-trappers-and-outskirts
+- graphic token
+- SV_012_Sylvas_Moon_Scout.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-boundary-rangers-and-outskirts
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.sylvas-the-silent
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/12_Sylvas_Moon_Scout.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 141e666fb6997ea30e387fb6a53d3e5b1edd7c788f90557f82a111f14553f9a5'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/12_Sylvas_Moon_Scout.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 12_Sylvas_Moon_Scout.jpg. Original intake SHA-256: 141e666fb6997ea30e387fb6a53d3e5b1edd7c788f90557f82a111f14553f9a5.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_012_Sylvas_Moon_Scout.png
+  media_type: image/jpeg
+  sha256: 141e666fb6997ea30e387fb6a53d3e5b1edd7c788f90557f82a111f14553f9a5
+  byte_size: 745017
+  width: 1184
+  height: 1184
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.sylvas-the-silent
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

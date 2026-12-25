@@ -1,0 +1,187 @@
+schema_version: 2
+id: location.severed-valleys.blackwood-basin
+record_type: location
+title: Blackwood Basin
+aliases: []
+status: canon
+visibility: gm-only
+summary: A rain-soaked valley of black pines, slate ridges, logging roads, settlements,
+  old obligations, and layered ruins at the edge of the protective Shroud.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+keywords:
+- dead pines
+- logging
+- fog
+tags:
+- region
+- gothic-horror
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+- manuscript.severed-valleys.hemingway-severed-valleys
+- manuscript.severed-valleys.ravenloft-comparison-and-redefinition-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'REGIONAL GAZETTEER: BLACKWOOD BASIN'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+- source_path: manuscripts/sources/lore/ravenloft-comparison-and-redefinition-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  - manuscripts/sources/adventures/hemingway-severed-valleys.md
+  - manuscripts/sources/lore/ravenloft-comparison-and-redefinition-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Volume 1 resident and faction links reconciled on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Operator ruling: Early adventure notes for 'The Scourge of Blackwood Basin' compressed scale for localized play; in canonical lore, the surrounding Blackwood Forest is hundreds of miles across (not 15 miles), Sectors 5, 6, and 7 are connected across vast distances rather than a single small valley, and Blackwood Basin is nowhere near Eagle's Nest, Vey's Fortress, Vael-Solaar, or the Harrowed Verge."
+geography:
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.oakhaven
+  - location.severed-valleys.thornes-folly
+  - location.severed-valleys.the-ironwood-watch
+  - location.severed-valleys.shrouded-road-mire
+  - location.severed-valleys.old-ada-rell-estate
+  - location.severed-valleys.spore-scarred-logging-camp
+  - location.severed-valleys.limber-flumes
+  - location.severed-valleys.fallow-family-farmstead
+  - location.severed-valleys.reed-family-cattle-grounds
+  - location.severed-valleys.millers-watermill
+  - location.severed-valleys.blackwood-forest
+  - location.severed-valleys.mud-markets
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes:
+  - name: rain-soaked black-pine forest
+    role: primary
+    notes: The Basin's dominant wild and worked landscape; the greater Blackwood Forest spans hundreds of miles.
+  - name: sour-soil farm belt
+    role: secondary
+    notes: Cultivated ground supporting the Basin's settlements.
+  - name: slate mountain
+    role: secondary
+    notes: High ridges and worked stone above the settled valley.
+  - name: fog boundary
+    role: hazard
+    notes: The Shroud-facing margin where travel and navigation become dangerous.
+  - name: river marsh
+    role: hazard
+    notes: Wet lowland terrain along the Basin's waterways.
+  access_notes: Ordinary internal roads connect Oakhaven, farms, camps, and the Mountain
+    Ascent. Airships visiting Blackwood Basin stop near Old Ada-Rell Estate and at
+    Miller's Watermill (the Windmill near Oakhaven); mystery items at Old Ada-Rell
+    Estate remain separate from and do not interfere with the airship routes. Crossing
+    the outer Shroud requires a certified Grave-Wax lantern, trained guide, or exceptional
+    warding.
+  spatial_notes: "Situated within the vast hundreds-of-miles expanse of the Blackwood Forest; far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), the Drowned March, Vael-Solaar, and the Harrowed Verge."
+population:
+  resident_ids:
+  - npc.severed-valleys.barkeep-garrick
+  - npc.severed-valleys.innkeeper-vanya
+  - npc.severed-valleys.blacksmith-goran
+  - npc.severed-valleys.apothecary-nasira
+  - npc.severed-valleys.mother-orla
+  - npc.severed-valleys.father-lucian
+  - npc.severed-valleys.timber-boss-kaelen
+  - npc.severed-valleys.sister-amelie-voss
+  - npc.severed-valleys.della-voss
+  - npc.severed-valleys.odo-fen
+  - npc.severed-valleys.sister-talia-fen
+  - npc.severed-valleys.guard-captain-maren
+  - npc.severed-valleys.woodsman-guard
+  - npc.severed-valleys.valley-village-militia-captain
+  - npc.severed-valleys.torch-bearing-villager
+  - npc.severed-valleys.pitchfork-peasant
+  - npc.severed-valleys.milo-the-servant
+  - npc.severed-valleys.widow-ansel-vey
+  - npc.severed-valleys.corren-vey
+  - npc.severed-valleys.berren-holt
+  - npc.severed-valleys.councilor-mara-holt
+  - npc.severed-valleys.sergeant-marek-holt
+  - npc.severed-valleys.councilor-edrin-vale
+  - npc.severed-valleys.clerk-pell-orrow
+  - npc.severed-valleys.amra-pell
+  - npc.severed-valleys.brother-oren-pell
+  - npc.severed-valleys.jessa-pell
+  - npc.severed-valleys.master-corrin-pell
+  - npc.severed-valleys.jessa-reed
+  - npc.severed-valleys.marta-reed
+  - npc.severed-valleys.tessa-marr
+  - npc.severed-valleys.reva-marr
+  - npc.severed-valleys.celia-morn
+  - npc.severed-valleys.brann-tal
+  - npc.severed-valleys.lio-carrow
+  - npc.severed-valleys.elara-thorne
+  - npc.severed-valleys.elias-thorne
+  - npc.severed-valleys.lord-thomas
+  - npc.severed-valleys.lady-eleanor
+  - npc.severed-valleys.old-barnaby
+  - npc.severed-valleys.sava-rell
+  - npc.severed-valleys.malik-vance
+  - npc.severed-valleys.oren-dask
+  - npc.severed-valleys.scout-captain-branoc-thorn
+  - npc.severed-valleys.warden-kaelen-vane
+  creature_ids: []
+  faction_ids:
+  - faction.severed-valleys.agromancers
+  - faction.severed-valleys.crimson-synod
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  - faction.severed-valleys.ironwood-watch
+  - faction.severed-valleys.lantern-bearers
+  - faction.severed-valleys.moon-silver-order
+  - faction.severed-valleys.oakhaven-council
+  - faction.severed-valleys.oakhaven-militia
+  - faction.severed-valleys.parish-of-the-dawn
+  - faction.severed-valleys.silver-stags
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: A mixed-lineage frontier community balancing logging, farming, salvage,
+    scholarship, and Shroud travel while the Reliquary and Synod create persistent
+    danger.
+  effective_from_event_id: null
+  source_references: []
+  notes: ''
+area_ids: []

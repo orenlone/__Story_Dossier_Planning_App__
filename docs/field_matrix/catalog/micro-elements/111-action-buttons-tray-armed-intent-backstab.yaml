@@ -1,0 +1,33 @@
+id: 111
+name: Arm tactical actions (like Backstab) with live rear-target highlight before click
+technicalName: Action Buttons Tray & Armed-Intent Backstab Target Highlight
+tier: A
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/111-action-buttons-tray-armed-intent-backstab-target.md
+overlapsWith:
+- 4
+- 103
+- 113
+overlapGuide: 'Action-intent counterpart to #103 consumable powerups (sits directly left of `#powerups-tray`).
+  Pairs with #4 target picking and #113 `body-drop` takedown foley.'
+description: Dedicated top-bar Actions group (`#actions-tray`, immediately left of `Powerups`) driven
+  by `HudActionButton[]`. Pressing Backstab holds/arms backstab intent, illuminates any unalerted guard
+  the player is standing behind (`isGuardBackstabbable` + pulsing crimson-gold aura, rear arc, and `CLICK
+  · BACKSTAB` cue), and lets clicking execute the 1-hit backstab without removing direct click/Space melee
+  controls.
+howToUse: 'Expose `panel.actions` from pure `sim.getHud`, toggle armed state via `toolId: "action:<id>"`,
+  highlight valid targets in `render.ts`, and keep direct melee controls additive.'
+code:
+- label: 2.0 reference (TopArcadeBezel.tsx)
+  workspacePath: src/styles/gilded-lock/TopArcadeBezel.tsx
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

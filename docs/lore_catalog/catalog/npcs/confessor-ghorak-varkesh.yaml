@@ -1,0 +1,63 @@
+schema_version: 2
+id: npc.severed-valleys.confessor-ghorak-varkesh
+record_type: npc
+title: Confessor Ghorak Varkesh
+aliases:
+- Confessor Ghorak Varkesh
+status: canon
+visibility: internal
+summary: Confessor Ghorak Varkesh — Covert Syndicate cult leader in the deep vault
+  attempting to unseal the Star-Iron armaments. in Map 1G-v1 (The Star-Iron Vault
+  & Inner Gatebreaker Chamber, Room G08).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Confessor Ghorak Varkesh
+- SV_188_Confessor_Ghorak_Varkesh.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-confessor-ghorak-varkesh
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-confessor-ghorak-varkesh
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Confessor Ghorak Varkesh
+  lineage: Half-Orc Man (he/him), imposing plate armor and scarlet liturgical vestments,
+    prominent tusks, brand of the Crimson Synod
+  occupation: Covert Syndicate cult leader in the deep vault attempting to unseal
+    the Star-Iron armaments.
+  location: Map 1G-v1 (The Star-Iron Vault & Inner Gatebreaker Chamber, Room G08)
+  ancestry_or_species: Half-Orc
+  pronouns: he/him
+appearance:
+  visual_description: Covert Syndicate cult leader in the deep vault attempting to
+    unseal the Star-Iron armaments. (Half-Orc Man (he/him), imposing plate armor and
+    scarlet liturgical vestments, prominent tusks, brand of the Crimson Synod). Depicted
+    in token SV_188_Confessor_Ghorak_Varkesh.png.
+personality:
+  traits: Fanatical, eloquent, utterly convinced that the Agromancers and their Shroud
+    are an evil tyranny that must be forcibly dismantled. Zealot brother of Factor
+    Rogha Varkesh.
+background:
+  history: Dispatched by High Inquisitor Veyra Kain to oversee the extraction of star-iron
+    weapons from the subterranean vaults beneath Vey's Fortress.
+voice:
+  model_id: 72b2399282ab4ca0bf4e5106cc1f090e
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

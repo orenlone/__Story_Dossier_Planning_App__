@@ -1,0 +1,64 @@
+schema_version: 2
+id: relationship.severed-valleys.vanya-owns-leaky-flagon
+record_type: relationship
+title: Vanya Owns The Leaky Flagon
+aliases: []
+status: canon
+visibility: gm-only
+summary: Innkeeper Vanya is the proprietor of The Leaky Flagon.
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- owns
+tags:
+- relationship
+- owns
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Innkeeper Vanya
+  evidence_kind: operator-ruling
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Confirmed during Volume 1 reconciliation on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+relationship_type: owns
+subject_ids:
+- npc.severed-valleys.innkeeper-vanya
+object_ids:
+- location.severed-valleys.the-leaky-flagon
+reciprocal: false
+reciprocal_type: null
+start_event_id: null
+end_event_id: null
+point_of_view_id: null
+epistemic_status: objective
+details: Vanya and Garrick are separate NPCs; Vanya is the proprietor.

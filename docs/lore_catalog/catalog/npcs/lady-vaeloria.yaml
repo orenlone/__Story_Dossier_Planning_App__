@@ -1,0 +1,125 @@
+schema_version: 2
+id: npc.severed-valleys.lady-vaeloria
+record_type: npc
+title: Lady Vaeloria
+aliases:
+- Lady Vaeloria of the Moon-Silver Order
+status: canon
+visibility: gm-only
+summary: Vaeloria maintains a small Moon-Silver observatory in Blackwood Basin and studies how moonlight reveals faults in Shroud geometry.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+area_ids: []
+keywords:
+- Lady Vaeloria
+- Lady Vaeloria of the Moon-Silver Order
+- arch-arcanist and priestess
+- Moon-Silver arch-arcanist and priestess
+- High Elf
+- Blackwood Basin Volume 1
+- SV_010_Lady_Vaeloria_Moon_Silver.png
+tags:
+- npc
+- group-silver-stag-and-spectral-patrols
+- token-backed
+- reliquary-road
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-lady-vaeloria
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Lady Vaeloria
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 14: The Sacrifice of the Stags > NPCs and Factions > Lady Vaeloria'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 46: The Arch-General’s Sword > NPCs and Factions > Lady Vaeloria'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 60: The Bridge of Slate > NPCs and Factions > Lady Vaeloria'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 86: The Order of the Silver Stag > NPCs and Factions > Lady Vaeloria'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: High Elf
+  species_id: null
+  occupation: Moon-Silver arch-arcanist and priestess
+  narrative_roles:
+  - arch-arcanist and priestess
+  - Moon-Silver arch-arcanist and priestess
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A pale High Elf woman with long silver-white braids, blue eyes, sapphire robes, silver armor accents, and a moon-bright pendant.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.reliquary-road
+  current_location_id: location.severed-valleys.reliquary-road
+  faction_ids:
+  - faction.severed-valleys.moon-silver-order
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Vaeloria maintains a small Moon-Silver observatory in Blackwood Basin and studies how moonlight reveals faults in Shroud geometry.
+knowledge:
+  public_facts:
+  - Her observatory publishes reliable moon-and-fog tables used by the Watch and Lantern-Bearers.
+  gm_only_facts:
+  - 'Vaeloria maintains a small Moon-Silver observatory in Blackwood Basin and studies how moonlight reveals faults in Shroud geometry. Moon-Silver Aegis: reaction grants +3 AC and resistance to necrotic damage until the next turn.'
+  secrets:
+  - She suspects the Reliquary's portal can counterfeit celestial signs and has hidden the confirming lens.
+presentation:
+  personality: Composed, intellectually generous, and ruthless about containing unsafe magic.
+  motivations:
+  - Fulfill the obligations of Moon-Silver arch-arcanist and priestess without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Musical precision; distinguishes certainty, inference, and hope aloud.
+  appearance: A pale High Elf woman with long silver-white braids, blue eyes, sapphire robes, silver armor accents, and a moon-bright pendant.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: High Elf. Class/archetype: Wizard (Abjuration) / Cleric (Knowledge). CR 8; AC 16; HP 91; speed 30 ft.; PB +3. STR 9, DEX 14, CON 16, INT 20, WIS 16, CHA 13. Saves: Int +8, Wis +6. Skills: Arcana +11, History +8, Investigation +8. Traits: Spellcasting (11th-level wizard); Arcane Recovery; Counterspell; specialist mastery. Actions: Arcane bolt +8 (3d10 force) or spell; spell save DC 16. Signature feature: Moon-Silver Aegis: reaction grants +3 AC and resistance to necrotic damage until the next turn. Languages: Common, Elvish. Token source: SV_010_Lady_Vaeloria_Moon_Silver.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

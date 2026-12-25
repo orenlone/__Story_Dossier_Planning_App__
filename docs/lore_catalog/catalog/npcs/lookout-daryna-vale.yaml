@@ -1,0 +1,59 @@
+schema_version: 2
+id: npc.severed-valleys.lookout-daryna-vale
+record_type: npc
+title: Lookout Daryna Vale
+aliases:
+- Lookout Daryna Vale
+status: canon
+visibility: internal
+summary: Lookout Daryna Vale — Early warning lookout for the cliff hoist and cave
+  mouth leading to 1C. in Map 1D-v1 (Lower Switchback & Cave Mouth Entry).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Lookout Daryna Vale
+- SV_185_Lookout_Daryna_Vale.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-lookout-daryna-vale
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-lookout-daryna-vale
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Lookout Daryna Vale
+  lineage: Human Woman (she/her) (Slavic), light crossbow & brass signal horn
+  occupation: Early warning lookout for the cliff hoist and cave mouth leading to
+    1C.
+  location: Map 1D-v1 (Lower Switchback & Cave Mouth Entry)
+  ancestry_or_species: Human (Slavic)
+  pronouns: she/her
+appearance:
+  visual_description: Early warning lookout for the cliff hoist and cave mouth leading
+    to 1C. (Human Woman (she/her) (Slavic), light crossbow & brass signal horn). Depicted
+    in token SV_185_Lookout_Daryna_Vale.png.
+personality:
+  traits: Alert, shivering from the gorge wind, quick to sound her signal horn at
+    unexpected movement.
+background:
+  history: Grew up in the alpine foothills; knows every natural echo in Needlewash
+    Gorge.
+voice:
+  model_id: 6877aabea99d4b41a874f475e4cf37e4
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

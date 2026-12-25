@@ -1,0 +1,123 @@
+schema_version: 2
+id: npc.severed-valleys.blacksmith-goran
+record_type: npc
+title: Blacksmith Gorana
+aliases:
+- Gorana
+- Goran
+status: canon
+visibility: gm-only
+summary: Gorana operates the Iron Oak Forge, repairing militia arms, Lantern housings,
+  and ward-fasteners.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Blacksmith Gorana
+- Gorana
+- Goran
+- blacksmith
+- blacksmith and ward-metal artisan
+- Orc
+- Blackwood Basin Volume 1
+- SV_043_Gorana_Blacksmith.png
+tags:
+- npc
+- group-oakhaven-townspeople-and-trades
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-blacksmith-goran
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Blacksmith Gorana
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Orc
+  species_id: null
+  occupation: blacksmith and ward-metal artisan
+  narrative_roles:
+  - blacksmith
+  - blacksmith and ward-metal artisan
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A muscular green-skinned Orc woman with black braids, forge leathers and apron,
+    holding hammer and tongs before a bright hearth.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Gorana operates the Iron Oak Forge, repairing militia arms, Lantern
+    housings, and ward-fasteners.
+knowledge:
+  public_facts:
+  - Her stamped repairs are trusted across Blackwood because she records every metal
+    and heat used.
+  gm_only_facts:
+  - 'Gorana operates the Iron Oak Forge, repairing militia arms, Lantern housings,
+    and ward-fasteners. Resonant Hammer: strike metal to reveal enchantment, flaw,
+    or hidden compartment within 10 feet.'
+  secrets:
+  - A batch of pre-Shattering iron sings when placed near the Synod mask.
+presentation:
+  personality: Blunt, inventive, and generous with apprentices who admit mistakes.
+  motivations:
+  - Fulfill the obligations of blacksmith and ward-metal artisan without sacrificing
+    Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Forge-loud directness; compliments workmanship instead of people.
+  appearance: A muscular green-skinned Orc woman with black braids, forge leathers
+    and apron, holding hammer and tongs before a bright hearth.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Orc. Class/archetype: Artificer (Battle Smith). CR 4; AC 17;
+    HP 66; speed 30 ft.; PB +2. STR 10, DEX 14, CON 16, INT 18, WIS 13, CHA 11. Saves:
+    Con +5, Int +6. Skills: Arcana +6, Investigation +6, Perception +3; two tool expertises.
+    Traits: Infusions; Flash of Genius (3/day); Field Device. Actions: Repeating crossbow
+    +4 (1d8+2); device discharge +6 (2d8 force); repair 2d8+4. Signature feature:
+    Resonant Hammer: strike metal to reveal enchantment, flaw, or hidden compartment
+    within 10 feet. Languages: Common, Orc. Token source: SV_043_Gorana_Blacksmith.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

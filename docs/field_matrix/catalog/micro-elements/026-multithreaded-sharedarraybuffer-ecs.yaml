@@ -1,0 +1,34 @@
+id: 26
+name: Share creature positions with a worker
+technicalName: Multithreaded SharedArrayBuffer ECS Stores
+tier: C
+domain: engine-sync
+track: standalone-worker
+coverage: Conditional
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/026-multithreaded-sharedarraybuffer-ecs.md
+foundryNote: Requires COOP/COEP cross-origin isolation headers for SharedArrayBuffer, which standard Foundry
+  VTT servers and third-party VTT iframes do not send.
+overlapsWith:
+- 24
+overlapGuide: 'Extends #24 TypedArray SoA ECS across Web Workers via SharedArrayBuffer. Use #24 on Foundry/Owlbear;
+  only use #26 in Standalone builds where you control HTTP headers.'
+aliases:
+- SharedArrayBuffer
+- shared ECS
+- shared memory
+description: 'Shares flat TypedArray component buffers across Web Workers when COOP/COEP isolation is
+  enabled. Pattern: Parallel Web Worker SoA tables.'''
+howToUse: Do not select for Foundry VTT builds (Requires COOP/COEP cross-origin isolation headers for
+  SharedArrayBuffer, which standard Foundry VTT servers and third-party VTT iframes do not send.). Use
+  in standalone builds when appropriate.
+portabilityNotes: Requires COOP/COEP cross-origin isolation headers for SharedArrayBuffer, which standard
+  Foundry VTT servers and third-party VTT iframes do not send.
+code:
+- label: Catalog spec (026-multithreaded-sharedarraybuffer-ecs.md)
+  workspacePath: catalog/elements/026-multithreaded-sharedarraybuffer-ecs.md
+  entryPoints: []
+chimera: []
+demos: []

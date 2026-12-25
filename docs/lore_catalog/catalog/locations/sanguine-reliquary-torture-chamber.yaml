@@ -1,0 +1,79 @@
+schema_version: 2
+id: location.severed-valleys.sanguine-reliquary-torture-chamber
+record_type: location
+title: Sanguine Reliquary Torture Chamber
+aliases:
+- The Torture Chamber
+status: draft
+visibility: gm-only
+summary: A sealed exterior chamber built to trap the souls of those broken within
+  it.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.false-cathedral
+- location.severed-valleys.reliquary-road
+area_ids: []
+keywords:
+- trapped souls
+tags:
+- dungeon-room
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Architecture
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+geography:
+  location_kind: room
+  parent_location_id: location.severed-valleys.false-cathedral
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes: []
+  access_notes: ''
+  spatial_notes: ''
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: ''
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

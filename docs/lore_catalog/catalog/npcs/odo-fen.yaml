@@ -1,0 +1,111 @@
+schema_version: 2
+id: npc.severed-valleys.odo-fen
+record_type: npc
+title: Odara Fenstone
+aliases:
+- Odara
+- Odara Fenstone
+status: canon
+visibility: gm-only
+summary: Odara builds and repairs ordinary lamps, Grave-Wax lantern housings, shutters, and warning reflectors.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Odara Fenstone
+- Odara
+- lampwright
+- Hill Dwarf
+- Blackwood Basin Volume 1
+- SV_069_Odara_Fenstone_Dwarf_Lampwright.png
+tags:
+- npc
+- group-independent-and-subterranean-workers
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-odo-fen
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Odara Fenstone
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 22: The Snarf-Husk Mine > NPCs and Factions > Odara Fenstone'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Hill Dwarf
+  species_id: null
+  occupation: lampwright
+  narrative_roles:
+  - lampwright
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - An older light-brown-skinned dwarf woman with long gray-brown hair in side braids, a nose ring, simple gray work clothes, and bronze lampwright charms.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.lantern-bearers
+  relationship_ids:
+  - relationship.severed-valleys.fen-foster-family
+  event_ids: []
+  chronology_notes: Odara builds and repairs ordinary lamps, Grave-Wax lantern housings, shutters, and warning reflectors.
+knowledge:
+  public_facts:
+  - Every Blackwood lantern leaving her shop has a hidden maker's mark and airflow test.
+  gm_only_facts:
+  - 'Odara builds and repairs ordinary lamps, Grave-Wax lantern housings, shutters, and warning reflectors. Perfect Draft: stabilize a flame or magical light and double its duration once per rest.'
+  secrets:
+  - She has built a lamp that burns remembered light without consuming wax.
+presentation:
+  personality: Proud, maternal, and unforgiving of decorative work that makes a lamp harder to maintain.
+  motivations:
+  - Fulfill the obligations of lampwright without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Slow practical explanations; taps metal when considering an answer.
+  appearance: An older light-brown-skinned dwarf woman with long gray-brown hair in side braids, a nose ring, simple gray work clothes, and bronze lampwright charms.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Hill Dwarf. Class/archetype: Artificer. CR 4; AC 17; HP 66; speed 30 ft.; PB +2. STR 10, DEX 14, CON 16, INT 18, WIS 13, CHA 11. Saves: Con +5, Int +6. Skills: Arcana +6, Investigation +6, Perception +3; two tool expertises. Traits: Infusions; Flash of Genius (3/day); Field Device. Actions: Repeating crossbow +4 (1d8+2); device discharge +6 (2d8 force); repair 2d8+4. Signature feature: Perfect Draft: stabilize a flame or magical light and double its duration once per rest. Languages: Common, Dwarvish. Token source: SV_069_Odara_Fenstone_Dwarf_Lampwright.png (assets/tokens/npcs/SV_069_Odara_Fenstone_Dwarf_Lampwright.png).'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

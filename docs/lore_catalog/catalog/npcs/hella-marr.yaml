@@ -1,0 +1,96 @@
+﻿schema_version: 2
+id: npc.severed-valleys.hella-marr
+record_type: npc
+title: Rhazga Varkesh
+aliases:
+- Hella Marr
+status: canon
+visibility: gm-only
+summary: Represents the practical fear of people who have already seen the pointer correctly anticipate several dangerous incidents.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Rhazga Varkesh
+- Hella Marr
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_110_Rhazga_Varkesh.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-hella-marr
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 26: The Predator’s Finger > NPCs and Factions > Rhazga Varkesh'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 39: The Destroyer’s Footprint > NPCs and Factions > Rhazga Varkesh'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 89: The Pointer’s Corruption > NPCs and Factions > Rhazga Varkesh'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Orc
+  species_id: null
+  occupation: scout leader
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Olive-green Orc woman with neat tusks, salt-and-pepper ponytail, amber eyes, tracking scar, reinforced scout armor, and recurve bow.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Olive-green Orc woman with neat tusks, salt-and-pepper ponytail, amber eyes, tracking scar, reinforced scout armor, and recurve bow.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Ranger / scout leader. Token source: SV_110_Rhazga_Varkesh.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

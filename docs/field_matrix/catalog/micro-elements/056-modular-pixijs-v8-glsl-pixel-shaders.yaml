@@ -1,0 +1,32 @@
+id: 56
+name: Switch between programmable screen filters
+technicalName: Modular PixiJS v8+ GLSL Pixel Shaders
+tier: B
+domain: shaders-visuals
+track: pixi-renderer
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/056-modular-pixijs-v8-glsl-pixel-shaders.md
+aliases:
+- GLSL
+- Pixi v8
+- composable shader
+- color steps
+description: 'Composable GLSL pixel shaders targeted cleanly at modern PixiJS filter pipelines. Pattern:
+  Single-purpose modern PixiJS shaders.'
+howToUse: Switch between Bloom, Pixel colors and CRT. GLSL programs are cached and applied at the Canvas/WebGL
+  boundary in place of a Pixi filter stack.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (056-modular-pixijs-v8-glsl-pixel-shaders.md)
+  workspacePath: catalog/elements/056-modular-pixijs-v8-glsl-pixel-shaders.md
+  entryPoints: []
+chimera: []
+demos: []

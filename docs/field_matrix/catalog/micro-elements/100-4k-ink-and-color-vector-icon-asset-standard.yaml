@@ -1,0 +1,28 @@
+id: 100
+name: Author 4K ink-and-color vector icons readable on dark or light surfaces
+technicalName: 4K Ink-and-Color Vector Icon Asset Standard
+tier: B
+domain: vtt-presentation
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/100-4k-ink-and-color-vector-icon-asset.md
+overlapsWith:
+- 103
+overlapGuide: 'Visual asset standard consumed by #103 powerup slots and floor pickups.'
+description: '`128 × 128` SVG emblems pairing dark ink outlines (`#141210`) with luminous interior fills
+  and halos (`public/games/<id>/icons/powerups/*.svg`) so icons stay sharp at 4K and readable over pure
+  black, dark dungeon stone, or light parchment without needing a background circle.'
+howToUse: 'Store bare transparent SVGs under `public/games/<game-id>/icons/` and render directly both
+  on the map floor and inside #103 HUD slots.'
+code:
+- label: Catalog spec (100-4k-ink-and-color-vector-icon-asset.md)
+  workspacePath: catalog/elements/100-4k-ink-and-color-vector-icon-asset.md
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

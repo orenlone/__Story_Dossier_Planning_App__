@@ -1,0 +1,77 @@
+schema_version: 2
+id: creature.severed-valleys.blood-sworn-sentinel
+record_type: creature
+title: Blood-Sworn Sentinel
+aliases:
+- Blood-Sworn Knight
+status: draft
+visibility: gm-only
+summary: Blood-Sworn Sentinel is a reusable undead sentinel represented by a current
+  graphic token and separated from named NPC actors.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Blood-Sworn Sentinel
+- Blood-Sworn Knight
+- undead sentinel
+tags:
+- creature
+- group-coastal-ashen-and-antagonists
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-blood-sworn-sentinel
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Blood-Sworn Sentinel
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  creature_kind: species
+  parent_creature_id: null
+  classification: undead sentinel
+  sapience_notes: Not established by the current sources.
+  distinguishing_features: []
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.false-cathedral
+  biome_tags: []
+  diet: ''
+  behavior: ''
+  society: ''
+  corruption_notes: ''
+  harvested_material_item_ids: []
+mechanics:
+  system: None
+  dossier_status: draft
+  stat_block_references: []
+  tactical_roles: []
+  abilities: []
+  weaknesses: []

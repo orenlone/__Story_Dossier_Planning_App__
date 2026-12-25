@@ -1,0 +1,86 @@
+schema_version: 2
+id: faction.severed-valleys.agromancers
+record_type: faction
+title: The Agromancers
+aliases: []
+status: canon
+visibility: gm-only
+summary: "An ancient wizard tradition—not a political faction—of reality-working arcanists who severed the connection between Gar-De-Shah's dimension and the physical world around The Vael, weaving the Shroud to seal the Predator into eternal blindness."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- The Agromancers
+- Agromancy
+- Wizard Tradition
+- The Shroud
+- The Shattering
+tags:
+- wizard-tradition
+- non-faction
+- cosmology
+canon_dependencies: []
+related_ids:
+- concept.severed-valleys.agromancy
+- concept.severed-valleys.shroud
+- event.severed-valleys.shattering
+- deity.severed-valleys.gar-de-shah
+- story.severed-valleys.elves-of-vael-solaar
+- faction.severed-valleys.department-of-forbidden-archaeology
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Agromancers
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "The Agromancers are not a political faction; they are wizards who helped split the connection between Gar-De-Shah's dimension and the physical world around the Severed Valleys on The Vael, sealing the Predator into eternal blindness behind the Shroud. The Department of Forbidden Archaeology (DFA) operates as an investigation team linked to the Agromancers."
+identity:
+  faction_kind: wizard tradition (non-faction)
+  public_description: "An ancient tradition of reality-working wizards—not a political faction—who severed the dimensional connection between Gar-De-Shah and the physical world around The Vael, sealing the Predator into eternal blindness behind the Shroud."
+  symbols: []
+organization:
+  leader_ids: []
+  parent_faction_id: null
+  branch_faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  territory_location_ids:
+  - location.severed-valleys.the-vael
+  goals:
+  - Sever and maintain the separation between Gar-De-Shah's dimension and the physical world around The Vael.
+  - Keep Gar-De-Shah sealed in eternal blindness and forgetfulness behind the Shroud.
+  - Understand and work with the mathematical structure of consciousness, perception, anchoring, and separation.
+  doctrines: []
+  methods: []
+  organization_notes: "Not a conventional faction; individual surviving or recluse Agromancers (such as Ansel Vey) maintain local reality wards, while the Department of Forbidden Archaeology (DFA) functions as an investigation team linked to the Agromancers."

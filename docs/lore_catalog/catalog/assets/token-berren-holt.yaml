@@ -1,0 +1,70 @@
+schema_version: 2
+id: asset.severed-valleys.token-berren-holt
+record_type: asset
+title: Token — Berren Holt
+aliases:
+- SV_090_Berren_Holt.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Berren Holt. Visual evidence: An athletic half-orc woman with deep brown skin, russet locs, small gold-capped tusks, facial scars, fur-trimmed leather armor, and a spear.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Berren Holt
+- Blackwood Basin token
+- graphic token
+- SV_090_Berren_Holt.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- token-backed
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.berren-holt
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/SV_090_Berren_Holt.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Agro 5e authoritative Blackwood Basin token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from the Agro 5e authoritative runtime token library; no image transformation performed.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10; image bytes were not altered.
+  notes: 'Authoritative runtime filename: SV_090_Berren_Holt.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_090_Berren_Holt.png
+  media_type: image/png
+  sha256: dfa41b79102e706a77f098d56b6903c07cef8a267fd1a39feedc9e5fa3a2779d
+  byte_size: 1696519
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.berren-holt
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

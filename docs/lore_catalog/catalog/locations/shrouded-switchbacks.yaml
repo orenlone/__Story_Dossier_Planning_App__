@@ -1,0 +1,77 @@
+schema_version: 2
+id: location.severed-valleys.shrouded-switchbacks
+record_type: location
+title: The Shrouded Switchbacks
+aliases: []
+status: canon
+visibility: gm-only
+summary: Winding switchback road climbing the vertical slate cliff faces.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+area_ids: []
+keywords:
+- The Shrouded Switchbacks
+- Reliquary Road
+- Northern Alpine Heights
+tags:
+- location
+- point-of-interest
+- reliquary-road
+- northern-alpine-heights
+canon_dependencies:
+- location.severed-valleys.reliquary-road
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Regional Map of the Reliquary Road
+  created_or_acquired: '2026-10-11'
+  ownership_or_license: operator-owned
+  source_asset_id: null
+  transformations:
+  - Structured from authoritative alpine map.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+geography:
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes:
+  - name: slate mountain
+    role: primary
+    notes: Alpine slate cliffs and high plateaus.
+  access_notes: Reachable via the steep mountain switchbacks.
+  spatial_notes: ''
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: Winding switchback road climbing the vertical slate cliff faces.
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

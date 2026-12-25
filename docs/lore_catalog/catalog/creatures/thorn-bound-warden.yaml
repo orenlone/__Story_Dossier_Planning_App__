@@ -1,0 +1,114 @@
+schema_version: 2
+id: creature.severed-valleys.thorn-bound-warden
+record_type: creature
+title: Thorn-Bound Warden
+aliases: []
+status: canon
+visibility: gm-only
+summary: A mutated cult enforcer encased in jagged black iron plate with iron-hard
+  brambles, ember-lit seams, and a heavy greatsword.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Thorn-Bound Warden
+- humanoid adversary
+- black iron plate
+- thorn brambles
+- greatsword
+- 5N_011_Thorn_Bound_Warden.png
+- Blackwood Basin Volume 1
+tags:
+- creature
+- cult
+- five-nights-of-horror
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids:
+- faction.severed-valleys.false-harvest-cult
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-thorn-bound-warden
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Thorn-Bound Warden
+  evidence_kind: direct
+  notes: ''
+- source_path: assets/tokens/beasts/5N_011_Thorn_Bound_Warden.png
+  ingestion_batch_id: ingest-20260910-blackwood-basin-volume-1-reconciliation
+  locator: 5N_011_Thorn_Bound_Warden.png
+  evidence_kind: direct
+  notes: Authoritative Agro 5e Volume 1 token image.
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - assets/tokens/beasts/5N_011_Thorn_Bound_Warden.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Agro 5e Blackwood Basin Volume 1 token and Severed Valleys bestiary compilation
+  created_or_acquired: '2026-09-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: asset.severed-valleys.token-thorn-bound-warden
+  transformations:
+  - Merged generic cult enforcer record from catalog/npcs/thorn-bound-warden.yaml
+    into catalog/creatures/thorn-bound-warden.yaml per operator ruling separating
+    generic mob/cult adversaries from named NPCs.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Generic cult/Scourge enforcer adversary classified under creatures/beasts rather
+  than named NPCs.
+identity:
+  creature_kind: variant
+  parent_creature_id: null
+  classification: humanoid adversary
+  sapience_notes: Corrupted humanoid ranger bound inside thorn-fused black iron armor.
+  distinguishing_features:
+  - A fully enclosed black iron ranger in jagged plate with orange-lit visor, ember
+    seams, thornlike spikes, and a heavy greatsword.
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - forest
+  - ruins
+  - ritual-site
+  diet: Sustained by corrupted sap and ember-bound vitality.
+  behavior: Relentless heavy shock enforcer and perimeter warden for corrupted shrines.
+  society: Serves as heavy vanguard for False Harvest and Scourge-corrupted strongholds.
+  corruption_notes: Iron-hard black brambles and glowing ember seams fuse armor directly
+    to flesh.
+  harvested_material_item_ids: []
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  stat_block_references:
+  - 'Source comparison: Oathbreaker-corrupted Ranger / Heavy Enforcer (CR 5; AC 18
+    thorn-fused black plate; HP 93; speed 30 ft.; PB +3; STR 18, DEX 12, CON 16, INT
+    10, WIS 14, CHA 13; Saves Str +7, Con +6, Wis +5; Skills Athletics +7, Intimidation
+    +4, Perception +5, Survival +5; Resists fire, necrotic; Thorned Carapace deals
+    4 (1d8) piercing + 3 (1d6) fire to melee attackers within 5 ft.; Bramble Stride
+    ignores plant/bramble difficult terrain; Multiattack two Ember-Thorn Greatsword
+    attacks +7 to hit, 2d6+4 slashing plus 1d6 fire, or Bramble Snare DC 15 Str save
+    restrained. Token source: 5N_011_Thorn_Bound_Warden.png).'
+  tactical_roles:
+  - frontline bruiser
+  - area denial enforcer
+  abilities:
+  - Thorned Carapace
+  - Bramble Stride
+  - Multiattack (Ember-Thorn Greatsword)
+  - Bramble Snare
+  weaknesses: []

@@ -1,0 +1,31 @@
+id: 90
+name: Collect floor relics into a click-first consumable slot state machine
+technicalName: Pickup-to-Slot Consumable Relic (Headless Sim Contract)
+tier: A
+domain: powerups
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/090-pickup-to-slot-consumable-relic-headless-sim.md
+overlapsWith:
+- 99
+- 103
+- 110
+overlapGuide: '#90 is the pure headless simulation contract; #103 is the top-bar HUD belt widget that
+  displays it, #99 handles active-duration countdowns, and #110 adds optional custom keybinds.'
+description: 'Headless consumable pickup contract: floor collectible (`taken: boolean`) loads into its
+  ordered slot (`empty → ready`) on walk-over contact and triggers on demand via slot click (or optional
+  custom keybind via #110), cleanly decoupling floor collection from execution.'
+howToUse: 'Define pickups in `powerups.ts`, collect on player walk-over without auto-firing, and trigger
+  via `toolId: "powerup:<id>"` commands.'
+code:
+- label: 2.0 reference (powerups.ts)
+  workspacePath: src/games/gilded-lock/powerups.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

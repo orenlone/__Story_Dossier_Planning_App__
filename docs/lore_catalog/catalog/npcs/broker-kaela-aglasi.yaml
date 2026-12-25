@@ -1,0 +1,60 @@
+schema_version: 2
+id: npc.severed-valleys.broker-kaela-aglasi
+record_type: npc
+title: Broker Kaela Aglasi
+aliases:
+- Broker Kaela Aglasi
+status: canon
+visibility: internal
+summary: Broker Kaela Aglasi — Quartermaster for covert shipments; bridges Sula Vahn's
+  front with valley smugglers. in Map 1D-v1 (Cliffside Shelter & Cargo Staging Alcove).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Broker Kaela Aglasi
+- SV_163_Broker_Kaela_Aglasi.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-broker-kaela-aglasi
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-broker-kaela-aglasi
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Broker Kaela Aglasi
+  lineage: Human Woman (she/her) (Mediterranean), calculating black-market fence
+  occupation: Quartermaster for covert shipments; bridges Sula Vahn's front with valley
+    smugglers.
+  location: Map 1D-v1 (Cliffside Shelter & Cargo Staging Alcove)
+  ancestry_or_species: Human (Mediterranean)
+  pronouns: she/her
+appearance:
+  visual_description: Quartermaster for covert shipments; bridges Sula Vahn's front
+    with valley smugglers. (Human Woman (she/her) (Mediterranean), calculating black-market
+    fence). Depicted in token SV_163_Broker_Kaela_Aglasi.png.
+personality:
+  traits: Quiet, observant, wrapped in thick furs; speaks in transaction values and
+    checks every crate's balance personally.
+background:
+  history: Handles the off-the-books trade that never passes through Factor Varkesh's
+    gatehouse ledger. Coordinates directly with valley smugglers and the Syndicate's
+    covert couriers.
+voice:
+  model_id: 9a9cf47702da476aa4629e2506d4a857
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

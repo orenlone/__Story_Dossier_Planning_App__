@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-korvash-shadowfang
+record_type: asset
+title: Token — Korvash Shadowfang
+aliases:
+- SV_HIR_004_Korvash_Shadowfang.png
+status: canon
+visibility: public
+summary: Companion hireling token for Korvash Shadowfang, Half-Orc Ranger (Hunter).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+area_ids: []
+keywords:
+- Korvash Shadowfang
+- hireling token
+- companion hireling
+- SV_HIR_004_Korvash_Shadowfang.png
+tags:
+- token-backed
+- asset
+- token
+- hireling
+- companion
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc-hireling.severed-valleys.korvash-shadowfang
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/hirelings/SV_HIR_004_Korvash_Shadowfang.png
+  ingestion_batch_ids: []
+  creator: ''
+  source: Candy Shop 5e Hireling Token Collection
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from Candy Shop 5e token library under standard SV_HIR naming.
+  notes: 'Authoritative runtime filename: SV_HIR_004_Korvash_Shadowfang.png (experimental hireling token stored in agro-5e/assets/tokens/hirelings/).'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/hirelings/SV_HIR_004_Korvash_Shadowfang.png
+  media_type: image/png
+  sha256: ed1d7ddcfbccf2d55bee733fc44b2dfca48723e34de768c871dff373776c8e51
+  byte_size: 6867668
+  width: 2012
+  height: 2042
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc-hireling.severed-valleys.korvash-shadowfang
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

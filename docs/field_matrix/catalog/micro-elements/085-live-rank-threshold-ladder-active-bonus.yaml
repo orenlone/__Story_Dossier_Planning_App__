@@ -1,0 +1,29 @@
+id: 85
+name: Display live score rank breakpoints and active bonus status
+technicalName: Live Rank Threshold Ladder & Active Bonus Tracker
+tier: B
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/085-live-rank-threshold-ladder-active-bonus-tracker.md
+overlapsWith:
+- 77
+- 88
+overlapGuide: 'Specialized telemetry module inside #77; tracks optional bonus points earned from #88 flanking
+  objectives and stealth multipliers.'
+description: Visual off-map score bar displaying exact rank breakpoints (`C 650 → B 900 → A 1150 → S 1400`),
+  decaying speed-bonus clock, and live active bonus rows (`Ghost Bonus +450`, `Backstabs`, `Alarms`).
+howToUse: Emit rank thresholds, current score, speed bonus, and bonus counters via `HudState.panel` and
+  render with crisp tabular-numeral sans typography.
+code:
+- label: 2.0 reference (PlayerHudPanel.tsx)
+  workspacePath: src/styles/gilded-lock/PlayerHudPanel.tsx
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

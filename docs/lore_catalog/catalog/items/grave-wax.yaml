@@ -1,0 +1,86 @@
+schema_version: 2
+id: item.severed-valleys.grave-wax
+record_type: item
+title: Grave-Wax
+aliases: []
+status: draft
+visibility: gm-only
+summary: A substance burned in Lantern-Bearer iron lanterns to push back the Shroud
+  and maintain a bubble of breathable air.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Grave-Wax
+- travel resource
+tags:
+- item
+- travel resource
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+- manuscript.severed-valleys.hemingway-severed-valleys
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: THE SEVERED VALLEYS
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Lantern-Bearers
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+item:
+  identity:
+    item_kind: travel resource
+    unique: false
+    rarity_or_significance: Essential inter-valley travel resource.
+    creator_ids: []
+  ownership:
+    current_owner_ids: []
+    current_location_ids: []
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: ''
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: ''
+  adventure_functions:
+  - Burned in protected lanterns to clear a thirty-foot bubble through the Shroud.

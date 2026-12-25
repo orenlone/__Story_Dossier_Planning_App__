@@ -1,0 +1,157 @@
+- id: pu-fear-scroll
+  name: Fear Scroll
+  icon: public/games/gilded-lock/icons/powerups/fear-scroll.svg
+  uses: 1
+  durationSec: 14
+  microElementIds:
+  - 90
+  - 94
+  - 99
+  - 100
+  target: Nearest living guard
+  summary: Generates a hidden flee trail away from the player and puts the guard into panicked fear sprint
+    for 14.0s with scream rings.
+  demos:
+  - gilded-lock
+  code:
+  - label: Gilded Lock powerup implementation
+    workspacePath: src/games/gilded-lock/powerups.ts
+    entryPoints:
+    - activatePowerup
+    - stepPowerups
+    - getPowerupHudSlots
+  - label: Powerup SVG icon asset
+    workspacePath: public/games/gilded-lock/icons/powerups/fear-scroll.svg
+    entryPoints: []
+  chimera: []
+- id: pu-light-suck
+  name: Light Suck
+  icon: public/games/gilded-lock/icons/powerups/light-suck.svg
+  uses: 1
+  durationSec: 16
+  microElementIds:
+  - 90
+  - 93
+  - 99
+  - 100
+  target: Smash point + all guards
+  summary: Shatters a light-draining glass cube, dimming room torches under a twilight veil and cutting
+    all guard vision ranges by 50% for 16.0s.
+  demos:
+  - gilded-lock
+  code:
+  - label: Gilded Lock powerup implementation
+    workspacePath: src/games/gilded-lock/powerups.ts
+    entryPoints:
+    - activatePowerup
+    - stepPowerups
+    - getPowerupHudSlots
+  - label: Powerup SVG icon asset
+    workspacePath: public/games/gilded-lock/icons/powerups/light-suck.svg
+    entryPoints: []
+  chimera: []
+- id: pu-amagaba-demon
+  name: Fake Amagaba Demon
+  icon: public/games/gilded-lock/icons/powerups/amagaba-demon.svg
+  uses: 1
+  durationSec: 30
+  microElementIds:
+  - 90
+  - 95
+  - 96
+  - 99
+  - 100
+  target: Area focal point + all living guards
+  summary: Opens a tokenless crimson-gold illusion portal for 30.0s, pulling all living guards (even across
+    locked gates) into perimeter seats facing it.
+  demos:
+  - gilded-lock
+  code:
+  - label: Gilded Lock powerup implementation
+    workspacePath: src/games/gilded-lock/powerups.ts
+    entryPoints:
+    - activatePowerup
+    - stepPowerups
+    - getPowerupHudSlots
+  - label: Powerup SVG icon asset
+    workspacePath: public/games/gilded-lock/icons/powerups/amagaba-demon.svg
+    entryPoints: []
+  chimera: []
+- id: pu-dash
+  name: Dash
+  icon: public/games/gilded-lock/icons/powerups/dash.svg
+  uses: 1
+  durationSec: 0
+  microElementIds:
+  - 90
+  - 91
+  - 100
+  target: Player
+  summary: Instant one-time wall-clamped escape burst up to 4 tiles forward along movement/facing vector
+    with fading ghost afterimages.
+  demos:
+  - gilded-lock
+  code:
+  - label: Gilded Lock powerup implementation
+    workspacePath: src/games/gilded-lock/powerups.ts
+    entryPoints:
+    - activatePowerup
+    - stepPowerups
+    - getPowerupHudSlots
+  - label: Powerup SVG icon asset
+    workspacePath: public/games/gilded-lock/icons/powerups/dash.svg
+    entryPoints: []
+  chimera: []
+- id: pu-silent-step
+  name: Silent Step
+  icon: public/games/gilded-lock/icons/powerups/silent-step.svg
+  uses: 1
+  durationSec: 20
+  microElementIds:
+  - 90
+  - 92
+  - 99
+  - 100
+  target: Player
+  summary: Sets player footstep sound budgets to 0 for 20.0s with a tight non-expanding acoustic foot
+    ring on each step.
+  demos:
+  - gilded-lock
+  code:
+  - label: Gilded Lock powerup implementation
+    workspacePath: src/games/gilded-lock/powerups.ts
+    entryPoints:
+    - activatePowerup
+    - stepPowerups
+    - getPowerupHudSlots
+  - label: Powerup SVG icon asset
+    workspacePath: public/games/gilded-lock/icons/powerups/silent-step.svg
+    entryPoints: []
+  chimera: []
+- id: pu-summon-lightning
+  name: Summon Lightning Scroll
+  icon: public/games/gilded-lock/icons/powerups/summon-lightning.svg
+  uses: 1
+  durationSec: 10
+  microElementIds:
+  - 90
+  - 97
+  - 98
+  - 99
+  - 100
+  target: Nearest living guard + player footsteps
+  summary: Strikes nearest living guard with a procedural lightning bolt for 3 HP + stun/hitstop, then
+    rolls 10.0s of thunder masking all footsteps (0 cost).
+  demos:
+  - gilded-lock
+  code:
+  - label: Gilded Lock powerup implementation
+    workspacePath: src/games/gilded-lock/powerups.ts
+    entryPoints:
+    - activatePowerup
+    - stepPowerups
+    - getPowerupHudSlots
+  - label: Powerup SVG icon asset
+    workspacePath: public/games/gilded-lock/icons/powerups/summon-lightning.svg
+    entryPoints: []
+  chimera: []

@@ -1,0 +1,76 @@
+schema_version: 2
+id: asset.severed-valleys.token-calculating-skull
+record_type: asset
+title: Token — Calculating Skull
+aliases:
+- SV_082_Relic_Calculating_Skull.png
+- SV_060_SV_060_Relic_Calculating_Skull.png
+status: canon
+visibility: internal
+summary: Graphic token depicting Calculating Skull (`SV_082_Relic_Calculating_Skull.png`).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Calculating Skull
+- SV_082_Relic_Calculating_Skull.png
+- relic-artifacts
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+- relic-artifacts
+canon_dependencies: []
+related_ids:
+- item.severed-valleys.calculating-skull
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_060_SV_060_Relic_Calculating_Skull.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 4c76ec207e5bc28b053b8260581297e014d20a6df42fcb5dfd3cda44e3e98dd5'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/items/SV_082_Relic_Calculating_Skull.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  notes: 'Original filename: SV_060_SV_060_Relic_Calculating_Skull.png. Original intake
+    SHA-256: 4c76ec207e5bc28b053b8260581297e014d20a6df42fcb5dfd3cda44e3e98dd5.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/items/SV_082_Relic_Calculating_Skull.png
+  media_type: image/jpeg
+  sha256: 4c76ec207e5bc28b053b8260581297e014d20a6df42fcb5dfd3cda44e3e98dd5
+  byte_size: 772154
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - item.severed-valleys.calculating-skull
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

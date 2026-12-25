@@ -1,0 +1,84 @@
+schema_version: 2
+id: creature.severed-valleys.skitter-leaper
+record_type: creature
+title: Skitter-Leaper
+aliases: []
+status: draft
+visibility: gm-only
+summary: An ethereal arachnid that blinks between the Material plane and the Shroud
+  to ambush travelers.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Skitter-Leaper
+- monstrosity
+tags:
+- creature
+- bestiary
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-phase-spider
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Skitter-Leaper
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  creature_kind: species
+  parent_creature_id: null
+  classification: monstrosity
+  sapience_notes: Not established by the current sources.
+  distinguishing_features:
+  - Iridescent blue-black chitin
+  - Ethereal phasing shimmer
+  - Needle-sharp mandibles
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - forest
+  - swamp
+  diet: Liquefied internal organs.
+  behavior: Shifts into the ethereal plane, maneuvers above prey, and drops with venomous
+    fangs.
+  society: Solitary
+  corruption_notes: Warped by necrotic fog.
+  harvested_material_item_ids: []
+mechanics:
+  system: dnd5e
+  dossier_status: complete
+  stat_block_references:
+  - 5e Core SRD
+  tactical_roles:
+  - striker
+  abilities:
+  - Darkvision 60ft
+  weaknesses:
+  - Radiant damage

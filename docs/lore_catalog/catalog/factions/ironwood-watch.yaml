@@ -1,0 +1,73 @@
+schema_version: 2
+id: faction.severed-valleys.ironwood-watch
+record_type: faction
+title: The Ironwood Watch
+aliases: []
+status: canon
+visibility: gm-only
+summary: Blackwood Basin's living boundary service, responsible for forest patrols,
+  road closures, rescue, and threats crossing the worked-wood line.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- The Ironwood Watch
+tags:
+- faction
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: THE FACTIONS
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Organization completed for Blackwood Basin Volume 1 on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  faction_kind: ranger guild
+  public_description: Blackwood Basin's living boundary service, responsible for forest
+    patrols, road closures, rescue, and threats crossing the worked-wood line.
+  symbols: []
+organization:
+  leader_ids:
+  - npc.severed-valleys.warden-kaelen-vane
+  - npc.severed-valleys.scout-captain-branoc-thorn
+  - npc.severed-valleys.scout-master-baelen
+  parent_faction_id: null
+  branch_faction_ids: []
+  territory_location_ids:
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.the-ironwood-watch
+  goals:
+  - Defend woodland borders and nearby settlements.
+  doctrines: []
+  methods: []
+  organization_notes: ''

@@ -1,0 +1,85 @@
+schema_version: 2
+id: asset.severed-valleys.token-pack-mule-draft-handler
+record_type: asset
+title: Token — Pack-Mule Draft Handler
+aliases:
+- SV_031_Pack_Mule_Draft_Handler.png
+- SV_019_Handler.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Abeni Kole, Draft Handler. Visual
+  evidence: A Black human woman with dense curls, work goggles pushed onto her head,
+  green wool, leather harness, gloves, and practical stable gear.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Pack-Mule Draft Handler
+- lantern-bearers-caravans-and-traders
+- graphic token
+- Abeni Kole, Draft Handler
+- SV_031_Pack_Mule_Draft_Handler.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-lantern-bearers-and-caravans
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.pack-mule-draft-handler
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_019_Handler.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 571ec1d448980c0729705f293f53964b502653512e90ee97a8a449534e4b9aa2'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_019_Handler.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_019_Handler.png. Original intake SHA-256: 571ec1d448980c0729705f293f53964b502653512e90ee97a8a449534e4b9aa2.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_031_Pack_Mule_Draft_Handler.png
+  media_type: image/png
+  sha256: 571ec1d448980c0729705f293f53964b502653512e90ee97a8a449534e4b9aa2
+  byte_size: 5539360
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.pack-mule-draft-handler
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

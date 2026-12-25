@@ -1,0 +1,44 @@
+id: 32
+name: Rewind a few seconds and replay the old path
+technicalName: Deterministic Input Replay & Time-Rewind Buffer
+tier: B
+domain: engine-sync
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/032-deterministic-input-replay-time-rewind.md
+aliases:
+- rewind
+- time travel
+- replay echo
+description: 'Records compact tick-stamped inputs for ghost races, kill-cams, or past-self co-op switch
+  puzzles. Pattern: Seeded xorshift32 + TypedArray ring.'
+howToUse: Hold R for up to four seconds. The readout reports time restored and changes to health, gate
+  progress and ghost state. Release to see the discarded route on the map.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Hollow Gate 4-second snapshot rewind
+  workspacePath: src/games/hollow-gate/sim.ts
+  entryPoints:
+  - recordFrame
+  - triggerRewind
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/032-deterministic-input-replay-time-rewind.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function save(input) {
+      replay[cursor] = { p: { ...p }, ghost: { ...ghost }, input, breakwall, pivot, turning, stage, t };
+      cursor = (cursor + 1) % replay.length;
+      count = Math.min(count + 1, replay.length);
+    }
+chimera: []
+demos:
+- hollow-gate

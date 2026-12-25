@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.hessa-vale
+record_type: npc
+title: Hessa Vale
+aliases:
+- Hessa Vale
+status: canon
+visibility: internal
+summary: 'Hessa Vale — Innkeeper, provisioner of warm hearths, and informal news broker. in Common Room & Tap counter, The Wayfarer''s Rest (Talon Outpost).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Hessa Vale
+- SV_165_Hessa_Vale.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-hessa-vale
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-hessa-vale
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Hessa Vale
+  lineage: 'Human Woman (she/her), mature alpine settler'
+  occupation: 'Innkeeper, provisioner of warm hearths, and informal news broker.'
+  location: 'Common Room & Tap counter, The Wayfarer''s Rest (Talon Outpost)'
+appearance:
+  visual_description: 'Innkeeper, provisioner of warm hearths, and informal news broker. (Human Woman (she/her), mature alpine settler). Depicted in token SV_165_Hessa_Vale.png.'
+personality:
+  traits: 'Pragmatic, unflappable, sharp-tongued with drunken guards, fiercely protective of travelers who pay in honest silver.'
+background:
+  history: 'Lost her family''s timber claim thirty years ago during a Shroud surge and built The Wayfarer''s Rest out of salvaged pine and fieldstone. Knows every guard captain and courier by name; trades stew and mulled cider for road conditions.'
+voice:
+  model_id: 'dd516bbe11284b7483e249c80932cec4'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

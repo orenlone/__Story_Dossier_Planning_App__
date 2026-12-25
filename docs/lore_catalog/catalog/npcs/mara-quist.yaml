@@ -1,0 +1,112 @@
+schema_version: 2
+id: npc.severed-valleys.mara-quist
+record_type: npc
+title: Mara Quist
+aliases:
+- DFA Forewoman Mara Quist
+- Mara Quist
+status: canon
+visibility: gm-only
+summary: Mara is the DFA's senior excavation forewoman, responsible for crews, shoring, lifting, and enforcing Nia's stop-work orders.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Mara Quist
+- DFA Forewoman Mara Quist
+- excavation forewoman
+- DFA excavation forewoman
+- Dwarf
+- SV_065_Mara_Quist_DFA_Forewoman.png
+- Blackwood Basin Volume 1
+tags:
+- npc
+- group-department-of-forbidden-archaeology
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-mara-quist
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Mara Quist
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 3: The Unauthorized Dig > NPCs and Factions > Mara Quist'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Dwarf
+  species_id: null
+  occupation: DFA excavation forewoman
+  narrative_roles:
+  - excavation forewoman
+  - DFA excavation forewoman
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A mature dark-skinned dwarf woman with gray-streaked braids, a stern expression, reinforced excavation leathers, a lantern, rolled shoring plans, and a brass plumb bob.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Mara is the DFA's senior excavation forewoman, responsible for crews, shoring, lifting, and enforcing Nia's stop-work orders.
+knowledge:
+  public_facts:
+  - She signs every support she installs and can identify the vibration of a failing chamber through her boots.
+  gm_only_facts:
+  - 'Mara is the DFA''s senior excavation forewoman, responsible for crews, shoring, lifting, and enforcing Nia''s stop-work orders. Brace Master: reaction grants resistance to falling debris or forced movement to nearby allies.'
+  secrets:
+  - She found a pre-Shattering payroll naming Quist workers at the Reliquary and has hidden it from her family.
+presentation:
+  personality: Gruff, meticulous, and openly protective of apprentices.
+  motivations:
+  - Fulfill the obligations of DFA excavation forewoman without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Compressed worksite phrases; praise arrives as a better tool assignment.
+  appearance: A mature dark-skinned dwarf woman with gray-streaked braids, a stern expression, reinforced excavation leathers, a lantern, rolled shoring plans, and a brass plumb bob.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Dwarf. Class/archetype: Fighter (Battle Master). CR 4; AC 18; HP 76; speed 30 ft.; PB +2. STR 18, DEX 12, CON 16, INT 11, WIS 14, CHA 12. Saves: Str +6, Con +5. Skills: Athletics +6, Intimidation +3, Perception +4. Traits: Second Wind; Action Surge (1/rest); Formation Fighter. Actions: Multiattack (2); martial weapon +6 (1d8+4); heavy crossbow +4 (1d10+2). Signature feature: Brace Master: reaction grants resistance to falling debris or forced movement to nearby allies. Languages: Common, Dwarvish. Token source: SV_065_Mara_Quist_DFA_Forewoman.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

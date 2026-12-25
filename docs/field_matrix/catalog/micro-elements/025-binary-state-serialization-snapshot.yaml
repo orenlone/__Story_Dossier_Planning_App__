@@ -1,0 +1,50 @@
+id: 25
+name: Send only changed positions
+technicalName: Binary State Serialization & Snapshot Diffing
+tier: A
+domain: engine-sync
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/025-binary-state-serialization-snapshot.md
+aliases:
+- binary diffs
+- snapshots
+- bandwidth
+- removals
+description: 'Packs entity state diffs directly into preallocated binary buffers for compact 10-20 Hz
+  network sync. Pattern: Zero-alloc ArrayBuffer delta packets.'
+howToUse: Enable Remote view. The byte counter reports changed records encoded as 6-byte little-endian
+  position or removal diffs.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Relay Siege snapshot & state
+  workspacePath: src/games/relay-siege/sim.ts
+  entryPoints:
+  - snapshotRelaySiege
+  language: typescript
+  snippet: |
+    export function snapshotRelaySiege(state: RelaySiegeState) {
+      return {
+        t: Math.round(state.t * 1000),
+        wave: state.wave,
+        relayHp: state.relayHp,
+        kills: state.kills,
+        alive: state.enemies.filter((e) => e.alive).length,
+        overdrive: state.turret.overdriveTimer > 0,
+        shield: state.turret.shieldTimer > 0,
+        drillChecksum: state.drill.checksum,
+        score: state.score,
+        finished: Boolean(state.finished),
+      };
+    }
+chimera: []
+demos:
+- relay-siege

@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-valen-sunstrider
+record_type: asset
+title: Token — Valen Sunstrider
+aliases:
+- SV_HIR_005_Valen_Sunstrider.png
+status: canon
+visibility: public
+summary: Companion hireling token for Valen Sunstrider, High Elf Wizard (Evocation).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+area_ids: []
+keywords:
+- Valen Sunstrider
+- hireling token
+- companion hireling
+- SV_HIR_005_Valen_Sunstrider.png
+tags:
+- token-backed
+- asset
+- token
+- hireling
+- companion
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc-hireling.severed-valleys.valen-sunstrider
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/hirelings/SV_HIR_005_Valen_Sunstrider.png
+  ingestion_batch_ids: []
+  creator: ''
+  source: Candy Shop 5e Hireling Token Collection
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from Candy Shop 5e token library under standard SV_HIR naming.
+  notes: 'Authoritative runtime filename: SV_HIR_005_Valen_Sunstrider.png (experimental hireling token stored in agro-5e/assets/tokens/hirelings/).'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/hirelings/SV_HIR_005_Valen_Sunstrider.png
+  media_type: image/png
+  sha256: 790a6be5317a260e58732e6b274f98677b5d8c06d0c655c42c2baf3765e12bb5
+  byte_size: 5980385
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc-hireling.severed-valleys.valen-sunstrider
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

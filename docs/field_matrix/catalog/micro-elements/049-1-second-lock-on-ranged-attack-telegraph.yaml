@@ -1,0 +1,57 @@
+id: 49
+name: Warn the player before an attack lands
+technicalName: 1-Second Lock-On Ranged Attack Telegraph
+tier: A
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/049-1-second-lock-on-ranged-attack-telegraph.md
+aliases:
+- telegraph
+- lock-on
+- warning line
+- dodge window
+description: 'Turns simple straight-line enemy shots into readable, high-tension dodge choreography. Pattern:
+  Lock spot → 1s telegraph → fire.'
+howToUse: Watch ranged enemies draw a line that intensifies for one second. Kill the attacker or use Q
+  before it fires.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Gilded Lock attack wind-up & interrupt
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints:
+  - strikeGuard
+  - tryBeginDagger
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/049-1-second-lock-on-ranged-attack-telegraph.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function hurtGuard(g) {
+      const backAttack=!g.alerted && Math.abs(A.angle(direction(g,p)-g.a))>Math.PI*.59;
+      g.hp=Math.max(0,g.hp-(backAttack?2:1));
+      g.flash=.18;g.wind=0;g.stun=.29;g.cool=.57;
+      sparks.burst(g.x,g.y,12,"#eac784",95);api.sound.effect("hit");
+      if(!g.hp){
+        takedowns++;g.nav=null;g.sight=false;g.alerted=false;g.mode="down";
+        events.add(t,backAttack?"Quiet takedown from behind on "+g.name.toLowerCase()+".":g.name+" was defeated in melee.");
+        return;
+      }
+      g.seen={x:p.x,y:p.y};g.lost=0;g.dest=g.seen;
+      if(g.mode!=="chase") {
+        change(g,"chase","");
+        events.add(t,g.name+" felt the dagger and turned toward you.");
+      }
+    }
+chimera: []
+demos:
+- gilded-lock
+- relay-siege

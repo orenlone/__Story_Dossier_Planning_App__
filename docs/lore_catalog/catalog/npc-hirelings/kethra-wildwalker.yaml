@@ -1,0 +1,94 @@
+schema_version: 2
+id: npc-hireling.severed-valleys.kethra-wildwalker
+record_type: npc-hireling
+title: Kethra Wildwalker
+aliases:
+- Wildwalker
+status: canon
+visibility: public
+summary: Towering Goliath frontline brawler and acrobat whose tremendous physical strength, crowbar leverage, and momentum charges breach obstacles and anchor heavy machinery.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Hireling
+- Goliath
+- Barbarian
+- Kethra Wildwalker
+- companion hireling
+- SV_HIR_003_Kethra_Wildwalker.png
+tags:
+- npc-hireling
+- companion
+- hireling
+- token-backed
+- oakhaven
+- blackwood-basin
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-kethra-wildwalker
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  pronouns: she/her
+  ancestry_or_species: Goliath
+  species_id: null
+  occupation: Barbarian (Berserker) / Monk Brawler
+  narrative_roles:
+  - Companion Hireling
+  - Expedition Specialist
+  distinguishing_features:
+  - "Mottled stone-grey skin etched with deep mountain clan lithic scarification."
+  - "Cropped dark hair, muscular physique clad in studded hide and reinforced iron bracers."
+  - "Carries heavy iron pry-bars and reinforced climbing ropes slung across her broad shoulders."
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: 'Available for expedition contracts originating from Oakhaven and the Basin frontiers.'
+knowledge:
+  public_facts:
+  - "Known in Oakhaven as a reliable expedition companion available for contract."
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: "Fearless, boisterous, directly confronts danger with physical breakthrough rather than caution."
+  motivations:
+  - "Fulfilling expeditionary contracts with professional distinction."
+  - "Surviving the supernatural hazards of the Severed Valleys."
+  voice_notes: "Boisterous brawler shouts, athletic callouts, battle roars during physical breakthroughs."
+  appearance: "Imposing Goliath woman standing nearly seven feet tall, corded muscle and weathered mountain attire."
+mechanics:
+  system: 5e
+  dossier_status: complete
+  actor_notes: "Brute-force specialist. Executes spline charges, emergency gear jams, heroic body-blocks, rope-span Acrobatics, and heavy Athletics leverage checks on frozen valves and massive stone turntables."
+  stat_block_ids: []
+provenance:
+  source_type: operator-authored
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261111-hireling-tokens-and-dossiers
+  creator: ''
+  source: Severed Valleys Companion Hirelings Dossier Register
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Fully articulated into canonical Lore Catalog npc-hireling schema with complete visual and behavioral dossiers.
+  notes: 'Canonical companion hireling record backed by token SV_HIR_003_Kethra_Wildwalker.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+
+voice:
+  model_id: 'NA'

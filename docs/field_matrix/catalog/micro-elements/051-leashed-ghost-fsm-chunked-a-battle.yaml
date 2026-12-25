@@ -1,0 +1,51 @@
+id: 51
+name: Wake, chase, and return a leashed ghost
+technicalName: Leashed Ghost FSM, Chunked A* & Battle Circle
+tier: A
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/051-leashed-ghost-fsm-chunked-a-battle.md
+aliases:
+- ghost AI
+- guard investigation
+- pursuit
+- battle circle
+- finite state machine
+description: '4-state ghost wake/leash FSM, 500 ms chunked A* in corridors, and Battle Circle rings so
+  melee mobs never dogpile. Pattern: Inverted Clyde tether + melee slots.'
+howToUse: Enter the haunt zone and break sight to make the ghost return home. Four states, a leash and
+  periodic corridor A* are active. Arena's Spatial hash view also shows six melee attack sectors.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Hollow Gate leashed haunt FSM
+  workspacePath: src/games/hollow-gate/sim.ts
+  entryPoints:
+  - stepHollowGate
+  - hasHollowLos
+  language: typescript
+  snippet: |
+    export function hasHollowLos(state: HollowGateState, ax: number, ay: number, bx: number, by: number): boolean {
+      const d = dist(ax, ay, bx, by);
+      if (d < 1) return true;
+      const res = raycastWithGate(state, ax, ay, angleTo(ax, ay, bx, by), d);
+      return res.dist >= d - 2;
+    }
+- label: Gilded Lock sentry pursuit & search
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints:
+  - setGuardMode
+  - stepGildedLock
+chimera: []
+demos:
+- hollow-gate
+- gilded-lock
+- reedwater

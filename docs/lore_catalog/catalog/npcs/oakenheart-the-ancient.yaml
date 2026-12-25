@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.oakenheart-the-ancient
+record_type: npc
+title: Oakenheart the Ancient
+aliases:
+- Oakenheart the Ancient
+status: canon
+visibility: internal
+summary: 'Oakenheart the Ancient — Ancient guardian ally of Ansel Vey; protects the underground vegetation and natural cavern pools. in Map 1C-v1 (Subterranean Grove & Natural Cavern Spring).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Oakenheart the Ancient
+- SV_187_Oakenheart_the_Ancient.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-oakenheart-the-ancient
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-oakenheart-the-ancient
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Oakenheart the Ancient
+  lineage: 'Treant (he/they), living ironwood bark, moss beard, root-tangled limbs'
+  occupation: 'Ancient guardian ally of Ansel Vey; protects the underground vegetation and natural cavern pools.'
+  location: 'Map 1C-v1 (Subterranean Grove & Natural Cavern Spring)'
+appearance:
+  visual_description: 'Ancient guardian ally of Ansel Vey; protects the underground vegetation and natural cavern pools. (Treant (he/they), living ironwood bark, moss beard, root-tangled limbs). Depicted in token SV_187_Oakenheart_the_Ancient.png.'
+personality:
+  traits: 'Immeasurably slow, deliberate, resonant rumbling voice; protective of living saplings, intolerant of torches and axes.'
+background:
+  history: 'An ancient ironwood treant whose root-system was intertwined with the mountain''s subterranean water-courses before the Shattering. Bound in friendship to Ansel Vey.'
+voice:
+  model_id: 'fefa992ce11a46b39b59c2f4cc7a62bf'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

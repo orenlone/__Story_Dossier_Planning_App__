@@ -1,0 +1,93 @@
+schema_version: 2
+id: npc.severed-valleys.ivo-vale
+record_type: npc
+title: Babatunde Aderin
+aliases:
+- Ivo Vale
+status: canon
+visibility: gm-only
+summary: Older Oakhaven resident whose missing mother or grandmother was part of Thessa’s caravan.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Babatunde Aderin
+- Ivo Vale
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_114_Babatunde_Aderin.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-ivo-vale
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 9: The Chrono-Draft > NPCs and Factions > Babatunde Aderin'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 45: The Time-Skip Caravan > NPCs and Factions > Babatunde Aderin'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: retired traveler
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Elder Yoruba-inspired human with deep dark-brown skin, close silver beard, indigo-and-gold mantle, melancholy eyes, and an heirloom compass.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Elder Yoruba-inspired human with deep dark-brown skin, close silver beard, indigo-and-gold mantle, melancholy eyes, and an heirloom compass.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Ranger / retired traveler. Token source: SV_114_Babatunde_Aderin.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

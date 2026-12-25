@@ -1,0 +1,32 @@
+id: 87
+name: Expose live stealth posture, floor surface, and noise budget telemetry
+technicalName: Dev Live-Sim Posture, Surface & Acoustics Telemetry
+tier: B
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/087-dev-live-sim-posture-surface-acoustics-telemetry.md
+overlapsWith:
+- 47
+- 105
+- 122
+overlapGuide: 'Passive telemetry readout of #47 acoustics inside #105 Inspector. For active side-by-side
+  tile-count comparison of Sneak/Walk/Sprint budgets, use #122.'
+description: Headless stealth readout tracking current movement stance (`Standing / Sneaking / Walking
+  / Dashing`), underfoot acoustic terrain (`Carpet` vs `Stone`), remaining lure pebbles, and the exact
+  sound-cost budget of the last emitted noise—surfaced in the Dev `Live Sim` tab so the player header
+  stays clean.
+howToUse: Return structured stealth/acoustics fields from `game.inspect(state)` and render them inside
+  `InspectorDrawer.tsx`.
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

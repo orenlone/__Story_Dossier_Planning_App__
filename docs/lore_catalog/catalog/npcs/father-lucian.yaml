@@ -1,0 +1,165 @@
+schema_version: 2
+id: npc.severed-valleys.father-lucian
+record_type: npc
+title: Father Lucian
+aliases: []
+status: canon
+visibility: gm-only
+summary: Lucian is Oakhaven's senior field healer, a truth-teller within the Parish, and a locked participant in Scourge.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Father Lucian
+- parish priest and healer
+- Parish priest and healer
+- Tiefling
+- Blackwood Basin Volume 1
+- SV_061_Father_Lucian_Parish_Priest.png
+tags:
+- npc
+- group-oakhaven-governance-and-parish
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-father-lucian
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Father Lucian
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 5: The Letter of Initiation > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 6: The Arithmetic of Charity > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 11: The Wedding of Oakhaven > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 13: The Bitter Widow > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 15: The Healer’s Curse > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 24: The Mimic Snarf > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 41: The Duplicate > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 48: The Forgotten Child > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 50: The Predator’s Shadow > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 56: The Parish of the Dawn’s Lie > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 66: The Manifestation of Bread > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 83: The False Return > NPCs and Factions > Father Lucian'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Tiefling
+  species_id: null
+  occupation: Parish priest and healer
+  narrative_roles:
+  - parish priest and healer
+  - Parish priest and healer
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A dark-skinned tiefling man with curved horns, gray beard, ornate blue vestments, and a silver incense or healing vessel.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.parish-of-the-dawn
+  relationship_ids:
+  - relationship.severed-valleys.zara-and-parish-team
+  event_ids: []
+  chronology_notes: Lucian is Oakhaven's senior field healer, a truth-teller within the Parish, and a locked participant in Scourge.
+knowledge:
+  public_facts:
+  - He offers warded refuge without treating possession, curse, or lineage as guilt.
+  gm_only_facts:
+  - 'Lucian is Oakhaven''s senior field healer, a truth-teller within the Parish, and a locked participant in Scourge. Merciful Ward: healing also ends frightened or suppresses possession until the next turn.'
+  secrets:
+  - He knows Zara's ward stones came from the Reliquary and fears the same link that empowers them can open the threshold.
+presentation:
+  personality: Patient, compassionate, and openly skeptical of institutions that protect reputation over people.
+  motivations:
+  - Fulfill the obligations of Parish priest and healer without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Low, reassuring questions; never calls pain a lesson.
+  appearance: A dark-skinned tiefling man with curved horns, gray beard, ornate blue vestments, and a silver incense or healing vessel.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Tiefling. Class/archetype: Cleric (Life Domain). CR 7; AC 18; HP 104; speed 30 ft.; PB +3. STR 14, DEX 12, CON 16, INT 14, WIS 19, CHA 17. Saves: Wis +7, Cha +6. Skills: Insight +7, Medicine +7, Religion +5. Traits: Spellcasting (9th-level cleric); Channel Divinity (2/rest); Aura of Resolve. Actions: Multiattack or spell; mace +5 (1d6+2 plus 1d8 radiant); spell save DC 15. Signature feature: Merciful Ward: healing also ends frightened or suppresses possession until the next turn. Languages: Common, Infernal. Token source: SV_061_Father_Lucian_Parish_Priest.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

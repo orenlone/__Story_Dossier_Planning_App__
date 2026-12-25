@@ -1,0 +1,122 @@
+schema_version: 2
+id: npc.severed-valleys.echo-knight-leader
+record_type: npc
+title: Echo Marshal Ossa-9
+aliases:
+- Echo Knight Leader
+status: canon
+visibility: gm-only
+summary: Ossa-9 is a sapient command echo recovered from a pre-Shattering defense
+  lattice, distinct from the rank-and-file Tal-3 projection.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Echo Knight Leader
+- Agromantic command projection
+- Echo Marshal Ossa-9
+- Dwarf (Agromantic echo)
+- Blackwood Basin Volume 1
+- SV_032_Echo_Knight.png
+tags:
+- npc
+- group-silver-stag-and-spectral-patrols
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-echo-knight-leader
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Echo Knight Leader
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Dwarf (Agromantic echo)
+  species_id: null
+  occupation: Agromantic command projection
+  narrative_roles:
+  - Agromantic command projection
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A fully enclosed black-and-silver armored figure with cyan-lit eyes, angular plate,
+    and the stillness of a preserved military projection.
+continuity:
+  current_status: active spectral existence
+  home_location_id: location.severed-valleys.blackwood-basin
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids:
+  - faction.severed-valleys.agromancers
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Ossa-9 is a sapient command echo recovered from a pre-Shattering
+    defense lattice, distinct from the rank-and-file Tal-3 projection.
+knowledge:
+  public_facts:
+  - She can reconstruct fragments of pre-Shattering battlefield geometry when given
+    current landmarks.
+  gm_only_facts:
+  - 'Ossa-9 is a sapient command echo recovered from a pre-Shattering defense lattice,
+    distinct from the rank-and-file Tal-3 projection. Vector Command: reposition up
+    to three allies 10 feet and grant one an immediate weapon attack.'
+  secrets:
+  - Her ninth iteration contains memories deliberately deleted from the first eight.
+presentation:
+  personality: Tactical, literal, and slowly learning that living people can revise
+    a plan.
+  motivations:
+  - Fulfill the obligations of Agromantic command projection without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Numbered reports; pauses before using a person's chosen name.
+  appearance: A fully enclosed black-and-silver armored figure with cyan-lit eyes,
+    angular plate, and the stillness of a preserved military projection.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Dwarf (Agromantic echo). Class/archetype: Fighter (Battle Master).
+    CR 8; AC 18; HP 136; speed 0 ft., fly 40 ft. (hover); PB +3. STR 18, DEX 16, CON
+    18, INT 15, WIS 18, CHA 19. Saves: Con +7, Wis +7, Cha +7. Skills: History +5,
+    Perception +7, Persuasion +7. Traits: Incorporeal Movement; Magic Resistance;
+    Oathbound Commander; Legendary Resistance (1/day). Actions: Multiattack (3); spectral
+    weapon +7 (2d10+4 force); Command the Crossing (recharge 5–6). Signature feature:
+    Vector Command: reposition up to three allies 10 feet and grant one an immediate
+    weapon attack. Languages: Common, Dwarvish. Token source: SV_032_Echo_Knight.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

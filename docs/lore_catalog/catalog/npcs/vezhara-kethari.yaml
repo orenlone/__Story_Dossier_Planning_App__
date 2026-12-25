@@ -1,0 +1,46 @@
+schema_version: 2
+id: npc.severed-valleys.vezhara-kethari
+record_type: npc
+title: "Vezhara Kethari"
+aliases:
+- "Vezhara Kallix"
+- "Cora Bell"
+status: canon
+visibility: gm-only
+summary: "Half-Orc surveyor and artisan in Oakhaven; elder sister of surveyor artisan Maresh Kethari (SV_122) and aunt to Seyra Kethari (SV_107). Recognizes details concerning survey equipment not yet installed."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- "Vezhara Kethari"
+- "Vezhara Kallix"
+- "Cora Bell"
+- "SV_099_Vezhara_Kethari.png"
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- volume-2-queue
+- token-backed
+identity:
+  ancestry_or_species: "Half-Orc"
+  gender_presentation: "Woman"
+  pronouns: "she/her"
+  distinguishing_features:
+  - "Small lower tusks with polished bronze caps"
+  - "Olive-brown skin with fine silver freckles across bridge of nose"
+  - "Braided violet-black hair"
+  - "Spectacles and brass survey tools"
+presentation:
+  appearance: "An intelligent, observant Half-Orc surveyor in tailored leather-and-wool work coat, brass calipers, and field journals."
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.maresh-kethari
+- npc.severed-valleys.seyra-kethari
+- npc.severed-valleys.vezha-the-fox-kethari
+
+voice:
+  model_id: 'NA'

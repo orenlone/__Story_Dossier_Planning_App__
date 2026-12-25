@@ -1,0 +1,95 @@
+id: 1
+name: Send live actions and pick one referee
+technicalName: Ephemeral Socket Bus & Single-GM Guard
+tier: A
+domain: foundry-core
+track: native-foundry
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/001-ephemeral-socket-bus-single-gm-guard.md
+foundryNote: Native Foundry Socket.IO bus (`module.<id>`); use BroadcastChannel/WebSocket adapter on Owlbear
+  or Standalone.
+aliases:
+- socket messages
+- active GM
+- match authority
+- live events
+description: 'Broadcasts 10-20 Hz arcade events without LevelDB writes; gates authority on game.user.isActiveGM.
+  Pattern: Zero-DB Socket.IO v4 + local echo.'
+howToUse: Turn on Remote view and raise Latency. The Pilot and Active GM exchange delayed in-page events.
+  Only the GM loop applies damage and emits state.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Mock Foundry Socket.IO Bus
+  workspacePath: server/foundryBus.ts
+  entryPoints:
+  - MockFoundryBusCore
+  - attachMockFoundryBus
+  language: typescript
+  snippet: |
+    export class MockFoundryBusCore {
+      private readonly rooms = new Map<string, RoomInternal>();
+
+      public getOrCreateRoom(room: string): RoomInternal {
+        let r = this.rooms.get(room);
+        if (!r) {
+          r = {
+            peers: new Map(),
+            activeGMId: null,
+            latencyMs: 0,
+            ephemeralCount: 0,
+            milestones: [],
+          };
+          this.rooms.set(room, r);
+        }
+        return r;
+      }
+
+      public join(room: string, peerId: string, name: string, role: 'gm' | 'player' = 'gm'): FoundryBusRoomState {
+        const r = this.getOrCreateRoom(room);
+        const peer: FoundryPeer = {
+          id: peerId,
+          name,
+          role,
+    // ...
+- label: Client Socket.IO wrapper
+  workspacePath: src/shell/foundryClient.ts
+  entryPoints:
+  - FoundryBusClient
+  language: typescript
+  snippet: |
+    export class FoundryBusClient {
+      private socket: Socket | null = null;
+      private room = 'foundry-arcade-lab';
+      private snapshot: FoundryClientSnapshot = {
+        connected: false,
+        peerId: null,
+        isActiveGM: true, // Fallback to local Active GM if offline
+        roomState: null,
+      };
+      private readonly listeners = new Set<(s: FoundryClientSnapshot) => void>();
+      private readonly channelHandlers = new Set<(event: unknown) => void>();
+
+      public connect(room = 'foundry-arcade-lab', name = 'Table Host'): void {
+        if (typeof window === 'undefined' || this.socket) return;
+        this.room = room;
+        this.socket = io({
+          transports: ['websocket', 'polling'],
+          reconnectionAttempts: 5,
+        });
+
+        this.socket.on('connect', () => {
+          this.snapshot = {
+            ...this.snapshot,
+            connected: true,
+    // ...
+chimera: []
+demos:
+- relay-siege

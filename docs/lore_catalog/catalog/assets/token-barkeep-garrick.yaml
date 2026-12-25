@@ -1,0 +1,72 @@
+schema_version: 2
+id: asset.severed-valleys.token-barkeep-garrick
+record_type: asset
+title: Token — Barkeep Garrick
+aliases:
+- SV_089_Barkeep_Garrick.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Barkeep Garrick. Visual evidence: A burly bald Earth Genasi man with obsidian-slate skin, subtle gold mineral fissures, a thick beaded black beard, leather apron, ale jug, and brass ladle.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Barkeep Garrick
+- Blackwood Basin token
+- graphic token
+- SV_089_Barkeep_Garrick.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- token-backed
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.barkeep-garrick
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/SV_089_Barkeep_Garrick.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Agro 5e authoritative Blackwood Basin token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from the Agro 5e authoritative runtime token library; no image transformation performed.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10; image bytes were not altered.
+  notes: 'Authoritative runtime filename: SV_089_Barkeep_Garrick.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_089_Barkeep_Garrick.png
+  media_type: image/png
+  sha256: 1af9f50d2383360837a38b488f58feccea18916a17b1fdc7db3513be95ed8e1e
+  byte_size: 1913357
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.barkeep-garrick
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

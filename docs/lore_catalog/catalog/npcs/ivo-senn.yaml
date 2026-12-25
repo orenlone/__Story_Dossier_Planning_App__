@@ -1,0 +1,88 @@
+schema_version: 2
+id: npc.severed-valleys.ivo-senn
+record_type: npc
+title: Kazrik Dorrum
+aliases:
+- Ivo Senn
+status: canon
+visibility: gm-only
+summary: Dwarven quarry worker who experienced the relic and lost an important personal memory.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Kazrik Dorrum
+- Ivo Senn
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_113_Kazrik_Dorrum.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-ivo-senn
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 32: The Fossilized Thought > NPCs and Factions > Kazrik Dorrum'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Shield Dwarf
+  species_id: null
+  occupation: quarry veteran
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Weathered bronze Shield Dwarf with scarred bald brow, slate-gray braided beard, mining leathers, iron bracers, and a pale memory crystal.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Weathered bronze Shield Dwarf with scarred bald brow, slate-gray braided beard, mining leathers, iron bracers, and a pale memory crystal.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Fighter / quarry veteran. Token source: SV_113_Kazrik_Dorrum.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

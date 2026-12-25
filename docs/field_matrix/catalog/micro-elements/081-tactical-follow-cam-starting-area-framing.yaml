@@ -1,0 +1,32 @@
+id: 81
+name: Follow the player smoothly and toggle close-up vs fit view (V)
+technicalName: Tactical Follow Cam, Starting-Area Framing & Zoom Toggle (V)
+tier: A
+domain: vtt-presentation
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/081-tactical-follow-cam-starting-area-framing-zoom.md
+overlapsWith:
+- 106
+- 107
+- 112
+overlapGuide: 'Core camera controller. Pair with #107 for initial starting-room coordinate framing, #112
+  for continuous mouse-wheel zoom, and #106 for the fixed viewport container.'
+description: Smooth exponentially damped follow camera (`src/core/camera.ts`) that opens framed on the
+  active area's starting region, tracks the player cleanly inside the fixed viewport, and toggles between
+  close-up (`follow`) and shrink-to-fit (`fit`) via `V` with unified `screenToWorld` / `worldToScreen`
+  projection.
+howToUse: Instantiate `TacticalCamera` in the shell, pass `followVisibleTiles`, and convert all pointer
+  coordinates through `camera.screenToWorld`.
+code:
+- label: 2.0 reference (camera.ts)
+  workspacePath: src/core/camera.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

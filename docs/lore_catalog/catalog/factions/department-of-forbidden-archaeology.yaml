@@ -1,0 +1,85 @@
+schema_version: 2
+id: faction.severed-valleys.department-of-forbidden-archaeology
+record_type: faction
+title: Department of Forbidden Archaeology
+aliases:
+- DFA
+- DOFA
+status: canon
+visibility: gm-only
+summary: An Agromancer-linked, mixed-discipline investigation team headquartered in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts, operating field offices across the world—including Blackwood Basin—to investigate pre-Shattering sites under survey, medical, logistics, and containment rules.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Department of Forbidden Archaeology
+- DFA
+- DOFA
+tags:
+- faction
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Department of Forbidden Archaeology
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: NPCs and Factions
+  evidence_kind: aggregated
+  notes: ''
+- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Organization completed for Blackwood Basin Volume 1 on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Headquarters is in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts, NOT Blackwood Basin. location_ids remains location.severed-valleys.unassigned pending ingestion of The Nacre Crown and Lumenreach into the Lore Catalog.'
+identity:
+  faction_kind: research organization
+  public_description: An Agromancer-linked, mixed-discipline investigation team headquartered in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts, maintaining field offices such as the Blackwood Basin office to investigate pre-Shattering sites under survey, medical, logistics, and containment rules.
+  symbols: []
+organization:
+  leader_ids:
+  - npc.severed-valleys.elias-thorne
+  - npc.severed-valleys.nia-okoye
+  parent_faction_id: null
+  branch_faction_ids: []
+  territory_location_ids: []
+  goals:
+  - Investigate forbidden archaeology and Agromantic remains.
+  doctrines: []
+  methods: []
+  organization_notes: 'Headquartered in Lumenreach (H7, The Nacre Crown) at the Hall of Recovered Arts; Blackwood Basin hosts a field office rather than the DFA''s headquarters. Re-anchor location_ids to Lumenreach once The Nacre Crown locations are ingested.'

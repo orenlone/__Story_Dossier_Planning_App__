@@ -1,0 +1,77 @@
+schema_version: 2
+id: item.severed-valleys.thornes-fog-recorder
+record_type: item
+title: Thorne's Fog Recorder
+aliases:
+- Fog Recorder
+- Thornes Fog Recorder
+status: canon
+visibility: gm-only
+summary: An Agromantic instrument (`SV_086_Relic_Thornes_Fog_Recorder.png`) reconstructed by Elias Thorne and Malik Vance in Blackwood Basin that records and reveals anomalous voices and signals within the Shroud fog.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Thorne's Fog Recorder
+- Fog Recorder
+- Thornes Fog Recorder
+- SV_086_Relic_Thornes_Fog_Recorder.png
+- relic
+tags:
+- item
+- relic
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-thornes-fog-recorder
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Thorne's Fog Recorder
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+item:
+  identity:
+    item_kind: relic
+    unique: true
+    rarity_or_significance: Unique adventure relic; detailed mechanics remain draft.
+    creator_ids: []
+  ownership:
+    current_owner_ids: []
+    current_location_ids:
+    - location.severed-valleys.severed-valleys
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: ''
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: ''
+  adventure_functions:
+  - Records or reveals anomalous voices and signals within fog phenomena.

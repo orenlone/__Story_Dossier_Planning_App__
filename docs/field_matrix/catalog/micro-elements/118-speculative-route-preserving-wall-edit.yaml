@@ -1,0 +1,30 @@
+id: 118
+name: Reject any wall edit that cuts off a required enemy or player route
+technicalName: Speculative Route-Preserving Wall Edit Validator
+tier: A
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/118-speculative-route-preserving-wall-edit-validator.md
+overlapsWith:
+- 47
+- 117
+overlapGuide: 'Global reachability guard built directly atop #47 flow fields. Pair with #117 clearance
+  checks for complete anti-cheese live maze building.'
+description: Tentatively applies a wall/rock edit, rebuilds the Dijkstra routing field, and checks every
+  spawn entrance and living enemy against the objective; if any loses its route, restores the original
+  tile immediately.
+howToUse: 'Toggle tile → rebuild #47 flow field → assert finite distance for all spawns & actors → commit
+  or revert.'
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/briarwatch/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- briarwatch

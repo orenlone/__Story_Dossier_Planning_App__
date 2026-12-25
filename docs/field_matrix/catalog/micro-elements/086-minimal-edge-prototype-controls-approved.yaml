@@ -1,0 +1,29 @@
+id: 86
+name: Isolate prototype controls and switch approved CSS themes
+technicalName: Minimal Edge Prototype Controls & Approved Theme Switcher
+tier: B
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/086-minimal-edge-prototype-controls-approved-theme-switcher.md
+overlapsWith:
+- 104
+overlapGuide: '#86 covers the approved company CSS theme switcher and minimal prototype dock; #104 formalizes
+  the hard boundary between GM-only Foundry controls and disposable dev controls.'
+description: Isolates prototype navigation (`Game List`, `Catalog & Recipes`, `Dev`) in a temporary dock
+  and places the per-game 3-theme company CSS style `<select>` (`public/vendor/themes/` + `docs/themes/`)
+  inside GM Controls.
+howToUse: Bind `--theme-*` semantic tokens from `themes.all.css` and persist per-game selected theme via
+  `resolveGameThemeId`.
+code:
+- label: Catalog spec (086-minimal-edge-prototype-controls-approved-theme-switcher.md)
+  workspacePath: catalog/elements/086-minimal-edge-prototype-controls-approved-theme-switcher.md
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

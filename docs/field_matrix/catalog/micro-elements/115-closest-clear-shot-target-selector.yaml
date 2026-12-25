@@ -1,0 +1,30 @@
+id: 115
+name: Pick the closest enemy that passes a clear-shot check
+technicalName: Closest Clear-Shot Target Selector
+tier: A
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/115-closest-clear-shot-target-selector.md
+overlapsWith:
+- 41
+- 97
+- 114
+overlapGuide: 'Direct partner to #114: #114 filters eligibility, #115 ranks eligible targets. Unlike #97
+  lightning (which hits nearest regardless of walls), #115 respects line-of-sight cover.'
+description: 'Selects the nearest enemy that passes #114 clear-shot verification. If the closest enemy
+  is tucked behind cover, a farther visible enemy is targeted instead.'
+howToUse: 'Filter living enemies within range through #114 `hasClearShot`, then pick the minimum squared
+  distance.'
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/briarwatch/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- briarwatch

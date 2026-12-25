@@ -1,0 +1,91 @@
+﻿schema_version: 2
+id: npc.severed-valleys.mara-vey
+record_type: npc
+title: Sylvara Aeshyn
+aliases:
+- Mara Vey
+status: canon
+visibility: gm-only
+summary: Searcher or relative helping recover those lost in the woods.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Sylvara Aeshyn
+- Mara Vey
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_125_Sylvara_Aeshyn.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-mara-vey
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 50: The Predator’s Shadow > NPCs and Factions > Sylvara Aeshyn'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 55: The Ghost Woods’ Bloom > NPCs and Factions > Sylvara Aeshyn'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Wood Elf
+  species_id: null
+  occupation: search leader
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Adult Wood Elf with deep umber skin, cropped silver-black curls, weathered search cloak, climbing rope, signal lantern, and a map marked with missing-person trails.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Adult Wood Elf with deep umber skin, cropped silver-black curls, weathered search cloak, climbing rope, signal lantern, and a map marked with missing-person trails.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Ranger / search leader. Token source: SV_125_Sylvara_Aeshyn.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

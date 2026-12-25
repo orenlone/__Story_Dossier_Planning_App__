@@ -1,0 +1,88 @@
+schema_version: 2
+id: creature.severed-valleys.electric-rock-golem
+record_type: creature
+title: Electric Rock Golem
+aliases:
+- Lightning Slate Golem
+- Galvanic Stone Golem
+status: canon
+visibility: gm-only
+summary: A massive construct of fractured granite and agromantic slate surging with
+  crackling blue planar electricity.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Electric Rock Golem
+- stone golem
+- construct
+- agromancy lightning
+- SVB_026_Electric_Rock_Golem.png
+tags:
+- creature
+- construct
+- agromancy-engine
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-electric-rock-golem
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_026_Electric_Rock_Golem.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys beast intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 canonical catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Token source: SVB_026_Electric_Rock_Golem.png (assets/tokens/beasts/SVB_026_Electric_Rock_Golem.png).'
+identity:
+  creature_kind: species
+  parent_creature_id: null
+  classification: construct
+  sapience_notes: Programmed automaton driven by agromantic lightning nodes.
+  distinguishing_features:
+  - Craggy slate and granite boulder body with crackling electric blue fissures
+  - Glowing molten amber eye slits
+  - Immense crushing weight and electrical discharge
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - ancient-quarries
+  - mountain-passes
+  - agromancy-ruins
+  diet: Consumes residual agromantic ley charges.
+  behavior: Guards ancient quarry thresholds; discharges arc lightning when approached.
+  society: Solitary construct sentinel.
+  corruption_notes: Construct; impervious to biological corruption.
+  harvested_material_item_ids: []
+mechanics:
+  system: dnd5e
+  dossier_status: complete
+  stat_block_references:
+  - 5e Core SRD
+  tactical_roles:
+  - brute
+  - controller
+  abilities:
+  - Lightning Discharge
+  - Immutable Form
+  - Magic Resistance
+  weaknesses: []

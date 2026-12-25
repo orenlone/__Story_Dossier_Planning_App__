@@ -1,0 +1,36 @@
+id: 34
+name: Pass frames between threads through a ring
+technicalName: Wait-Free SPSC Ring Buffer (Atomics)
+tier: C
+domain: engine-sync
+track: standalone-worker
+coverage: Conditional
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/034-wait-free-spsc-ring-buffer-atomics.md
+foundryNote: Uses SharedArrayBuffer + Atomics wait-free ring buffers requiring COOP/COEP headers unavailable
+  in default Foundry VTT hosting.
+overlapsWith:
+- 26
+- 35
+- 68
+overlapGuide: 'High-throughput inter-thread transport for #26/#35/#68 in Standalone apps. On Foundry/Owlbear,
+  stay single-threaded or pass small structured-clone messages.'
+aliases:
+- SPSC
+- Atomics
+- wait-free queue
+description: 'Streams real-time audio or simulation frames across threads with zero postMessage serialization
+  overhead. Pattern: Lock-free Worker-to-AudioWorklet stream.'''
+howToUse: Do not select for Foundry VTT builds (Uses SharedArrayBuffer + Atomics wait-free ring buffers
+  requiring COOP/COEP headers unavailable in default Foundry VTT hosting.). Use in standalone builds when
+  appropriate.
+portabilityNotes: Uses SharedArrayBuffer + Atomics wait-free ring buffers requiring COOP/COEP headers
+  unavailable in default Foundry VTT hosting.
+code:
+- label: Catalog spec (034-wait-free-spsc-ring-buffer-atomics.md)
+  workspacePath: catalog/elements/034-wait-free-spsc-ring-buffer-atomics.md
+  entryPoints: []
+chimera: []
+demos: []

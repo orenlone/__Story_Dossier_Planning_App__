@@ -1,0 +1,62 @@
+schema_version: 2
+id: npc.severed-valleys.master-artificer-corin-nareth
+record_type: npc
+title: Master Artificer Corin Nareth
+aliases:
+- Master Artificer Corin Nareth
+status: canon
+visibility: internal
+summary: Master Artificer Corin Nareth — Chief engineer forced to maintain the bound
+  fire elemental boiler heating the upper fortress. in Map 1B-v1, Room B03/B04 (Elemental
+  Boiler Room & Steam Pipe Floor).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Master Artificer Corin Nareth
+- SV_159_Master_Artificer_Corin_Nareth.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-master-artificer-corin-nareth
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-master-artificer-corin-nareth
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Master Artificer Corin Nareth
+  lineage: Half-Elf Man (he/him), soot-streaked chief engineer
+  occupation: Chief engineer forced to maintain the bound fire elemental boiler heating
+    the upper fortress.
+  location: Map 1B-v1, Room B03/B04 (Elemental Boiler Room & Steam Pipe Floor)
+  ancestry_or_species: Half-Elf
+  pronouns: he/him
+appearance:
+  visual_description: Chief engineer forced to maintain the bound fire elemental boiler
+    heating the upper fortress. (Half-Elf Man (he/him), soot-streaked chief engineer).
+    Depicted in token SV_159_Master_Artificer_Corin_Nareth.png.
+personality:
+  traits: Terrified, exhausted, frantically monitoring steam gauges; terrified the
+    trapped elemental is going to incinerate him.
+background:
+  history: Captured from an alpine ironworks and forced by Sula Vahn to keep the ancient
+    boiler running. Discovered that the boiler doesn't run on coal—it draws heat from
+    an enraged fire elemental trapped in an iron containment cell by Ansel Vey centuries
+    ago.
+voice:
+  model_id: 6d74b73ad609442d989c4102baad0053
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

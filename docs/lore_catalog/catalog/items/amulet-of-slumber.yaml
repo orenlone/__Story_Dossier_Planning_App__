@@ -1,0 +1,75 @@
+schema_version: 2
+id: item.severed-valleys.amulet-of-slumber
+record_type: item
+title: Amulet of the Warded Mind
+aliases:
+- Amulet of Slumber
+status: canon
+visibility: gm-only
+summary: A three-charge protective amulet that suppresses hostile control long enough
+  to create a lucid interval and make a living rescue playable.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.thornes-folly
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Amulet of Slumber
+- occult talisman
+tags:
+- item
+- occult talisman
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Elara (Lucid)
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+item:
+  identity:
+    item_kind: occult talisman
+    unique: true
+    rarity_or_significance: Key rescue tool in the current Scourge Adventure.
+    creator_ids: []
+  ownership:
+    current_owner_ids: []
+    current_location_ids: []
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: ''
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: Three charges. Activation uses DC 15 Intelligence, Wisdom, or
+      Charisma; touching a willing target succeeds automatically. Success suppresses
+      the controlling influence for one minute. Failure alerts the controller and
+      prevents that user from retrying until the user's next turn.
+  adventure_functions:
+  - Creates a lucid interval that supports Elara's nonlethal Night One rescue.

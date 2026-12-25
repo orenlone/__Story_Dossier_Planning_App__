@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-blind-draft-horse
+record_type: asset
+title: Token — Blind-Draft Horse
+aliases:
+- SVB_005_Blind_Draft_Horse.png
+status: canon
+visibility: internal
+summary: Graphic token depicting a blind draught horse attuned to vibrations.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Blind-Draft Horse
+- graphic token
+- severed-valleys-beasts
+tags:
+- asset
+- token
+- severed-valleys-beasts
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.blind-draft-horse
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_005_Blind_Draft_Horse.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SVB_005_Blind_Draft_Horse.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_005_Blind_Draft_Horse.png
+  media_type: image/jpeg
+  sha256: 78c3a99dbad22b22de370ad1f77182e117024ca97bb6152495c318cf17b52b07
+  byte_size: 679853
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.blind-draft-horse
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

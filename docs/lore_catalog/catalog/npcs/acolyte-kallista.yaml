@@ -1,0 +1,95 @@
+schema_version: 2
+id: npc.severed-valleys.acolyte-kallista
+record_type: npc
+title: Acolyte Kallista
+aliases:
+- Kallista
+- Sister Kallista
+status: canon
+visibility: gm-only
+summary: Fanatical ritual assistant tending the southern iron sap-taps on the Bleeding Witching Tree in Blackthorne Hollow, Eagle's Nest frontier.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Acolyte Kallista
+- Kallista
+- Eagle's Nest
+- Blackthorne Hollow
+- Bleeding Witching Tree
+- Cult Fanatic
+tags:
+- npc
+- eagles-nest
+- witch-tree
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.witch-elara-morn
+- npc.severed-valleys.brother-malcor
+- npc.severed-valleys.dorrin-slatehand
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Sap-Weaver Acolytes (WT-04)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest supporting NPC addition
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical supporting NPC record for Acolyte Kallista.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Stationed on the WT-04 barrow mound tending the southern carboys. Voice model ID: 0b48750248ea42b68366d62bf2117edb.'
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Blood-botanist acolyte, ritual guard
+  narrative_roles:
+  - cult fanatic
+  - combatant
+  distinguishing_features:
+  - Slender human woman with wild auburn hair, crimson ritual markings drawn across her cheeks in Witching Tree sap, carrying an iron sickle and bone prayer beads.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Former herbalist apprentice in the high pastures of Eagle's Nest who became entranced by Witch Elara Morn's promises of botanical immortality.
+knowledge:
+  public_facts:
+  - Fiercely defends the stone circle and the glass carboys collecting sap from the Witching Tree.
+  gm_only_facts:
+  - Will cast *Hold Person* on anyone attempting to pull the iron taps from the trunk.
+presentation:
+  personality: Fanatical, zealous, aggressive, completely devoted to Mistress Elara's vision.
+  motivations:
+  - See the tomb vault breached and drink the primordial Heart-Amber of the barrow.
+  appearance: Cloaked in dark moss-green wool with sap-blackened sleeves, eyes gleaming with feverish intensity.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Cult Fanatic (CR 2, AC 13 with leather, HP 33, Spellcasting DC 11, Hold Person, Spiritual Weapon, Inflict Wounds).
+  stat_block_ids: []
+voice:
+  model_id: '0b48750248ea42b68366d62bf2117edb'

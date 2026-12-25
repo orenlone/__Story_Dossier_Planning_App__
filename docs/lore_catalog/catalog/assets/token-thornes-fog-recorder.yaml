@@ -1,0 +1,76 @@
+schema_version: 2
+id: asset.severed-valleys.token-thornes-fog-recorder
+record_type: asset
+title: Token — Thorne's Fog Recorder
+aliases:
+- SV_086_Relic_Thornes_Fog_Recorder.png
+- SV_064_SV_064_Relic_Thornes_Fog_Recorder.png
+status: canon
+visibility: internal
+summary: Graphic token depicting Thorne's Fog Recorder (`SV_086_Relic_Thornes_Fog_Recorder.png`).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Thorne's Fog Recorder
+- SV_086_Relic_Thornes_Fog_Recorder.png
+- relic-artifacts
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+- relic-artifacts
+canon_dependencies: []
+related_ids:
+- item.severed-valleys.thornes-fog-recorder
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_064_SV_064_Relic_Thornes_Fog_Recorder.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: b3c5d533ff44c0a0a772399fb832641a67e1320a698dca274cad13269bf725b0'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/items/SV_086_Relic_Thornes_Fog_Recorder.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  notes: 'Original filename: SV_064_SV_064_Relic_Thornes_Fog_Recorder.png. Original
+    intake SHA-256: b3c5d533ff44c0a0a772399fb832641a67e1320a698dca274cad13269bf725b0.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/items/SV_086_Relic_Thornes_Fog_Recorder.png
+  media_type: image/jpeg
+  sha256: b3c5d533ff44c0a0a772399fb832641a67e1320a698dca274cad13269bf725b0
+  byte_size: 755310
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - item.severed-valleys.thornes-fog-recorder
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

@@ -1,0 +1,64 @@
+id: 7
+name: Keep pieces inside walls and draw a game layer
+technicalName: Wall-Clamped Movement & Custom Layers
+tier: A
+domain: foundry-core
+track: native-foundry
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/007-wall-clamped-movement-custom-layers.md
+aliases:
+- token movement clamp
+- canvas layer
+- collision
+- overlay
+description: 'Blocks wall clipping natively and mounts isolated 60 FPS PIXI layers into CONFIG.Canvas.layers.
+  Pattern: Inject z-ordered CanvasLayer.'
+howToUse: Walk against a wall or change view. Axis-separated collision clamps movement, and the game canvas
+  and DOM HUD render in separate layers.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Axis-separated wall slide (Grid.moveSlide)
+  workspacePath: src/core/grid.ts
+  entryPoints:
+  - Grid.moveSlide
+  language: typescript
+  snippet: |
+    public moveSlide(
+      actor: Point2D,
+      targetX: number,
+      targetY: number,
+      radiusPx: number,
+      ignoreGates = false
+    ): void {
+      const inv = 1 / this.tileSize;
+      const r = radiusPx * inv;
+      let px = actor.x * inv;
+      let py = actor.y * inv;
+      const tx = targetX * inv;
+      const ty = targetY * inv;
+
+      const free = (ax: number, ay: number): boolean =>
+        !this.isSolid(Math.floor(ax - r), Math.floor(ay - r), ignoreGates) &&
+        !this.isSolid(Math.floor(ax + r), Math.floor(ay - r), ignoreGates) &&
+        !this.isSolid(Math.floor(ax - r), Math.floor(ay + r), ignoreGates) &&
+        !this.isSolid(Math.floor(ax + r), Math.floor(ay + r), ignoreGates);
+
+      if (free(tx, py)) px = tx;
+      if (free(px, ty)) py = ty;
+
+      actor.x = px * this.tileSize;
+    // ...
+chimera: []
+demos:
+- gilded-lock
+- hollow-gate
+- briarwatch
+- reedwater

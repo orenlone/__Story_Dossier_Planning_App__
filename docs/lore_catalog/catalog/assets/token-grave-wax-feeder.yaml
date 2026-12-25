@@ -1,0 +1,65 @@
+schema_version: 2
+id: asset.severed-valleys.token-grave-wax-feeder
+record_type: asset
+title: Token — Grave-Wax Feeder
+aliases:
+- SVB_015_Grave_Wax_Feeder.png
+status: draft
+visibility: internal
+summary: Graphic token depicting Grave-Wax Feeder in the Blackwood Basin token set.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- Grave-Wax Feeder
+- Blackwood Basin token
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.grave-wax-feeder
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_015_Grave_Wax_Feeder.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Agro 5e authoritative Blackwood Basin token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from the Agro 5e authoritative runtime token library; no
+    image transformation performed.
+  notes: 'Authoritative runtime filename: SVB_015_Grave_Wax_Feeder.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_015_Grave_Wax_Feeder.png
+  media_type: image/jpeg
+  sha256: 8b5004c382b9d95a46ee6c545ca3b0cf432ec9b1b92d47aca35605c1a79d1f2a
+  byte_size: 859562
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.grave-wax-feeder
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

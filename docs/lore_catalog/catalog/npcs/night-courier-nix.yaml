@@ -1,0 +1,107 @@
+schema_version: 2
+id: npc.severed-valleys.night-courier-nix
+record_type: npc
+title: Night-Courier Nix
+aliases:
+- Nix
+- Courier Nix
+status: canon
+visibility: gm-only
+summary: Official dispatch courier of the Eagle's Nest Municipal Administration, intercepted by Brannic Cole's deserters in Blackthorne Hollow and suspended in an iron gibbet cage over the western peat mire.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Night-Courier Nix
+- Nix
+- Courier
+- Eagle's Nest
+- Municipal Dispatch
+- Blackthorne Hollow
+- Gibbet Tree
+- Tabaxi
+- Scout
+- SV_045_Nix_Night_Courier.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.brannic-cole
+- npc.severed-valleys.oren-dask
+- npc.severed-valleys.witch-elara-morn
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-night-courier-nix
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Night Courier Nix (WT-03)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest regional reassignment
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reassigned from legacy draft to canonical Eagle's Nest municipal dispatch courier.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Token SV_045_Nix_Night_Courier.png registered. Voiceover audio suite fully generated in C:/Work/DungeonDraft/Maps/2/witch-tree/audio/Night_Courier_Nix.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Tabaxi
+  species_id: null
+  occupation: Official municipal dispatch rider, frontier scout
+  narrative_roles:
+  - captive
+  - quest objective
+  - tactical informant and guide
+  distinguishing_features:
+  - A tiger-striped Tabaxi woman in a dark green hood and travel leathers, wearing a tarnished bronze Eagle's Nest courier medallion.
+continuity:
+  current_status: captive
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Riding night dispatch from the Mayor's office in Eagle's Nest down toward Talon Outpost and High Scarp when ambushed by Brannic Cole's road-wardens at the Blackthorne road-fork.
+knowledge:
+  public_facts:
+  - Suspended 12 feet in the air in an iron gibbet cage over the edge of the western peat bog.
+  - Can be freed by unlocking the trunk-spiked winch padlock with Brannic's iron key or picking it (DC 14 Thieves' Tools).
+  gm_only_facts:
+  - Observed the entire hollow from her aerial perch; noted that driving iron taps into the tree forces the roots over the southern tomb door to clamp shut.
+  - Her waterproof brass dispatch cylinder containing Eagle's Nest administrative warrants was confiscated by Oren Dask and locked in the waystation root cellar.
+  secrets:
+  - Her spare saddlebag fell into the peat bog thirty paces south when her mare bolted, containing two healing potions and trade manifests.
+presentation:
+  personality: Quick-witted, fiercely sarcastic, claustrophobic, anxious about drowning in peat mud, determined to deliver her dispatches.
+  motivations:
+  - Escape the gibbet cage alive, retrieve her brass dispatch cylinder, and complete her route to Talon Outpost.
+  voice_notes: Agile, urgent, feline inflection; whispers sharply from high in the cage.
+  appearance: Lithe lynx-striped Tabaxi in scuffed green leathers, currently unarmed and suffering 1 level of exhaustion.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Scout (CR 1/2, AC 13, HP 16 [currently unarmored/disarmed in cage], Keen Hearing and Sight).
+  stat_block_ids: []
+voice:
+  model_id: '16dcc1baa7eb487f94ec87a732cbedb4'

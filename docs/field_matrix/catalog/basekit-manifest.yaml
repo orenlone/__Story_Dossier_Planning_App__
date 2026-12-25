@@ -1,0 +1,45 @@
+schemaVersion: 3
+authoritative: true
+authoritativeSource: C:\Work\__Arcade_Javascript_Project-2.0__
+note: 'Authoritative multi-platform micro-element catalog (Foundry VTT, Owlbear Rodeo, Standalone). Zero
+  elements deleted: Foundry-incompatible items are kept alive under foundryCompat="not-compatible-with-foundry"
+  with reasons; overlapping items include explicit overlapsWith + overlapGuide.'
+counts:
+  total: 121
+  foundryCompatible: 108
+  notCompatibleWithFoundry: 10
+  superseded: 3
+  tierA: 58
+  tierB: 50
+  tierC: 13
+  recipes: 15
+  components: 6
+notCompatibleWithFoundryIds:
+- 26
+- 30
+- 31
+- 34
+- 35
+- 55
+- 61
+- 63
+- 64
+- 65
+supersededIds:
+- 37
+- 38
+- 39
+mergedAliases:
+- from: '#101'
+  intoId: 78
+  reason: 'Consolidated identical Non-Blocking Floating Info Popups (Controls & How To Play) spec into
+    #78 so agents have one canonical popup element.'
+- from: 'Part 2: Keep upright portraits while rotating facing chevrons'
+  intoId: 75
+  reason: 'Exact duplicate of #75; scaling details (32px–100px) merged into #75.'
+- from: 'Part 2: Prompt context-aware interaction at the bottom edge'
+  intoId: 82
+  reason: 'Exact duplicate of #82; LoS-gating details merged into #82.'
+- from: 'Part 2: Inspect a guard''s exact sightline on click'
+  intoId: 84
+  reason: 'Exact duplicate of #84; range/bearing details merged into #84.'

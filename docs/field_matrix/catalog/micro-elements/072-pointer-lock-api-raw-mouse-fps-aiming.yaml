@@ -1,0 +1,32 @@
+id: 72
+name: Turn a first-person camera with captured mouse movement
+technicalName: Pointer Lock API (Raw-Mouse FPS Aiming)
+tier: B
+domain: audio-input
+track: client-av-hud
+coverage: Conditional
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/072-pointer-lock-api-raw-mouse-fps-aiming.md
+aliases:
+- pointer lock
+- mouse look
+- raw mouse
+description: 'Captures raw mouse deltas for 360° first-person mouselook inside Foundry v14 pop-out viewports.
+  Pattern: Unbounded movementX/movementY.'
+howToUse: Click Mouse look, then turn with the mouse. The browser must grant pointer lock. The arrow keys
+  provide the same aiming control.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (072-pointer-lock-api-raw-mouse-fps-aiming.md)
+  workspacePath: catalog/elements/072-pointer-lock-api-raw-mouse-fps-aiming.md
+  entryPoints: []
+chimera: []
+demos:
+- hollow-gate

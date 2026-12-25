@@ -1,0 +1,48 @@
+id: 14
+name: Lock a piece in place during an encounter
+technicalName: Dual-Layer Movement Lock & ActiveGM Guard
+tier: A
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/014-dual-layer-movement-lock-activegm-guard.md
+foundryNote: Locks Foundry token movement via ActiveGM guard; map to host lock state in Owlbear/Standalone.
+aliases:
+- seat lock
+- drag lock
+- fixed turret
+- referee
+description: 'Locks player token dragging for fixed turret seats or cutscenes while cleanly guarding GM
+  loops. Pattern: Token._canDrag + preMoveToken lock.'
+howToUse: Use Test drag lock. Pointer input can aim, and the GM rejects the scripted move request. The
+  turret never leaves its seat.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Briarwatch turret seat selection
+  workspacePath: src/games/briarwatch/sim.ts
+  entryPoints:
+  - pickSeat
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/014-dual-layer-movement-lock-activegm-guard.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function pickSeat(i){
+      if(i===active)return;
+      active=i;held=false;queued=false;
+      if(target)guns[i].target=Math.atan2(target.y-guns[i].y,target.x-guns[i].x);
+      events.add(t,"Seat "+(i+1)+" is under player control.");
+      api.refresh();
+    }
+chimera: []
+demos:
+- briarwatch
+- relay-siege

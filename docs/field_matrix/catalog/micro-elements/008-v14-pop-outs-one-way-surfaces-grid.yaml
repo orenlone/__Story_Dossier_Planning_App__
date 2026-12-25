@@ -1,0 +1,63 @@
+id: 8
+name: Open a second view or jump through a ledge
+technicalName: v14 Pop-Outs, One-Way Surfaces & Grid Shapes
+tier: A
+domain: foundry-core
+track: native-foundry
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- standalone
+sourceDoc: catalog/elements/008-v14-pop-outs-one-way-surfaces-grid.md
+foundryNote: Pop-out windows are native in Foundry v14 and Standalone; Owlbear extensions run inside a
+  single popover/modal.
+aliases:
+- pop-out
+- one-way platforms
+- region shapes
+description: 'Adds native pop-out browser windows, one-way jump-through platforms, and arbitrary grid
+  regions. Pattern: Second-window viewports + drop-throughs.'
+howToUse: Open Pop out view to see a second viewport. Signal Runner has jump-through ledges and a grid-snapped
+  editor.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Signal Runner course geometry
+  workspacePath: src/games/signal-runner/sim.ts
+  entryPoints:
+  - buildCourseGeometry
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/008-v14-pop-outs-one-way-surfaces-grid.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function openView() {
+      if (pop && !pop.closed) { pop.focus(); return; }
+      channel?.close(); channel = null; followsChannel = false;
+      pop = window.open("", "_blank", "popup,width=840,height=510");
+      if (!pop) { api.notice("Allow pop-ups to open the second view."); return; }
+      pop.document.title = "The Hollow Gate | First-person feed";
+      pop.document.body.style.cssText = "margin:0;background:#101514;display:grid;place-items:center;height:100vh";
+      remote = pop.document.createElement("canvas");
+      remote.width = W; remote.height = H; remote.style.cssText = "width:100%;max-height:100%;object-fit:contain";
+      pop.document.body.replaceChildren(remote);
+      remote.getContext("2d").drawImage(renderPop(), 0, 0);
+      try {
+        const name = "arcade-maze-" + Date.now();
+        channel = new BroadcastChannel(name);
+        const receiver = new pop.BroadcastChannel(name);
+        pop.addEventListener("pagehide", () => receiver.close(), { once: true });
+        channel.onmessage = ({ data }) => { if (data === "ready") followsChannel = true; };
+        receiver.onmessage = ({ data }) => {
+          if (data.frame) {
+            // The second window consumes the wire snapshot through the shared renderer.
+            const previous = { p: { ...p }, ghost: { ...ghost }, breakwall, pivot, turning };
+            Object.assign(p, data.frame.p); Object.assign(ghost, data.frame.ghost);
+    // ...
+chimera: []
+demos:
+- signal-runner
+- hollow-gate

@@ -1,0 +1,83 @@
+schema_version: 2
+id: asset.severed-valleys.token-nia-okoye
+record_type: asset
+title: Token — Nia Okoye
+aliases:
+- SV_015_DFA_Survey_Officer_Nia.png
+- SV_003_Nia.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Nia Okoye. Visual evidence:
+  A Black human woman with long dark curls, a broad field hat, layered gray-and-leather
+  expedition gear, and a survey spear or staff.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Nia Okoye
+- department-of-forbidden-archaeology
+- graphic token
+- SV_015_DFA_Survey_Officer_Nia.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-department-of-forbidden-archaeology
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.nia-okoye
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_003_Nia.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: b9b92ec9b33875561d3585bf6e8d371f31571efcc67b8819fd1d394e80dc31f7'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_003_Nia.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_003_Nia.png. Original intake SHA-256: b9b92ec9b33875561d3585bf6e8d371f31571efcc67b8819fd1d394e80dc31f7.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_015_DFA_Survey_Officer_Nia.png
+  media_type: image/png
+  sha256: b9b92ec9b33875561d3585bf6e8d371f31571efcc67b8819fd1d394e80dc31f7
+  byte_size: 772997
+  width: 936
+  height: 936
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.nia-okoye
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

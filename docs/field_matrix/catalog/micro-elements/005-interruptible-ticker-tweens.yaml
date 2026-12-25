@@ -1,0 +1,45 @@
+id: 5
+name: Restart recoil or an animation mid-motion
+technicalName: Interruptible Ticker Tweens
+tier: A
+domain: foundry-core
+track: native-foundry
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/005-interruptible-ticker-tweens.md
+aliases:
+- tweens
+- recoil
+- interruptible animation
+description: 'Runs snappy attack lunges, turret recoil, and knockback tweens without orphaned timers.
+  Pattern: Named animations cancel cleanly.'
+howToUse: Fire quickly to restart recoil from a single animation state. No independent timers survive
+  a new shot.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Turret fire & recoil feel
+  workspacePath: src/games/relay-siege/sim.ts
+  entryPoints:
+  - fireTurret
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/005-interruptible-ticker-tweens.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function fire(spread = 0) {
+      const b = bullets[bulletCursor++ % bullets.length], angle = a + spread;
+      b.live = true; b.t0 = t;
+      b.x0 = center.x + Math.cos(angle) * 17; b.y0 = center.y + Math.sin(angle) * 17;
+      b.dx = Math.cos(angle) * 1110; b.dy = Math.sin(angle) * 1110;
+      shots++;
+    }
+chimera: []
+demos:
+- relay-siege

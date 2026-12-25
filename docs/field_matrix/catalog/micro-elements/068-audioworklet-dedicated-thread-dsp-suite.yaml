@@ -1,0 +1,32 @@
+id: 68
+name: Synthesize sound on the audio thread
+technicalName: AudioWorklet Dedicated-Thread DSP Suite
+tier: B
+domain: audio-input
+track: client-av-hud
+coverage: Conditional
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/068-audioworklet-dedicated-thread-dsp-suite.md
+aliases:
+- AudioWorklet
+- real-time DSP
+description: 'Runs glitch-free custom JS/Wasm audio synthesis on Chromium''s isolated real-time audio
+  thread. Pattern: BitCrusher, Noise, Supersaw, FreeQueue.'
+howToUse: Enable sound and jump. Telemetry reports AudioWorklet when the processor loads and Web Audio
+  buffers when it cannot.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Web Audio engine
+  workspacePath: src/shell/audio.ts
+  entryPoints:
+  - ArcadeAudioEngine
+chimera: []
+demos:
+- signal-runner

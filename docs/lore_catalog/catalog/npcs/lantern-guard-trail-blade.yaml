@@ -1,0 +1,127 @@
+schema_version: 2
+id: npc.severed-valleys.lantern-guard-trail-blade
+record_type: npc
+title: Illyra Fenwood, Lantern Trail-Blade
+aliases:
+- Trail-Blade Scout
+- Lantern Guard Trail-Blade
+status: canon
+visibility: gm-only
+summary: Illyra walks ahead of the lantern bubble, marking footing and cutting ambush
+  lanes without losing sight of the light.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Lantern Guard Trail-Blade
+- Trail-Blade Scout
+- lantern guard
+- Illyra Fenwood, Lantern Trail-Blade
+- Lantern scout and trail-blade
+- Wood Elf
+- SV_027_Lantern_Guard_Trail_Blade_Scout.png
+- Blackwood Basin Volume 1
+tags:
+- npc
+- group-lantern-bearers-and-caravans
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-lantern-guard-trail-blade
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Lantern Guard Trail-Blade
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Wood Elf
+  species_id: null
+  occupation: Lantern scout and trail-blade
+  narrative_roles:
+  - lantern guard
+  - Lantern scout and trail-blade
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A light-olive Wood Elf woman with pointed ears, dark braids, green scarf, bronze-and-leather
+    armor, and paired trail weapons.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.lantern-bearers
+  relationship_ids:
+  - relationship.severed-valleys.sava-and-lantern-team
+  event_ids: []
+  chronology_notes: Illyra walks ahead of the lantern bubble, marking footing and
+    cutting ambush lanes without losing sight of the light.
+knowledge:
+  public_facts:
+  - She teaches caravans silent hand signals that work after the Shroud scrambles
+    words.
+  gm_only_facts:
+  - 'Illyra walks ahead of the lantern bubble, marking footing and cutting ambush
+    lanes without losing sight of the light. Edge of Light: may Hide in the dim boundary
+    of a lantern aura and move without provoking.'
+  secrets:
+  - She has seen a second Illyra walking outside the lantern light on three separate
+    routes.
+presentation:
+  personality: Restless, good-humored, and exact about distance.
+  motivations:
+  - Fulfill the obligations of Lantern scout and trail-blade without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Quick, playful phrases; becomes mathematically exact when counting
+    distance.
+  appearance: A light-olive Wood Elf woman with pointed ears, dark braids, green scarf,
+    bronze-and-leather armor, and paired trail weapons.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Wood Elf. Class/archetype: Rogue (Scout). CR 3; AC 15; HP 52;
+    speed 30 ft.; PB +2. STR 10, DEX 18, CON 14, INT 13, WIS 15, CHA 12. Saves: Dex
+    +6, Int +3. Skills: Acrobatics +6, Perception +4, Stealth +6, Survival +4. Traits:
+    Cunning Action; Sneak Attack (2d6, once per turn). Actions: Multiattack; shortsword
+    +6 (1d6+4); shortbow +6 (1d6+4). Signature feature: Edge of Light: may Hide in
+    the dim boundary of a lantern aura and move without provoking. Languages: Common,
+    Elvish. Token source: SV_027_Lantern_Guard_Trail_Blade_Scout.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

@@ -1,0 +1,136 @@
+schema_version: 2
+id: npc.severed-valleys.elara-thorne
+record_type: npc
+title: Elara Thorne
+aliases:
+- Elara
+status: canon
+visibility: gm-only
+summary: Elara is the daughter of Thomas and Eleanor, niece and student of Elias,
+  and a locked survivor-participant in Scourge with lucid and corrupted token forms.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.thornes-folly
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Elara Thorne
+- Elara
+- noble scholar and Agromancy student
+- Human
+- Blackwood Basin Volume 1
+- 5N_001_Elara_Lucid.png
+- 5N_002_Elara_Corrupted.png
+tags:
+- npc
+- five-nights-of-horror
+- blackwood-basin
+- volume-1
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-elara-thorne-lucid
+- asset.severed-valleys.token-elara-thorne-corrupted
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Elara (Elias Thorne's Kidnapped Niece)
+  evidence_kind: operator-ruling
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: noble scholar and Agromancy student
+  narrative_roles:
+  - scholar
+  - researcher
+  - witness
+  - rescue target
+  - noble scholar and Agromancy student
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A young light-skinned human woman with dark hair, gray eyes, pale or mud-stained
+    dress, and a protective pendant; her second token shows possession with red-black
+    corruption and fiery light.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.thornes-folly
+  current_location_id: location.severed-valleys.thornes-folly
+  faction_ids: []
+  relationship_ids:
+  - relationship.severed-valleys.elara-and-elias-family
+  - relationship.severed-valleys.elara-and-lady-eleanor-family
+  - relationship.severed-valleys.elara-and-lord-thomas-family
+  event_ids: []
+  chronology_notes: Elara is the daughter of Thomas and Eleanor, niece and student
+    of Elias, and a locked survivor-participant in Scourge with lucid and corrupted
+    token forms.
+knowledge:
+  public_facts:
+  - She knows Elias's methods, Thorne's Folly, and the sensations that precede the
+    Red Countess's control.
+  gm_only_facts:
+  - 'Elara is the daughter of Thomas and Eleanor, niece and student of Elias, and
+    a locked survivor-participant in Scourge with lucid and corrupted token forms.
+    Lucid Anchor: allies within 10 feet gain advantage against possession; corrupted
+    form gains a necrotic outburst.'
+  secrets:
+  - During possession she saw the Reliquary through the Countess's senses and retained
+    one route the demon does not know she remembers.
+presentation:
+  personality: Observant, intellectually brave, and furious when adults mistake youth
+    for incapacity.
+  motivations:
+  - Fulfill the obligations of noble scholar and Agromancy student without sacrificing
+    Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Clear scholarly speech; under stress she names visible facts to keep
+    hold of herself.
+  appearance: A young light-skinned human woman with dark hair, gray eyes, pale or
+    mud-stained dress, and a protective pendant; her second token shows possession
+    with red-black corruption and fiery light.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Human. Class/archetype: Wizard (Abjuration). CR 5; AC 15; HP
+    58; speed 30 ft.; PB +3. STR 9, DEX 14, CON 14, INT 18, WIS 14, CHA 12. Saves:
+    Int +7, Wis +5. Skills: Arcana +7, History +7, Investigation +7. Traits: Spellcasting
+    (7th-level wizard); Arcane Recovery; specialist ward or school feature. Actions:
+    Quarterstaff +2 (1d6-1); fire bolt +7; spell save DC 15. Signature feature: Lucid
+    Anchor: allies within 10 feet gain advantage against possession; corrupted form
+    gains a necrotic outburst. Languages: Common plus one language appropriate to
+    family or profession. Token source: 5N_001_Elara_Lucid.png, 5N_002_Elara_Corrupted.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

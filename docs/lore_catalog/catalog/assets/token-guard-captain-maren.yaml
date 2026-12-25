@@ -1,0 +1,85 @@
+schema_version: 2
+id: asset.severed-valleys.token-guard-captain-maren
+record_type: asset
+title: Token — Guard Captain Maren
+aliases:
+- SV_044_Maren_Guard_Captain.png
+- 39_Maren_Guard_Captain.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Guard Captain Maren. Visual
+  evidence: A light-skinned tiefling woman with large curled horns, red hair, polished
+  silver armor, blue cloak, and a long spear.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Guard Captain Maren
+- parish-and-oakhaven-governance
+- graphic token
+- SV_044_Maren_Guard_Captain.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-oakhaven-governance-and-parish
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.guard-captain-maren
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/39_Maren_Guard_Captain.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 63a313f729325741ee1ea62e459c3d1fec74a783b36539ef5b51ac4c1cd810e7'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/39_Maren_Guard_Captain.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 39_Maren_Guard_Captain.jpg. Original intake SHA-256:
+    63a313f729325741ee1ea62e459c3d1fec74a783b36539ef5b51ac4c1cd810e7.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_044_Maren_Guard_Captain.png
+  media_type: image/jpeg
+  sha256: 63a313f729325741ee1ea62e459c3d1fec74a783b36539ef5b51ac4c1cd810e7
+  byte_size: 438700
+  width: 1344
+  height: 1344
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.guard-captain-maren
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

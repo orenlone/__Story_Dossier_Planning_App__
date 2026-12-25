@@ -1,0 +1,117 @@
+schema_version: 2
+id: npc.severed-valleys.jonas-lighthouse-keeper
+record_type: npc
+title: Jorrak the Lighthouse Keeper
+aliases:
+- Jorrak
+- Jorrak the Lighthouse Keeper
+status: canon
+visibility: gm-only
+summary: Jorrak came from the Drowned Coast and keeps a solitary coastal and river
+  beacon where the dark waters disappear into the Shroud.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Jorrak the Lighthouse Keeper
+- Jorrak
+- Jonas
+- lighthouse keeper
+- river beacon keeper
+- Locathah
+- SV_055_Jorrak_Lighthouse_Keeper.png
+tags:
+- npc
+- group-coastal-ashen-and-antagonists
+- token-backed
+- unassigned
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-jonas-lighthouse-keeper
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Jorrak the Lighthouse Keeper
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Unassigned character reserved for high-fantasy region assignment; visual identity locked to accepted Agro 5e token art (`SV_055_Jorrak_Lighthouse_Keeper.png`).
+identity:
+  pronouns: he/him
+  ancestry_or_species: Locathah
+  species_id: null
+  occupation: river beacon keeper
+  narrative_roles:
+  - lighthouse keeper
+  - river beacon keeper
+  - unassigned free agent
+  distinguishing_features:
+  - A blue-scaled Locathah man with a finned crest, yellow raincoat, heavy sea boots,
+    and a brass lantern.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Jorrak came from the Drowned Coast and keeps a solitary beacon
+    where the dark waters disappear into the Shroud.
+knowledge:
+  public_facts:
+  - His light and bell sequence warns travelers of floodwater, wreckage, and fog surges.
+  gm_only_facts:
+  - 'Jorrak came from the Drowned Coast and keeps a solitary beacon where the dark
+    waters disappear into the Shroud. Beacon Pattern: allies who can see Jonas''s
+    light cannot become lost by nonmagical means.'
+  secrets:
+  - On moonless nights a second beacon answers from inside the landlocked forest.
+presentation:
+  personality: Steady, lonely, and protective of anyone who works by weather.
+  motivations:
+  - Fulfill the obligations of river beacon keeper without sacrificing coastal travelers.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Slow coastal cadence; measures time in bells and tides even upriver.
+  appearance: A blue-scaled Locathah man with a finned crest, yellow raincoat, heavy
+    sea boots, and a brass lantern.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Locathah. Class/archetype: Expert Sidekick. CR 1; AC 13; HP 27; speed 30 ft.;
+    PB +2. STR 10, DEX 14, CON 12, INT 14, WIS 14, CHA 13. Saves: Dex +4, Wis +4.
+    Skills: Insight +4, Investigation +4, Perception +4, one occupation skill +6.
+    Traits: Canny Professional: expertise with the tools of the NPC''s occupation.
+    Actions: Shortsword or staff +4 (1d6+2); Helpful Direction (bonus action, ally
+    gains 1d4 on next check). Signature feature: Beacon Pattern: allies who can see
+    Jonas''s light cannot become lost by nonmagical means. Languages: Common, Aquan.
+    Token source: SV_055_Jorrak_Lighthouse_Keeper.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

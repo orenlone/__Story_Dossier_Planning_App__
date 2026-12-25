@@ -1,0 +1,156 @@
+schema_version: 2
+id: map.severed-valleys.1h-v1
+record_type: map
+title: 1H-v1
+aliases: []
+status: draft
+visibility: gm-only
+summary: "Standalone conceptual idea map of a planar dungeon and astronomical orrery, featuring Unit-7 Axiom (Cyber Djinni), hydraulic sluice gates, a planar portal to concept map 1F-v1, and a star-reflecting underground river dock leading to concept map 1E-v1."
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- 1H-v1
+- "planar dungeon"
+- "planar orrery"
+- "Unit-7 Axiom"
+tags:
+- map
+- maps
+- idea
+- idea-group-1
+- unassigned-location
+canon_dependencies: []
+related_ids:
+- map.severed-valleys.1e-v1
+- map.severed-valleys.1f-v1
+- npc.severed-valleys.unit-7-axiom
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/1/H/v1/1H-v1.synopsis
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Entire synopsis
+  evidence_kind: direct
+  notes: Stripped of all legacy references to Vey and Vey's Dungeon per operator ruling (2026-11-10) and retained as a standalone planar dungeon idea.
+- source_path: docs/logs/canon-decisions/decision-20261102-decouple-1e-1f-1h-idea-group.md
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Decoupling and stripping of Idea Group
+  evidence_kind: operator-ruling
+  notes: Completely removes all legacy references to Vey and Vey's Fortress.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/1/H/v1/1H-v1.synopsis
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Unassigned Idea Group map concept (1H-v1)
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Completely stripped of all legacy references to Magister Vey, Vey's Fortress, and active Set 1 maps (1B, 1C, 1G) per operator ruling (2026-11-10); retained as a standalone planar dungeon concept for potential future use.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Retained as an unassigned conceptual idea map (planar dungeon and astronomical orrery) for potential future use. Completely stripped of any connection or reference to Magister Vey or Vey's Fortress."
+map_data:
+  backstory: "These subterranean chambers house an arcane scholar's private quarters and planar workshop where passages between distant realms were studied. A sentient planar construct still guards the transit chamber, while damaged equipment and arcane hazards make access perilous. Travelers can solve the guardian's harmonic trial, step through the planar orrery portal into the anomalous woodland of 1F-v1, or board the subterranean skiff toward the flooded dwarven works of 1E-v1."
+  synopsis: |
+    # STORY AND MAP SYNOPSIS: 1H-v1
+    ================================================================================
+    Map Identifier: 1H-v1
+    Working Title:  The Planar Sanctum & Astronomical Orrery
+    Project:        Unassigned Idea Group — Standalone Planar Dungeon Concept
+    Canvas Scale:   51 tiles wide × 33 tiles high (255 × 165 ft)
+    Pixel Scale:    5100 × 3300 px (100 ppi reference) / 13056 × 8448 woxels
+    Palette:        Curved Council Dais, Astronomical Brass Gears, Polished Obsidian Tiles,
+                    Mirror-Flat Starry Water, Swirling Cosmic Aurora Mists
+    Status:         Unassigned Concept / Idea Group Baseline
+
+    --------------------------------------------------------------------------------
+    1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
+    --------------------------------------------------------------------------------
+    Hidden deep beneath limestone bedrock lies a standalone planar sanctum and
+    astronomical orrery designed for cross-dimensional exploration and philosophical
+    contemplation.
+
+    Here, stone halls give way to gleaming astronomical mechanisms, deep subterranean
+    waterways that impossibly reflect swirling alien starscapes, and a hovering
+    dimensional rift bleeding crisp autumn breezes from an anomalous woodland.
+
+    Lore & Dimensional Convergence:
+    - **The Council & Living Refuge (H01):** A domestic study featuring a curved
+      Council Dais with seven high-backed oak chairs, an enchanted cold kettle boiling
+      perpetually over pale blue embers, and an astronomical worktable.
+    - **The Planar Tear (H02):** A vertical 4×4 tile spatial rupture framed by
+      fractured brass armillary rings, leading into the primeval twilight woodland of
+      concept **Map 1F-v1**.
+    - **Unit-7 Axiom & The Frontier Connection (H03):** Guarding the octagonal transit
+      chamber is **Unit-7 Axiom**, a sentient **Cyber Djinni** composed of hovering
+      chrome ribbons and hard-light projections. Unit-7 tests travelers with a harmonic
+      sequence puzzle: *"Two anchors define a plane (2). Four define a fold (4). Eight
+      define a manifold (8). What is the fourth harmonic of manifestation?"* (Answer: **16**).
+      Answering correctly dissolves the force barrier and yields the **Frontier
+      Phase-Dagger** (+1 dagger, force damage).
+    - **The River of Borrowed Stars (H05):** A subterranean cavern quay where the
+      mirror-flat black water reflects a sky of alien constellations and aurora ribbons,
+      leading downstream by skiff to concept **Map 1E-v1**.
+
+    --------------------------------------------------------------------------------
+    2. SPATIAL ARCHITECTURE & KEYED CHAMBER BREAKDOWN
+    --------------------------------------------------------------------------------
+    Scale: 1 tile = 5 ft = 100 pixels (woxels: 256 per tile).
+    Canvas Bounds: 51 × 33 tiles (13056 × 8448 woxels).
+
+    Spatial Topology:
+      [H01: Council & Living Refuge] ───┬────────────────────────────────┐
+                      │                 │                                │
+                      ▼                 ▼                                ▼
+            [H02: The Planar Orrery]  [H03: Conclave of the Cyber Djinni]
+            (4×4 Planar Tear)         (Unit-7 Axiom, Sequence 2,4,8->16)
+                      │                                                  │
+                      ▼                                                  ▼
+            [To Map 1F-v1 (Woodland)]          [H04: Sluice Gallery & Hydraulic Gates]
+                                                                         │
+                                                                         ▼
+                                               [H05: River Dock of Borrowed Stars]
+                                               (Starry Cavern Quay & Skiff)
+                                                                         │
+                                                                         ▼
+                                               [To Map 1E-v1 (Sunken Foundations)]
+
+    Keyed Chambers (5 Grand Vaults):
+    - H01 — The Council & Living Refuge (x: 2..15, y: 0..9)
+      Semicircular council dais holding seven high-backed oak chairs, a celestial
+      worktable, an enchanted kettle, a *Wand of Magic Missiles* (7 charges), an
+      *Immovable Rod*, and 3 flasks of *Philter of Clarity*.
+
+    - H02 — The Planar Orrery (x: 17..32, y: 1..10)
+      High-domed astronomical machine hall with circular floor tracks and massive brass
+      planetary gears surrounding **The Planar Tear** (teleports travelers to concept
+      Map 1F-v1).
+
+    - H03 — The Conclave of the Cyber Djinni (x: 10..24, y: 10..16)
+      Octagonal transit chamber paved with polished obsidian tiles and glowing silver
+      circuits, guarded by **Unit-7 Axiom (The Cyber Djinni)** and a translucent azure
+      force barrier.
+
+    - H04 — The Sluice Gallery & Hydraulic Gates (x: 4..18, y: 16..21)
+      A narrow masonry gallery overlooking the subterranean river, fitted with heavy
+      chains and counterweighted sluice wheels feeding into concept Map 1E-v1 (E03).
+
+    - H05 — The River Dock of Borrowed Stars (x: 18..33, y: 16..21)
+      Subterranean limestone cavern merging with a stone quay where a 16-foot wooden
+      skiff navigates southward into concept Map 1E-v1 (E01).
+  map_kind: tactical-grid
+  areas: []
+  transit_nexus_ids: []
+  wireframe_ascii: ''
+  cartographic_notes: Standalone Idea Group concept map. H02's portal connects to 1F-v1; H05's river and H04's sluice connect to 1E-v1.

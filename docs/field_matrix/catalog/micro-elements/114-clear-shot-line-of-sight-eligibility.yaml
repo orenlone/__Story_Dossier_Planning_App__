@@ -1,0 +1,30 @@
+id: 114
+name: Check whether a turret or actor has an unobstructed clear shot
+technicalName: Clear-Shot Line-of-Sight Eligibility Predicate
+tier: A
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/114-clear-shot-line-of-sight-eligibility-predicate.md
+overlapsWith:
+- 2
+- 41
+- 115
+overlapGuide: 'Specializes #2 raw wall raycasting into a ranged-combat targeting gate. Answers "can I
+  shoot it?" — pair with #115 ("which valid target do I shoot?") and #41 turret firing.'
+description: Checks the line segment from a turret or ranged unit to a candidate target against the board's
+  solid obstacles; a blocked line disqualifies that enemy from automatic targeting.
+howToUse: Wrap `grid.raycast(turret, enemy)` into a pure boolean predicate `hasClearShot(grid, from, to)`
+  before committing shots or locks.
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/briarwatch/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- briarwatch

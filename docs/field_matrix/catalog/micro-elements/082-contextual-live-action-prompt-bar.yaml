@@ -1,0 +1,31 @@
+id: 82
+name: Show a proximity- and sightline-aware action prompt bar
+technicalName: Contextual Live Action Prompt Bar
+tier: A
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/082-contextual-live-action-prompt-bar.md
+overlapsWith:
+- 102
+- 121
+overlapGuide: 'Consolidates the Part 2 bottom-prompt note. Uses #121 LoS checks to stay honest about reachable
+  items, and pairs with #102 for transient confirmation toasts.'
+description: Proximity- and line-of-sight-aware bottom-center prompt that dynamically shifts between strategic
+  guidance ("Locate the Archive Key...") and immediate one-key action prompts (`[E] TAKE ARCHIVE KEY`,
+  `[E] UNLOCK VAULT GATE`, `[E] EXTRACT`), paired with upper-right event toasts.
+howToUse: Compute the highest-priority prompt string inside `sim.getHud` each tick using distance + LoS
+  checks (#121), then render it in the viewport footer slot.
+consolidatedNotes: '- Merged Part 2 duplicate: "Prompt context-aware interaction at the bottom edge".'
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

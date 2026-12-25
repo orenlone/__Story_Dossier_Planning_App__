@@ -1,0 +1,88 @@
+schema_version: 2
+id: npc.severed-valleys.mara-drenn
+record_type: npc
+title: Tazara Khurum
+aliases:
+- Mara Drenn
+status: canon
+visibility: gm-only
+summary: Mine owner.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Tazara Khurum
+- Mara Drenn
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_124_Tazara_Khurum.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-mara-drenn
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 22: The Snarf-Husk Mine > NPCs and Factions > Tazara Khurum'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Earth Genasi
+  species_id: null
+  occupation: mine owner
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Granite-brown Earth Genasi with copper and pyrite veins, dark braids, mining armor, ore pouch, and glowing agromantic pickaxe.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Granite-brown Earth Genasi with copper and pyrite veins, dark braids, mining armor, ore pouch, and glowing agromantic pickaxe.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Fighter / mine owner. Token source: SV_124_Tazara_Khurum.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

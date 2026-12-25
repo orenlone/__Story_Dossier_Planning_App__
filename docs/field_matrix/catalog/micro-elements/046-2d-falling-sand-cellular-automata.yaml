@@ -1,0 +1,50 @@
+id: 46
+name: Let grains fall and pile up
+technicalName: 2D Falling-Sand / Cellular Automata Hazard Grid
+tier: B
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/046-2d-falling-sand-cellular-automata.md
+aliases:
+- sediment
+- falling sand
+- cellular automata
+description: 'Simulates spreading swamp gas, burning oil, flooding water, and acid pools directly in a
+  32-bit pixel grid. Pattern: Uint32Array fire/water/acid pixels.'
+howToUse: Watch the ochre grains fall from the north edge, accumulate against terrain and spread diagonally.
+  Cutting clears grains near you.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Reedwater simulation loop
+  workspacePath: src/games/reedwater/sim.ts
+  entryPoints:
+  - stepReedwater
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/046-2d-falling-sand-cellular-automata.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function ca() {
+      for (const x of [16, 25, 27]) if (rng() < .75) sand[x + C * 2] = 1;
+      for (let y = R - 2; y > 0; y--) for (let i = 1; i < C - 1; i++) {
+        const x = frame % 12 ? i : C - 1 - i, at = x + y * C;
+        if (!sand[at]) continue;
+        if (y === R - 2 && rng() < .25) { sand[at] = 0; continue; }
+        for (const dx of [0, rng() < .5 ? -1 : 1]) {
+          const dest = at + C + dx;
+          if (!sand[dest] && !hard[dest]) { sand[at] = 0; sand[dest] = 1; break; }
+        }
+      }
+    }
+chimera: []
+demos:
+- reedwater

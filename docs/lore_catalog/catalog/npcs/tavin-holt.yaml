@@ -1,0 +1,88 @@
+schema_version: 2
+id: npc.severed-valleys.tavin-holt
+record_type: npc
+title: Kavren Urzai
+aliases:
+- Tavin Holt
+status: canon
+visibility: gm-only
+summary: Groom.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Kavren Urzai
+- Tavin Holt
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_147_Kavren_Urzai.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-tavin-holt
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 11: The Wedding of Oakhaven > NPCs and Factions > Kavren Urzai'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Half-Orc
+  species_id: null
+  occupation: groom and forester
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Young Half-Orc man with rich brown-olive skin, small tusks, braided dark hair, clean rustic formalwear, a carved wooden clasp, and a forester’s hand axe set aside.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Young Half-Orc man with rich brown-olive skin, small tusks, braided dark hair, clean rustic formalwear, a carved wooden clasp, and a forester’s hand axe set aside.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Commoner / groom and forester. Token source: SV_147_Kavren_Urzai.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

@@ -1,0 +1,124 @@
+schema_version: 2
+id: npc.severed-valleys.spectral-ghost-ranger
+record_type: npc
+title: Rook-in-Fog
+aliases:
+- Spectral Ghost Ranger
+status: canon
+visibility: gm-only
+summary: Rook-in-Fog is the name chosen by a Silver Stag spirit whose personal history
+  was erased by the Shroud.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.ghost-woods
+- location.severed-valleys.reliquary-road
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Spectral Ghost Ranger
+- spectral ranger
+- Rook-in-Fog
+- Silver Stag ghost ranger
+- Wood Elf (Reborn spirit)
+- Blackwood Basin Volume 1
+- SV_071_Spectral_Ghost_Ranger.png
+tags:
+- npc
+- group-silver-stag-and-spectral-patrols
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-spectral-ghost-ranger
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Spectral Ghost Ranger
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: they/them
+  ancestry_or_species: Wood Elf (Reborn spirit)
+  species_id: null
+  occupation: Silver Stag ghost ranger
+  narrative_roles:
+  - spectral ranger
+  - Silver Stag ghost ranger
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A pale blue spectral Wood Elf with white hair, pointed ears, layered ranger armor,
+    and a bright ghost blade.
+continuity:
+  current_status: active spectral existence
+  home_location_id: location.severed-valleys.ghost-woods
+  current_location_id: location.severed-valleys.ghost-woods
+  faction_ids:
+  - faction.severed-valleys.silver-stags
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Rook-in-Fog is the name chosen by a Silver Stag spirit whose personal
+    history was erased by the Shroud.
+knowledge:
+  public_facts:
+  - They guide lost travelers by leaving small spectral bird tracks.
+  gm_only_facts:
+  - 'Rook-in-Fog is the name chosen by a Silver Stag spirit whose personal history
+    was erased by the Shroud. Rookstep: teleport between two areas of fog within 30
+    feet and leave a visible safe-path marker.'
+  secrets:
+  - Their forgotten face appears in a living Oakhaven family portrait.
+presentation:
+  personality: Watchful, compassionate, and quietly terrified of being renamed by
+    others.
+  motivations:
+  - Fulfill the obligations of Silver Stag ghost ranger without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Avoids personal history; uses bird names as terms of respect.
+  appearance: A pale blue spectral Wood Elf with white hair, pointed ears, layered
+    ranger armor, and a bright ghost blade.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: nonbinary or intentionally
+    ungendered; pronouns they/them. Ancestry/species: Wood Elf (Reborn spirit). Class/archetype:
+    Ranger (Gloom Stalker). CR 5; AC 16; HP 85; speed 0 ft., fly 40 ft. (hover); PB
+    +3. STR 10, DEX 18, CON 16, INT 14, WIS 16, CHA 18. Saves: Dex +7, Wis +6, Cha
+    +7. Skills: Perception +6, Stealth +7. Traits: Incorporeal Movement; Spectral
+    Nature; Oathbound Persistence. Actions: Multiattack (2); spectral weapon +7 (2d8+4
+    force); Frightful Glare DC 15. Signature feature: Rookstep: teleport between two
+    areas of fog within 30 feet and leave a visible safe-path marker. Languages: Common,
+    Elvish. Token source: SV_071_Spectral_Ghost_Ranger.png (assets/tokens/npcs/SV_071_Spectral_Ghost_Ranger.png).'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

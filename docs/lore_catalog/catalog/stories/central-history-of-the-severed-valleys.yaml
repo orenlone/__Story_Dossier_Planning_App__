@@ -1,0 +1,65 @@
+schema_version: 2
+id: story.severed-valleys.central-history-of-the-severed-valleys
+record_type: story
+title: Central History of the Severed Valleys
+aliases: []
+status: draft
+visibility: gm-only
+summary: The historical thread connecting the Agromancers' discoveries, Gar De Shah's
+  threat and decline, the Shattering, and the present Severed Valleys.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- central history
+- Gar De Shah
+- Shattering
+tags:
+- historical-account
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Central Historical Story
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+story:
+  story_kind: historical-account
+  subject_ids:
+  - faction.severed-valleys.agromancers
+  event_ids:
+  - event.severed-valleys.shattering
+  concept_ids:
+  - concept.severed-valleys.agromancy
+  - concept.severed-valleys.shroud
+  adventure_ids: []
+  chronology_notes: The exact dates, designers, participants, and surviving Agromancers
+    remain intentionally unknown.
+  narrative_summary: The historical thread connecting the Agromancers' discoveries,
+    Gar De Shah's threat and decline, the Shattering, and the present Severed Valleys.

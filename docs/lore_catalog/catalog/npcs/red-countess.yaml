@@ -1,0 +1,141 @@
+schema_version: 2
+id: npc.severed-valleys.red-countess
+record_type: npc
+title: The Red Countess
+aliases:
+- The Demon
+- The Master
+status: canon
+visibility: gm-only
+summary: A portal-sustained fiendish aristocrat and primary boss who uses false hospitality,
+  stolen memory, courtly illusion, and abyssal violence inside the False Cathedral
+  to make abandoning Elias Thorne look reasonable.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+- location.severed-valleys.false-cathedral
+area_ids: []
+keywords:
+- The Red Countess
+- The Demon
+- The Master
+- fiend
+- boss
+- False Cathedral
+- Reliquary Road
+- 5N_006_Red_Countess_Illusion.png
+- 5N_007_Red_Countess_Demon.png
+tags:
+- npc
+- boss
+- five-nights-of-horror
+- token-backed
+- reliquary-road
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.elias-thorne
+- location.severed-valleys.false-cathedral
+- location.severed-valleys.reliquary-road
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-red-countess-illusion
+- asset.severed-valleys.token-red-countess-demon
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Red Countess / The Demon
+  evidence_kind: direct
+  notes: ''
+- source_path: assets/tokens/npcs/5N_006_Red_Countess_Illusion.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 5N_006_Red_Countess_Illusion.png
+  evidence_kind: direct
+  notes: Illusion form token.
+- source_path: assets/tokens/npcs/5N_007_Red_Countess_Demon.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 5N_007_Red_Countess_Demon.png
+  evidence_kind: direct
+  notes: True demon form token.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - assets/tokens/npcs/5N_006_Red_Countess_Illusion.png
+  - assets/tokens/npcs/5N_007_Red_Countess_Demon.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts and Agro 5e token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: asset.severed-valleys.token-red-countess-illusion
+  transformations:
+  - Reclassified from catalog/creatures/red-countess.yaml to catalog/npcs/red-countess.yaml
+    per operator ruling that The Red Countess is a named boss persona rather than
+    a generic beast.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Two-phase named boss persona with both courtly illusion and true abyssal demon
+  tokens.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Fiend
+  species_id: null
+  occupation: Sovereign of the False Cathedral and portal predator
+  narrative_roles:
+  - primary antagonist
+  - social temptress and dealmaker
+  - two-phase boss
+  distinguishing_features:
+  - In her illusion form, an aristocratic noblewoman in crimson velvet court attire;
+    in her true form, a horned crimson abyssal fiend wreathed in blood and hellfire.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.false-cathedral
+  current_location_id: location.severed-valleys.false-cathedral
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Sustains her manifestation through the False Cathedral portal along
+    Reliquary Road, feeding on stolen memories and testing whether rescuers will abandon
+    Elias Thorne in exchange for safe passage and wealth.
+knowledge:
+  public_facts:
+  - She presides over the False Cathedral in the guise of a refined crimson-robed
+    noblewoman before revealing her true demonic form.
+  gm_only_facts:
+  - She offers safety and wealth if the party abandons Elias, then protects the portal
+    through charm, movement, stolen memories, and direct violence.
+  - Closing the portal banishes her; freeing Elias, separating the Fawn's anchor,
+    and releasing Silver Stags reduce her final pressure.
+  secrets: []
+presentation:
+  personality: Aristocratic, seductive, calculating, and pitiless; treats betrayal
+    as polite common sense and heroism as a sentimental flaw.
+  motivations:
+  - Keep the False Cathedral portal open and feed on Elias Thorne's anchored memory.
+  - Corrupt rescuers into voluntary abandonment through reasonable-sounding bargains.
+  voice_notes: Velvet-smooth, unhurried courtly cadence that sharpens into resonant
+    abyssal command when defied.
+  appearance: Disguised in elegant crimson noble court attire (5N_006_Red_Countess_Illusion.png)
+    until stripped of illusion, revealing her horned, blood-wreathed demonic form
+    (5N_007_Red_Countess_Demon.png).
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Named Boss NPC with dual tokens: 5N_006_Red_Countess_Illusion.png
+    (Illusion Form) and 5N_007_Red_Countess_Demon.png (Demon Form). Tactical roles:
+    social antagonist, portal boss, mobile controller. Signature abilities: Velvet
+    Command, Portal Siphon, Blood Step, Borrowed Memory, legendary actions, and Reliquary
+    lair actions. Weaknesses: Closing the portal banishes her; freeing Elias, separating
+    the Fawn''s anchor, and releasing Silver Stags reduce final pressure.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

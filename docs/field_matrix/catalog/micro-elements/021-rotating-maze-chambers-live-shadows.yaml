@@ -1,0 +1,62 @@
+id: 21
+name: Rotate a chamber or gate
+technicalName: Rotating Maze Chambers (Live Shadows)
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/021-rotating-maze-chambers-live-shadows.md
+aliases:
+- hinged door
+- moving wall
+- live shadow
+- gate angle
+description: 'Links walls, tiles, lights, and sounds to a pivot token so levers rotate whole rooms with
+  live shadows. Pattern: Token Attacher + MATT 90°-360° spin.'
+howToUse: Pull the lever and watch the 0–90° angle in the live panel. The 3D slab and its collision and
+  line-of-sight checks use the same pose.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Hinged gate geometry & raycast
+  workspacePath: src/games/hollow-gate/sim.ts
+  entryPoints:
+  - getGateTip
+  - raycastWithGate
+  language: typescript
+  snippet: |
+    export function raycastWithGate(
+      state: HollowGateState,
+      ox: number,
+      oy: number,
+      angle: number,
+      maxDist: number
+    ): { dist: number; hitGate: boolean; hitCrack: boolean; side: number } {
+      const hit = state.grid.raycast(ox, oy, angle, maxDist);
+      let bestDist = hit.distancePx;
+      let hitGate = false;
+      let hitCrack =
+        !state.crackTile.broken &&
+        hit.hit &&
+        hit.gx === state.crackTile.gx &&
+        hit.gy === state.crackTile.gy;
+
+      const tip = getGateTip(state.gate);
+      const ex = ox + Math.cos(angle) * bestDist;
+      const ey = oy + Math.sin(angle) * bestDist;
+      const t = segmentIntersectsSegment(ox, oy, ex, ey, state.gate.hingeX, state.gate.hingeY, tip.x, tip.y);
+      if (t < 1) {
+        bestDist = t * bestDist;
+        hitGate = true;
+        hitCrack = false;
+    // ...
+chimera: []
+demos:
+- hollow-gate

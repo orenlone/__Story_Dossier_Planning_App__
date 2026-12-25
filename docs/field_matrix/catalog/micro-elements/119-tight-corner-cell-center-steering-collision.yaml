@@ -1,0 +1,32 @@
+id: 119
+name: Steer path-following actors smoothly around tight corners
+technicalName: Tight-Corner Cell-Center Steering & Collision Slide
+tier: A
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/119-tight-corner-cell-center-steering-collision-slide.md
+overlapsWith:
+- 7
+- 47
+overlapGuide: 'Execution partner to #47: #47 computes the optimal next tile, while #119 steers physical
+  circle/box actors through tight doorways without corner-snagging (using #7 wall-clamped sliding).'
+description: Steers path-following actors toward the active cell center before executing 90° turns and
+  applies collision-aware sliding so actors never snag on corridor corners that the route field reports
+  as open.
+howToUse: 'Use the shared `followFlowField` + `moveSlide` helper in `src/core/grid.ts` for any NPC following
+  a #47 Dijkstra field.'
+code:
+- label: 2.0 reference (grid.ts)
+  workspacePath: src/core/grid.ts
+  entryPoints: []
+chimera: []
+demos:
+- briarwatch
+- gilded-lock
+- reedwater

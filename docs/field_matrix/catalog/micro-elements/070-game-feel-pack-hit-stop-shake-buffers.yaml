@@ -1,0 +1,67 @@
+id: 70
+name: Give jumps some grace and hits some weight
+technicalName: 'Game Feel Pack: Hit Stop, Shake, Buffers & Coyote Time'
+tier: A
+domain: audio-input
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/070-game-feel-pack-hit-stop-shake-buffers.md
+overlapsWith:
+- 113
+overlapGuide: 'Core hitstop/shake/coyote/buffer pack. Pair with #113 for layered takedown foley audio.'
+aliases:
+- coyote time
+- input buffer
+- hit stop
+- screen shake
+description: 'Empirically proven arcade weight: targeted entity hit-stop, directional stage shake, and
+  tight input windows. Pattern: 100ms buffer + 90-200ms coyote + hit stop.'
+howToUse: Jump just after a ledge edge or buffer a jump just before landing. Arena uses targeted hit-stop,
+  recoil and directional screen shake.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Input buffer, hitstop & shake (src/core/feel.ts)
+  workspacePath: src/core/feel.ts
+  entryPoints:
+  - InputBuffer
+  - FeelState
+  language: typescript
+  snippet: |
+    export class InputBuffer {
+      private readonly timers = new Map<string, number>();
+
+      public queue(action: string, ttl = 0.12): void {
+        this.timers.set(action, ttl);
+      }
+
+      public has(action: string): boolean {
+        return (this.timers.get(action) ?? 0) > 0;
+      }
+
+      public consume(action: string): boolean {
+        if ((this.timers.get(action) ?? 0) > 0) {
+          this.timers.delete(action);
+          return true;
+        }
+        return false;
+      }
+
+      public tick(dt: number): void {
+        for (const [k, v] of this.timers) {
+          const next = v - dt;
+          if (next <= 0) this.timers.delete(k);
+          else this.timers.set(k, next);
+    // ...
+chimera: []
+demos:
+- signal-runner
+- gilded-lock
+- relay-siege

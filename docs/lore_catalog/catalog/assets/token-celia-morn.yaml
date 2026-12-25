@@ -1,0 +1,70 @@
+schema_version: 2
+id: asset.severed-valleys.token-celia-morn
+record_type: asset
+title: Token — Celia Morn
+aliases:
+- SV_096_Celia_Morn.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Celia Morn. Visual evidence: An incorporeal woman-shaped silhouette of black smoke, embers, and amber flame, with a void-dark face and molten-gold eyes inside a glowing runic ring.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Celia Morn
+- Token — Celia Morn
+- graphic token
+- SV_096_Celia_Morn.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- token-backed
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.celia-morn
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/SV_096_Celia_Morn.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Converted to solid black background and ingested into canonical Lore Catalog asset registry.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10; image bytes were not altered.
+  notes: 'Original filename: SV_096_Celia_Morn.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_096_Celia_Morn.png
+  media_type: image/png
+  sha256: 6534fc3637d6df36b04c4a3fa43d05d2162d3f40b53f6c29aeb77b379c73022c
+  byte_size: 1505485
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.celia-morn
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

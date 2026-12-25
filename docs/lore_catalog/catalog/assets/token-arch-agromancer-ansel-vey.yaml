@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-arch-agromancer-ansel-vey
+record_type: asset
+title: Token — Arch-Agromancer Ansel Vey
+aliases:
+- SV_186_Arch_Agromancer_Ansel_Vey.png
+status: canon
+visibility: internal
+summary: Accepted canonical NPC token for Arch-Agromancer Ansel Vey (Original owner of the Fortress, living recluse patron; despises Sula Vahn and the upstairs criminals.).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Arch-Agromancer Ansel Vey
+- SV_186_Arch_Agromancer_Ansel_Vey.png
+- graphic token
+- Set 1 Vey Fortress
+- Talon Outpost
+- The Vael Chronicles
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.arch-agromancer-ansel-vey
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_186_Arch_Agromancer_Ansel_Vey.png
+  ingestion_batch_ids:
+  - ingest-20261111-batch-4-vael-chronicles-1
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Ingested into tektos-lite and Lore Catalog token libraries for The Vael Chronicles #1.
+  notes: 'Authoritative runtime filename: SV_186_Arch_Agromancer_Ansel_Vey.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_186_Arch_Agromancer_Ansel_Vey.png
+  media_type: image/png
+  sha256: 552d3e4db852c0d2663d9cb435e198d86ddb30a9534a665ff7d35ea67ee2c266
+  byte_size: 6314841
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.arch-agromancer-ansel-vey
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

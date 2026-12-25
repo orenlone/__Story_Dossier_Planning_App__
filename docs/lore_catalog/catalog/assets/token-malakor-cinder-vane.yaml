@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-malakor-cinder-vane
+record_type: asset
+title: Token — Malakor Cinder Vane
+aliases:
+- SV_HIR_002_Malakor_Cinder_Vane.png
+status: canon
+visibility: public
+summary: Companion hireling token for Malakor 'Cinder' Vane, Tiefling Rogue (Thief).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+area_ids: []
+keywords:
+- Malakor Cinder Vane
+- hireling token
+- companion hireling
+- SV_HIR_002_Malakor_Cinder_Vane.png
+tags:
+- token-backed
+- asset
+- token
+- hireling
+- companion
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc-hireling.severed-valleys.malakor-cinder-vane
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/hirelings/SV_HIR_002_Malakor_Cinder_Vane.png
+  ingestion_batch_ids: []
+  creator: ''
+  source: Candy Shop 5e Hireling Token Collection
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from Candy Shop 5e token library under standard SV_HIR naming.
+  notes: 'Authoritative runtime filename: SV_HIR_002_Malakor_Cinder_Vane.png (experimental hireling token stored in agro-5e/assets/tokens/hirelings/).'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/hirelings/SV_HIR_002_Malakor_Cinder_Vane.png
+  media_type: image/png
+  sha256: 2364a337947de063cd234d477d5f8ebb69b68fab4ee9835ad21e80a02d8ff5aa
+  byte_size: 4798072
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc-hireling.severed-valleys.malakor-cinder-vane
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

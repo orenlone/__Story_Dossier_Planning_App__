@@ -1,0 +1,85 @@
+schema_version: 2
+id: asset.severed-valleys.token-dfa-surveyor-apprentice
+record_type: asset
+title: Token — DFA Surveyor Apprentice
+aliases:
+- SV_020_DFA_Surveyor_Apprentice.png
+- 17_DFA_Surveyor_Apprentice.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Mireya Sol, DFA Surveyor Apprentice.
+  Visual evidence: A young light-brown-skinned human woman with dark hair tied back,
+  a practical field coat, and a round brass map-and-measurement instrument.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- DFA Surveyor Apprentice
+- department-of-forbidden-archaeology
+- graphic token
+- Mireya Sol, DFA Surveyor Apprentice
+- SV_020_DFA_Surveyor_Apprentice.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-department-of-forbidden-archaeology
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.dfa-surveyor-apprentice
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/17_DFA_Surveyor_Apprentice.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 1124d74e0ef37f7daee74b222d7d0e760ba621e22254071a4429aa91c530fa6c'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/17_DFA_Surveyor_Apprentice.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 17_DFA_Surveyor_Apprentice.jpg. Original intake SHA-256:
+    1124d74e0ef37f7daee74b222d7d0e760ba621e22254071a4429aa91c530fa6c.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_020_DFA_Surveyor_Apprentice.png
+  media_type: image/jpeg
+  sha256: 1124d74e0ef37f7daee74b222d7d0e760ba621e22254071a4429aa91c530fa6c
+  byte_size: 964618
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.dfa-surveyor-apprentice
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

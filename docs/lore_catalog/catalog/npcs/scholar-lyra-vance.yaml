@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.scholar-lyra-vance
+record_type: npc
+title: Scholar Lyra Vance
+aliases:
+- Scholar Lyra Vance
+status: canon
+visibility: internal
+summary: 'Scholar Lyra Vance — Captive researcher who uncovered the ancient Elen-Solaar star-gate lore; rescue target. in Map 1A-v3, Room 4 (Holding Cells / Sub-level Cell C).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Scholar Lyra Vance
+- SV_160_Scholar_Lyra_Vance.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-scholar-lyra-vance
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-scholar-lyra-vance
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Scholar Lyra Vance
+  lineage: 'Human Woman (she/her), scholarly descent from Eagle''s Nest'
+  occupation: 'Captive researcher who uncovered the ancient Elen-Solaar star-gate lore; rescue target.'
+  location: 'Map 1A-v3, Room 4 (Holding Cells / Sub-level Cell C)'
+appearance:
+  visual_description: 'Captive researcher who uncovered the ancient Elen-Solaar star-gate lore; rescue target. (Human Woman (she/her), scholarly descent from Eagle''s Nest). Depicted in token SV_160_Scholar_Lyra_Vance.png.'
+personality:
+  traits: 'Defiant, sharp-witted, physically bruised but intellectually unbroken. Observant and desperate to protect her historical discoveries from the Syndicate.'
+background:
+  history: 'An archival researcher from the Eagle''s Nest council library. Captured by Sula Vahn''s scouts while cataloging ruins in the valley below. Sula wants her to translate the star-iron inscriptions in the 1G armory.'
+voice:
+  model_id: '7be14af058fd4a3db47a46363db6915b'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

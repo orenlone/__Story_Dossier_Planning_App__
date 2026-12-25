@@ -1,0 +1,198 @@
+schema_version: 2
+id: map.severed-valleys.1c-v1
+record_type: map
+title: 1C-v1
+aliases: []
+status: canon
+visibility: gm-only
+summary: "Magister Aurel Vey's overgrown subterranean threshold and botanical sanctum, where the secluded Agromancer maintains protective wards alongside Oakenheart the Treant and offers the Counter-Sigil and Vey's Scroll of Sword Diffusion to parties who seek him out."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- 1C-v1
+- "Vey's Dungeon"
+- "Vey's Fortress"
+tags:
+- map
+- maps
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.aurel-vey
+- npc.severed-valleys.oakenheart
+- npc.severed-valleys.veys-captive-fire-elemental
+- faction.severed-valleys.veys-dungeon-syndicate
+- item.severed-valleys.counter-sigil
+- item.severed-valleys.veys-scroll-of-sword-diffusion
+- concept.severed-valleys.shroud
+- deity.severed-valleys.gar-de-shah
+- map.severed-valleys.1a-v3
+- map.severed-valleys.1b-v1
+- map.severed-valleys.1d-v1
+- map.severed-valleys.1g-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/1/C/v1/1C-v1.synopsis
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Entire locked synopsis
+  evidence_kind: direct
+  notes: Reconciled with operator lore rulings on Vey's regret over the Fire Elemental, Vey's disdain for the corrupt former friend's upstairs crew, Vey's Scroll of Sword Diffusion for 1G-v1, and complete removal of 1H-v1.
+- source_path: C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Map 1C-v1
+  evidence_kind: direct
+  notes: Reconciled with operator lore rulings.
+- source_path: docs/logs/canon-decisions/decision-20261101-veys-dungeon-maps.md
+  ingestion_batch_id: ingest-20261101-veys-dungeon-maps
+  locator: Owner approval and controlling corrections
+  evidence_kind: operator-ruling
+  notes: Locks the supplied map information and records the owner's naming and connection decisions.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/1/C/v1/1C-v1.synopsis
+  - C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator-approved DungeonDraft map documents and lore rulings
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reconciled with operator lore rulings: Vey's regret over kidnapping and mistreating the Fire Elemental; Vey's desire to have the corrupt upstairs crew cleared out; Vey's Scroll of Sword Diffusion for 1G-v1; removed all legacy references to decoupled Idea Group map 1H-v1.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Owner-confirmed connectivity is C01 to 1A-v3 and 1B-v1, and C05 to 1D-v1 and 1G-v1 (Map 1H-v1 is completely decoupled and not part of Vey's Fortress). Probably the party has not met Vey unless they go into the deeper levels (1C-v1) and look for him."
+map_data:
+  backstory: "These subterranean halls were Magister Aurel Vey's reception rooms and botanical research sanctum. Living woodland flora and roots have overgrown the chambers around his ward circle in C05, where Vey remains secluded with Oakenheart the Treant. Vey allowed one former friend to run a business upstairs (1A-v3, 1B-v1) who became corrupt over the years; Vey has no love for the upstairs people and would rather they be cleared out. Regretting that he kidnapped and mistreated the Fire Elemental in 1B-v1 for power, Vey gives parties who seek him out the Counter-Sigil (to free the elemental during an upper-room heist) and Vey's Scroll of Sword Diffusion (to diffuse the Animated Flying Longswords in 1G-v1)."
+  synopsis: |
+    # STORY AND MAP SYNOPSIS: 1C-v1
+    ================================================================================
+    Map Identifier: 1C-v1
+    Working Title:  The Overgrown Threshold & The Parliament of Impossible Spring
+    Project:        Project 1 — Vey's Fortress
+    Canvas Scale:   51 tiles wide × 33 tiles high (255 × 165 ft)
+    Pixel Scale:    5100 × 3300 px (100 ppi reference) / 13056 × 8448 woxels
+    Palette:        Subterranean Ashlar Masonry, Primeval Bedrock, Loam, Twilight Wisteria,
+                    Bioluminescent Violet/Cyan Fungi, Ancient Weirwood
+    Status:         Approved Design Baseline (Canonical Severed Valleys Lore & Geometry)
+
+    --------------------------------------------------------------------------------
+    1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
+    --------------------------------------------------------------------------------
+    Beneath the occupied upper level of Vey's Fortress (Map 1B-v1) and the mountain
+    intake gatehouse (Map 1A-v3) lies the subterranean threshold of Magister Aurel
+    Vey. Once a reception hall and reality-working observatory, this level is now a
+    living subterranean botanical sanctum where primeval tree roots and fertile
+    forest loam have burst through the stone flagstones.
+
+    Probably the party does not meet Magister Aurel Vey unless they descend into these
+    deeper levels and look for him. In Chamber C05 (The Parliament of Impossible Spring),
+    they find Vey alive alongside **Oakenheart the Treant**.
+
+    Canonical Lore & Magister Vey's Regrets:
+    - **Agromancy & The Shroud:** Vey channels his strength into maintaining protective
+      Agromantic wards against **Gar De Shah** (the Context-Eater).
+    - **The Corrupt Former Friend Upstairs:** Vey had one former friend whom he allowed
+      to run a business out of his old fortress so long as they stayed upstairs (1A-v3,
+      1B-v1). Over the years, the friend became corrupt and hired local thieves and
+      mercenaries, while a few operatives of the covert Syndicate began smuggling
+      through the rear cavern mouth (from Map 1D-v1). **Vey has no love for the
+      upstairs people and would rather they be cleared out.**
+    - **Vey's Regret Over the Fire Elemental:** Years ago, Vey **kidnapped and mistreated
+      the Fire Elemental** in `1B-v1` (Room B04) for power—an act of hubris for which
+      **Vey now has deep regrets** (the elemental did *not* burn down Vey's house, and
+      releasing it will *not* blow a hole in the roof, though the angry elemental *will*
+      kill a lot of the upstairs guards).
+
+    The Covenant with Magister Vey:
+    1. **The Counter-Sigil (Upper-Room Heist Key):** Vey gives the party the **Counter-Sigil**
+       (an obsidian tablet inscribed with inverted Agromantic equations) so they can
+       release the wronged Fire Elemental in Map 1B-v1 (B04) to slaughter the corrupt
+       upstairs guards and rob the upper room.
+    2. **Vey's Scroll of Sword Diffusion (Vault Key for Map 1G-v1):** To help the party
+       clear the sealed utility and armory vault below (Map 1G-v1), Vey gives them
+       **Vey's Scroll of Sword Diffusion**, which diffuses the **Animated Flying
+       Longswords** in `G05` so the party can dip those longswords into the **runoff
+       water on the West side of `1G-v1` (`G03`)** to kill the invasive **Fire Beetles**
+       in `G04`.
+    3. **Oakenheart the Treant:** Standing beside Vey in C05 is **Oakenheart**, an
+       ancient Treant who helps sustain the living botanical ward-ecosystem.
+
+    --------------------------------------------------------------------------------
+    2. SPATIAL TOPOLOGY & CONTINUOUS FOREST WIREFRAME
+    --------------------------------------------------------------------------------
+    Scale: 1 tile = 5 ft = 100 pixels (woxels: 256 per tile).
+    Canvas Bounds: 51 × 33 tiles (13056 × 8448 woxels).
+
+    Spatial Flow:
+      [Stairs from 1B-v1] (Northwest)       [Subterranean Tunnel from 1A-v3] (North)
+                 │                                              │
+                 ▼                                              ▼
+      [C01: Upper Vestibule] ────────(Hallway)────────> [C02: Trophy Avenue]
+                 │                                              │
+                 └──────────────────────┬───────────────────────┘
+                                        │
+                                        ▼
+           [C05: THE PARLIAMENT OF IMPOSSIBLE SPRING (Continuous Forest Biome)]
+           ├── Grove 1: The Twilight Threshold (Root-Bound Ruin Arch & Weeping Vines)
+           ├── Grove 2: Sunken Bog & Shambling Mire (Mineral Pool, Shambling Mound)
+           ├── Grove 3: Fungal Spore Terrace (+8 ft Bedrock Ledge, Violet Spores)
+           ├── Grove 4: Heart Canopy & Parliament Clearing (Weirwood, Ward, Vey & Treant)
+           └── Grove 5: Overgrown Sylvan Archive (Archival Stacks, Courier Loot)
+                 │                                              │
+                 ▼ (East Cavern Mouth)                          ▼ (Southwest Archway)
+          [To Map 1D-v1 (Rear Cliff Pass)]               [To Map 1G-v1 (Armory Vault)]
+
+    Chamber & Grove Details:
+    - C01 — The Upper Vestibule (7 vertices; x: 0..16, y: 0..8 tiles)
+      Hewn stone masonry receiving steps from Map 1B-v1 and the tunnel from
+      Map 1A-v3. Contains a dismantled barricade, watch desk, and a dead courier
+      carrying 45 sp and the brass key to C02.
+
+    - C02 — The Trophy Avenue (8 vertices; x: 18..36, y: 0..8 tiles)
+      Stone processional hall lined with alcoves and display plinths. An eastern alcove
+      is carpeted with bioluminescent *Violet Fungi* guarding **Riversong** (+1 longbow).
+
+    - C05 — The Parliament of Impossible Spring (x: 0..51, y: 8..33 tiles):
+      * Grove 1: The Twilight Threshold: Ancient stone masonry spanned by the
+        **Root-Bound Ruin Arch** draped in twilight wisteria.
+      * Grove 2: Sunken Bog & Shambling Mire: Mineral pool spanned by a Petrified Root
+        Bridge; home to a dormant **Shambling Mound**.
+      * Grove 3: Fungal Spore Terrace: Elevated +8 ft bedrock shelf carpeted with
+        azure and violet shelf fungi (*Violet Fungi*).
+      * Grove 4: Heart Canopy & Parliament Clearing: Dominated by a colossal Weirwood
+        tree trunk and Vey's circular Agromantic chalk ward, where Magister Aurel Vey
+        and Oakenheart the Treant reside.
+      * Grove 5: Overgrown Sylvan Archive: Ruined bookcases fused with living
+        boughs, leading toward the subterranean exits.
+
+    --------------------------------------------------------------------------------
+    3. ONE-SHOT SUITE INTEGRATION & CROSS-MAP CONNECTIVITY
+    --------------------------------------------------------------------------------
+    - Northwest Stairs (C01): Connects to the upper trade halls of Map 1B-v1.
+    - North Ingress (C01/C02): Connects from the cave portal of Map 1A-v3.
+    - Northeast Smuggler Cavern Mouth: Connects directly to the rear mountain pass
+      on Map 1D-v1 (68×44).
+    - South Chasm Stairs: Stone stairs descend directly into the northern arrival
+      landing (G01) of Map 1G-v1 (the terminal subterranean armory vault).
+    - Signature Relics & Keys:
+      * **The Counter-Sigil Tablet:** Obsidian key to release 1B-v1's angry Fire Elemental.
+      * **Vey's Scroll of Sword Diffusion:** Arcane scroll to diffuse the Animated Flying
+        Longswords in 1G-v1 (G05).
+      * **Riversong (+1 Longbow):** Found in C02 display alcove.
+  map_kind: tactical-grid
+  areas: []
+  transit_nexus_ids: []
+  wireframe_ascii: ''
+  cartographic_notes: C01 connects to 1A-v3 and 1B-v1. C05 connects to 1D-v1 and 1G-v1.

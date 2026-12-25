@@ -1,0 +1,73 @@
+schema_version: 2
+id: creature.severed-valleys.shroud-runner
+record_type: creature
+title: Shroud-Runner
+aliases: []
+status: draft
+visibility: gm-only
+summary: A desperate outlaw who survives beyond town walls using stolen Grave-Wax.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Shroud-Runner
+- humanoid adversary
+tags:
+- creature
+- bestiary
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Shroud-Runner
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  creature_kind: variant
+  parent_creature_id: null
+  classification: humanoid adversary
+  sapience_notes: Not established by the current sources.
+  distinguishing_features: []
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.severed-valleys
+  biome_tags: []
+  diet: ''
+  behavior: Uses stolen Grave-Wax for outlaw travel.
+  society: ''
+  corruption_notes: ''
+  harvested_material_item_ids: []
+mechanics:
+  system: None
+  dossier_status: draft
+  stat_block_references:
+  - 'Source comparison: bandit'
+  tactical_roles: []
+  abilities: []
+  weaknesses: []

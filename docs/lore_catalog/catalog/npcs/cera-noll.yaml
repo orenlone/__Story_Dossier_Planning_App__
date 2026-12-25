@@ -1,0 +1,106 @@
+schema_version: 2
+id: npc.severed-valleys.cera-noll
+record_type: npc
+title: Cera Noll
+aliases: []
+status: canon
+visibility: gm-only
+summary: Cera is an awakened Noll ancestor and former road sentinel whose tomb opened during a Shroud inversion.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Cera Noll
+- awakened tomb sentinel
+- Reborn (skeletal human)
+- SV_097_Cera_Noll.png
+- Blackwood Basin Volume 1
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-cera-noll
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 78: The Snarf-Talker > NPCs and Factions > Cera Noll'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 92: The Snarf Ascension > NPCs and Factions > Cera Noll'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Reborn (skeletal human)
+  species_id: null
+  occupation: awakened tomb sentinel
+  narrative_roles:
+  - adventure NPC
+  - awakened tomb sentinel
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - An ancient skeletal woman with moss-flecked ivory skull, burning amber eyes, ornate weathered steel-and-brass plate, and faded gold trefoil heraldry.
+continuity:
+  current_status: active undead existence
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids:
+  - relationship.severed-valleys.noll-ancestry
+  event_ids: []
+  chronology_notes: Cera is an awakened Noll ancestor and former road sentinel whose tomb opened during a Shroud inversion.
+knowledge:
+  public_facts:
+  - She remembers pre-Shattering Noll household duties and offers protection in exchange for respectful restoration of the dead.
+  gm_only_facts:
+  - 'Cera is an awakened Noll ancestor and former road sentinel whose tomb opened during a Shroud inversion. Ancestor''s Stand: allies behind Cera gain half cover and advantage against undead fear.'
+  secrets:
+  - Her oath names the Blackwood Reliquary as a civic power station as well as a forbidden cult vault.
+presentation:
+  personality: Grave, protective, and impatient with being treated as an object or omen.
+  motivations:
+  - Fulfill the obligations of awakened tomb sentinel without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Resonant, old-fashioned phrasing; asks descendants to state their duties.
+  appearance: An ancient skeletal woman with moss-flecked ivory skull, burning amber eyes, ornate weathered steel-and-brass plate, and faded gold trefoil heraldry.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Reborn (skeletal human). Class/archetype: Fighter (Cavalier). CR 5; AC 18; HP 95; speed 30 ft.; PB +3. STR 18, DEX 12, CON 18, INT 11, WIS 14, CHA 13. Saves: Con +7, Wis +5. Skills: Athletics +7, Perception +5. Traits: Undead Nature; Turn Resistance; Relentless Sentinel. Actions: Multiattack (2); ancient weapon +7 (1d10+4 plus 1d8 necrotic); Grave Glare DC 14. Signature feature: Ancestor''s Stand: allies behind Cera gain half cover and advantage against undead fear. Languages: Common plus one language appropriate to family or profession. Token source: SV_097_Cera_Noll.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

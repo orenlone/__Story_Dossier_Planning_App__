@@ -1,0 +1,81 @@
+schema_version: 2
+id: asset.severed-valleys.token-ashen-scavenger
+record_type: asset
+title: Token — Ashen Scavenger
+aliases:
+- SV_059_Ashen_Scavenger.png
+- SV_038_Scavenger.png
+status: canon
+visibility: internal
+summary: 'Accepted token for Grik Emberpick. Visual evidence:
+  A pale Goblin man with long ears, orange hair, yellow eyes, a cloth mask, layered
+  salvage clothes, a pick, and a bulging sack.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Ashen Scavenger
+- coastal-ashen-and-fiend-antagonists
+- graphic token
+- Grik Emberpick
+- SV_059_Ashen_Scavenger.png
+tags:
+- asset
+- token
+- group-coastal-ashen-and-antagonists
+- unassigned
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.ashen-scavenger
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_038_Scavenger.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: c7ff4d1a85a6e4fc5d095055bff58d967a8feaa1452964f119afbfe872a4a6cb'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/SV_059_Ashen_Scavenger.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_038_Scavenger.png. Original intake SHA-256: c7ff4d1a85a6e4fc5d095055bff58d967a8feaa1452964f119afbfe872a4a6cb.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_059_Ashen_Scavenger.png
+  media_type: image/png
+  sha256: c7ff4d1a85a6e4fc5d095055bff58d967a8feaa1452964f119afbfe872a4a6cb
+  byte_size: 1567941
+  width: 1344
+  height: 1344
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.ashen-scavenger
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

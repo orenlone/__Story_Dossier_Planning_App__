@@ -1,0 +1,83 @@
+schema_version: 2
+id: story.severed-valleys.elves-of-vael-solaar
+record_type: story
+title: The Elves of Vael-Solaar and the Star-Portal Rumor
+aliases:
+- The Vael-Solaar Elves
+- The Star-Portal Departure of Vael-Solaar
+status: canon
+visibility: gm-only
+summary: The mysterious elves tied to Vael-Solaar believed they came from another star in the sky and sought to return through a portal; it is rumored that their collaboration with the Agromancers to blind Gar-De-Shah—and their destruction of the star-portal so they could not be followed—accidentally triggered the dimensional feedback loop that caused the Shattering.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.vael-solaar
+- location.severed-valleys.elen-solaar
+- location.severed-valleys.the-vael
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- Vael-Solaar
+- Elen-Solaar
+- Elves of Vael-Solaar
+- star portal
+- The Shattering
+- Gar De Shah
+- The Agromancers
+- feedback loop
+tags:
+- historical-account
+- legend
+- elven-ruins
+- shattering
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.vael-solaar
+- location.severed-valleys.elen-solaar
+- location.severed-valleys.the-vael
+- event.severed-valleys.shattering
+- faction.severed-valleys.agromancers
+- deity.severed-valleys.gar-de-shah
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims:
+- claim_id: vael-solaar-star-origin-and-portal-feedback
+  statement: The elves tied to Vael-Solaar believed they originated from another star in the sky and forced open a portal to return; working with the Agromancers to seal Gar-De-Shah into eternal blindness and a self-made fantasy, they destroyed the star-portal behind them so they could not be followed, accidentally creating a dimensional feedback loop around the planet that produced the Shattering as an unintended after-effect.
+  epistemic_status: rumor
+  attributed_to_ids: []
+  evidence_kind: operator-ruling
+  source_references: []
+  notes: Vague historical rumor explaining the departure of the Vael-Solaar elven sect while other elves remain across the Severed Valleys.
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Operator canonical lore ruling on the Vael-Solaar elves and the Shattering rumor
+  created_or_acquired: '2026-11-29'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created singular canonical story record for the Vael-Solaar elves and the star-portal feedback rumor.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: This record accounts specifically for the vanished elven sect tied to Vael-Solaar (and Elen-Solaar), distinguishing them from the living elves who still inhabit the Severed Valleys.
+story:
+  story_kind: legend
+  subject_ids:
+  - location.severed-valleys.vael-solaar
+  - location.severed-valleys.elen-solaar
+  - faction.severed-valleys.agromancers
+  - deity.severed-valleys.gar-de-shah
+  event_ids:
+  - event.severed-valleys.shattering
+  concept_ids:
+  - concept.severed-valleys.agromancy
+  - concept.severed-valleys.shroud
+  adventure_ids: []
+  chronology_notes: Pre-Shattering departure of the Vael-Solaar elven sect, rumored to have coincided with and inadvertently amplified the Shattering.
+  narrative_summary: "The elves tied to the ancient ruins of Vael-Solaar believed that they came from another star in the sky and longed to return home through a portal. It is rumored that the Shattering was bound up with their opening of that portal and their collaboration with the Agromancers to seal Gar-De-Shah into an eternal blindness—a state in which the Predator would forever forget and remain blind to what lay outside, perhaps trapped inside a fantasy of the Predator's own making. In this account, the Shattering was more of an unintended after-effect than the original design: by forcing open a portal to another star and then violently destroying the portal so they could never be followed, the Vael-Solaar elves accidentally triggered a dimensional feedback loop into our own dimension, especially around this planet, creating far more separation across the world than was ever intended."

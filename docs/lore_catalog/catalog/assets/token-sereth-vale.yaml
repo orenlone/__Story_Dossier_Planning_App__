@@ -1,0 +1,70 @@
+schema_version: 2
+id: asset.severed-valleys.token-sereth-vale
+record_type: asset
+title: Token — Sereth Vale
+aliases:
+- SV_144_Sereth_Vale.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Sereth Vale. Visual evidence: A male half-elf shape with ashen-black cracked skin, pointed ears, red eyes, living thorn spikes growing from skull and flesh, and rusted black plate bound in briars.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Sereth Vale
+- Token — Sereth Vale
+- graphic token
+- SV_144_Sereth_Vale.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- token-backed
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.sereth-vale
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SV_144_Sereth_Vale.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Converted to solid black background and ingested into canonical Lore Catalog asset registry.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10; image bytes were not altered.
+  notes: 'Original filename: SV_144_Sereth_Vale.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_144_Sereth_Vale.png
+  media_type: image/png
+  sha256: f757e7523ab24be064c213aa6e428d3aeaa8219c5cde6c8f080c36f187a4ac22
+  byte_size: 1445943
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.sereth-vale
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

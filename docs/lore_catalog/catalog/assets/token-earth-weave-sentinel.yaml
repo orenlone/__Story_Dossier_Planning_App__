@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-earth-weave-sentinel
+record_type: asset
+title: Token — Earth-Weave Sentinel
+aliases:
+- SVB_014_Earth_Weave_Sentinel.png
+status: draft
+visibility: internal
+summary: Graphic token depicting Earth-Weave Sentinel in the Blackwood Basin token
+  set.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- Earth-Weave Sentinel
+- Blackwood Basin token
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.earth-weave-sentinel
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_014_Earth_Weave_Sentinel.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Agro 5e authoritative Blackwood Basin token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from the Agro 5e authoritative runtime token library; no
+    image transformation performed.
+  notes: 'Authoritative runtime filename: SVB_014_Earth_Weave_Sentinel.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_014_Earth_Weave_Sentinel.png
+  media_type: image/jpeg
+  sha256: 17d588e9e3a5a92c385ace6be93da5dbdf2878fef4bc5308434d847b7e6e07ec
+  byte_size: 949059
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.earth-weave-sentinel
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

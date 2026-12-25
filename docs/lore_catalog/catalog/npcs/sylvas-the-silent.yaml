@@ -1,0 +1,110 @@
+schema_version: 2
+id: npc.severed-valleys.sylvas-the-silent
+record_type: npc
+title: Sylvas the Silent
+aliases:
+- Sylvas
+- Sylvas Moon-Scout
+status: canon
+visibility: gm-only
+summary: Sylvas tracks airborne and canopy-moving threats along the whitening edge of the Ghost Woods.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+area_ids: []
+keywords:
+- Sylvas the Silent
+- Sylvas
+- Sylvas Moon-Scout
+- canopy tracker
+- Wood Elf
+- Blackwood Basin Volume 1
+- SV_012_Sylvas_Moon_Scout.png
+tags:
+- npc
+- group-boundary-rangers-and-outskirts
+- token-backed
+- reliquary-road
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-sylvas-the-silent
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Sylvas the Silent
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 55: The Ghost Woods’ Bloom > NPCs and Factions > Sylvas the Silent'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Wood Elf
+  species_id: null
+  occupation: canopy tracker
+  narrative_roles:
+  - canopy tracker
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A light-brown-skinned Wood Elf woman with short white hair, pointed ears, teal facial markings, green leathers, fur mantle, and a longbow.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.reliquary-road
+  current_location_id: location.severed-valleys.reliquary-road
+  faction_ids:
+  - faction.severed-valleys.silver-stags
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Sylvas tracks airborne and canopy-moving threats along the whitening edge of the Ghost Woods.
+knowledge:
+  public_facts:
+  - She can read broken twigs and frost fall as a record of movement through the upper branches.
+  gm_only_facts:
+  - 'Sylvas tracks airborne and canopy-moving threats along the whitening edge of the Ghost Woods. Canopy Vanish: bonus action teleport 20 feet between areas of foliage or dim light.'
+  secrets:
+  - Her teal markings are a map to a living grove hidden inside the petrified woods.
+presentation:
+  personality: Still, observant, and kind through action rather than reassurance.
+  motivations:
+  - Fulfill the obligations of canopy tracker without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Uses hand signs first; when she speaks, every word names something concrete.
+  appearance: A light-brown-skinned Wood Elf woman with short white hair, pointed ears, teal facial markings, green leathers, fur mantle, and a longbow.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Wood Elf. Class/archetype: Ranger (Gloom Stalker). CR 6; AC 17; HP 102; speed 30 ft.; PB +3. STR 14, DEX 19, CON 16, INT 13, WIS 17, CHA 13. Saves: Dex +7, Wis +6. Skills: Nature +4, Perception +9, Stealth +7, Survival +9. Traits: Fogwise; Ambusher; Hunter''s Mark; Leadership (1/rest). Actions: Multiattack (3); longbow +7 (1d8+4 plus 1d6); longsword +7 (1d8+4). Signature feature: Canopy Vanish: bonus action teleport 20 feet between areas of foliage or dim light. Languages: Common, Elvish. Token source: SV_012_Sylvas_Moon_Scout.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

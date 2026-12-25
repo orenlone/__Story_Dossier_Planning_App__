@@ -1,0 +1,33 @@
+id: 108
+name: Package each room's map, guards, loot, and portals into a swap-in folder
+technicalName: Multi-Area Room Folder Manifest & Single-Scene Portal Swap
+tier: A
+domain: game-flow
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/108-multi-area-room-folder-manifest-single-scene.md
+overlapsWith:
+- 80
+- 107
+- 109
+overlapGuide: 'Room-level spatial module container. Uses #107 for initial framing and #109 for randomized
+  per-room powerup placement; #80 handles higher-level campaign progression.'
+description: Encapsulates every map-local system—battlemap PNG, wall/dampening grid, NPCs & patrol paths,
+  loot, candidate powerup spawns, player/entry spawns, interactables, fear/distraction routes, torches,
+  room labels, ambience, scoring, and door portals—inside `areas/<room-id>/index.ts`, enabling in-place
+  room switching (`switchGildedLockArea`) inside one Foundry Scene while carrying over player HP, score,
+  and powerup inventory.
+howToUse: Create one folder per room (`areas/start-room/`, `areas/vault-room/`) exporting an `AreaManifest`,
+  link rooms via `portals[]`, and swap active area in-place without changing Foundry Scenes.
+code:
+- label: Catalog spec (108-multi-area-room-folder-manifest-single-scene.md)
+  workspacePath: catalog/elements/108-multi-area-room-folder-manifest-single-scene.md
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

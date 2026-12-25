@@ -1,0 +1,122 @@
+schema_version: 2
+id: npc.severed-valleys.warlord-gorak-skull-cleaver
+record_type: npc
+title: Warlord Gorak Skull-Cleaver
+aliases:
+- Gorak
+- Gorak Ironwood Berserker
+status: canon
+visibility: gm-only
+summary: Gorak leads independent high-pass households that owe rescue service to Oakhaven
+  but reject town taxation beyond the lower bridge.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Warlord Gorak Skull-Cleaver
+- Gorak
+- Gorak Ironwood Berserker
+- berserker warlord
+- high-pass war chief
+- Tiefling
+- Blackwood Basin Volume 1
+- SV_011_Gorak_Ironwood_Berserker.png
+tags:
+- npc
+- group-boundary-rangers-and-outskirts
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-warlord-gorak-skull-cleaver
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Warlord Gorak Skull-Cleaver
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Tiefling
+  species_id: null
+  occupation: high-pass war chief
+  narrative_roles:
+  - berserker warlord
+  - high-pass war chief
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A massive dark-skinned tiefling man with swept horns, black beard, scarred shoulders,
+    and brutal black iron armor built for the high passes.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.blackwood-basin
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids:
+  - faction.severed-valleys.ironwood-watch
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Gorak leads independent high-pass households that owe rescue service
+    to Oakhaven but reject town taxation beyond the lower bridge.
+knowledge:
+  public_facts:
+  - His crews maintain emergency rope bridges and carry injured travelers down the
+    Ascent without charge.
+  gm_only_facts:
+  - 'Gorak leads independent high-pass households that owe rescue service to Oakhaven
+    but reject town taxation beyond the lower bridge. Ancestor Roar: raging allies
+    within 15 feet gain temporary hit points.'
+  secrets:
+  - He took the name Skull-Cleaver after destroying an undead command helm, not killing
+    a living rival.
+presentation:
+  personality: Boisterous, proud, and scrupulous about sworn hospitality.
+  motivations:
+  - Fulfill the obligations of high-pass war chief without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Thunderous laughter; bargains by naming what each side must risk.
+  appearance: A massive dark-skinned tiefling man with swept horns, black beard, scarred
+    shoulders, and brutal black iron armor built for the high passes.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Tiefling. Class/archetype: Barbarian (Ancestral Guardian). CR 7; AC 16; HP 145;
+    speed 40 ft.; PB +3. STR 20, DEX 14, CON 19, INT 9, WIS 13, CHA 15. Saves: Str
+    +8, Con +7. Skills: Athletics +8, Intimidation +5, Survival +4. Traits: Rage;
+    Reckless Attack; Relentless Endurance. Actions: Multiattack (2); greataxe +8 (1d12+5
+    plus 1d6 while raging). Signature feature: Ancestor Roar: raging allies within
+    15 feet gain temporary hit points. Languages: Common, Infernal. Token source: SV_011_Gorak_Ironwood_Berserker.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

@@ -1,0 +1,114 @@
+schema_version: 2
+id: faction.severed-valleys.veys-dungeon-syndicate
+record_type: faction
+title: "Syndicate at Vey's Dungeon"
+aliases:
+- "The Syndicate"
+status: canon
+visibility: gm-only
+summary: "A powerful magical and occult order—following the doctrine of the One Will with ranks of Confessors, Tallymen, and Gathered—that also operates as a low-profile criminal and espionage syndicate through the rear cliff pass (1D-v1) behind Vey's Fortress, maintaining a covert specimen lab behind the 1A-v3 barracks and holding a secret spy in the Town Mayor's office of Eagle's Nest."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- "Syndicate at Vey's Dungeon"
+- "The Syndicate"
+- "Vey's Dungeon"
+- "Vey's Fortress"
+- "Eagle's Nest"
+tags:
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.eagles-nest
+- location.severed-valleys.talon-outpost
+- npc.severed-valleys.aurel-vey
+- npc.severed-valleys.veys-captive-fire-elemental
+- npc.severed-valleys.vespera-the-fox
+- npc.severed-valleys.broker-kael
+- npc.severed-valleys.corbin-the-rat
+- map.severed-valleys.1a-v3
+- map.severed-valleys.1b-v1
+- map.severed-valleys.1c-v1
+- map.severed-valleys.1d-v1
+- map.severed-valleys.1g-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1a-v3.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+- source_path: catalog/maps/1b-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+- source_path: catalog/maps/1c-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+- source_path: catalog/maps/1d-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+- source_path: catalog/maps/1g-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1a-v3.yaml
+  - catalog/maps/1b-v1.yaml
+  - catalog/maps/1c-v1.yaml
+  - catalog/maps/1d-v1.yaml
+  - catalog/maps/1g-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator-approved Vey's Fortress lore rulings and map records
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reconciled with operator lore rulings (2026-11-10): distinguished Vey's corrupt former friend upstairs (1A-v3, 1B-v1) from the covert Syndicate operating through the rear pass (1D-v1), the 1A secret lab, and the 1G scout camp (which holds proof that the Town Mayor of Eagle's Nest is a Syndicate spy).
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Operator ruling: Magister Vey allowed one former friend to run a business out of the upper levels (1A-v3, 1B-v1); over the years that friend became corrupt and hired questionable people. The Syndicate itself is both a powerful magical/occult order (doctrine of the One Will; ranks: Confessors, Tallymen, and Gathered) and a low-profile criminal/espionage organization that conducts most of its local operations through the back cliff pass (1D-v1), maintains a covert foothold behind the 1A barracks (Room 3), and has a scout camp in 1G-v1 (G02) holding intelligence that the Town Mayor of Eagle's Nest is a covert Syndicate spy."
+identity:
+  faction_kind: Powerful occult magical order and criminal syndicate
+  public_description: "A powerful magical and occult order organized around the doctrine of the One Will—seeking authoritarian unification of consciousness and opposing the Shroud—structured into Confessors, Tallymen, and Gathered, while utilizing covert criminal methods (smuggling, extortion, infiltration, bribery, and covert specimen experimentation) to fund research and establish territorial networks."
+  cosmology:
+    gar_de_shah: "Rejects and does not believe in Gar-De-Shah."
+    agromancers: "Views the Agromancers as evil tyrannical puppet-masters who caused the Shattering and must be stopped; blames the world's ruined condition directly on the Shroud and Agromancers."
+  leadership_model: "Operatives such as High Inquisitor Veyra Kain hijack inquisitorial and judicial authority as an extortion front."
+  symbols: []
+organization:
+  leader_ids: []
+  parent_faction_id: null
+  branch_faction_ids: []
+  territory_location_ids:
+  - location.severed-valleys.veys-dungeon
+  goals:
+  - Smuggle contraband and arcane specimens through the rear mountain pass (1D-v1) bypassing Talon Outpost.
+  - Infiltrate Vey's Fortress and subvert regional leadership in Eagle's Nest.
+  methods:
+  - Covert rear-cliff hoist operations (1D-v1) and secret laboratory work behind the 1A-v3 barracks.
+  - Espionage at the highest level of Eagle's Nest regional government (the Town Mayor is a covert Syndicate spy).
+  doctrines:
+  - "The One Will: authoritarian unification of consciousness and opposition to the Shroud's dimensional separation."
+  organization_notes: "Internal rank hierarchy consists of Confessors, Tallymen, and Gathered. The scout camp in 1G-v1 (G02, Corbin 'The Rat') belongs to a Syndicate scouting party and holds secret dispatches proving that the Town Mayor of Eagle's Nest is a Syndicate spy."

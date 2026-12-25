@@ -1,0 +1,32 @@
+id: 71
+name: Use a controller for arcade movement
+technicalName: Gamepad API Controller Input
+tier: B
+domain: audio-input
+track: client-av-hud
+coverage: Conditional
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/071-gamepad-api-controller-input.md
+aliases:
+- Gamepad API
+- analog stick
+- jump button
+description: 'Polls connected hardware controllers inside the render tick for authentic twin-stick or
+  platformer feel. Pattern: Native Xbox/PS twin-stick in Chromium.'
+howToUse: Connect a controller, start Course and move its stick. Use A / south to jump and X / west to
+  grapple. Keyboard and touch are available.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (071-gamepad-api-controller-input.md)
+  workspacePath: catalog/elements/071-gamepad-api-controller-input.md
+  entryPoints: []
+chimera: []
+demos:
+- signal-runner

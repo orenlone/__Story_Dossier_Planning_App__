@@ -1,0 +1,87 @@
+schema_version: 2
+id: npc.severed-valleys.unit-7-axiom
+record_type: npc
+title: "Unit-7 Axiom"
+aliases:
+- "Cyber Djinni"
+status: draft
+visibility: gm-only
+summary: "A sentient planar construct ('Cyber Djinni') guarding the orrery transit chamber (H03) in the standalone planar dungeon concept map 1H-v1, testing travelers with the sequence 2, 4, 8, 16."
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- "Unit-7 Axiom"
+- "Cyber Djinni"
+- "planar dungeon"
+tags:
+- idea-group
+- unassigned
+canon_dependencies: []
+related_ids:
+- map.severed-valleys.1h-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1h-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Retained as an unassigned standalone idea concept on map record 1H-v1.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1h-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Unassigned Idea Group map concept (1H-v1)
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Stripped of all legacy references to Vey and Vey's Dungeon per operator ruling (2026-11-10); retained as a draft idea concept linked only to standalone planar map 1H-v1.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Retained as part of the unassigned Idea Group (1H-v1 planar dungeon concept) for potential future use; has no connection to Magister Vey or Vey's Fortress."
+identity:
+  pronouns: ''
+  ancestry_or_species: "Cyber Djinni"
+  species_id: null
+  occupation: "Planar transit guardian"
+  narrative_roles:
+  - "guardian and puzzle interlocutor"
+  distinguishing_features: []
+continuity:
+  current_status: alive
+  home_location_id: null
+  current_location_id: null
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts:
+  - "Guards the planar transit chamber in concept map 1H-v1 behind a force barrier, testing travelers with the sequence 2, 4, 8, 16."
+  secrets: []
+presentation:
+  personality: ''
+  motivations:
+  - "Guard the planar transit chamber and test travelers."
+  voice_notes: ''
+  appearance: ''
+mechanics:
+  system: None
+  dossier_status: not-started
+  actor_notes: No new statistics or completed play outcomes are inferred.
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

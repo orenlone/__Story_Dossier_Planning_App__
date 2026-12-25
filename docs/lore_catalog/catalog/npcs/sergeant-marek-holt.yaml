@@ -1,0 +1,108 @@
+schema_version: 2
+id: npc.severed-valleys.sergeant-marek-holt
+record_type: npc
+title: Sergeant Marek Holt
+aliases: []
+status: canon
+visibility: gm-only
+summary: Marek, late brother of Councilor Mara Holt, was an Oakhaven militia sergeant whose husk now repeats fragments of a failed verification ritual.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Sergeant Marek Holt
+- sergeant
+- former militia sergeant
+- Reborn Human (undead husk)
+- Blackwood Basin Volume 1
+- SV_145_Sergeant_Marek_Holt.png
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-sergeant-marek-holt
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 44: The 500-Year Debt > NPCs and Factions > Sergeant Marek Holt'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 54: The Chasm’s Toll > NPCs and Factions > Sergeant Marek Holt'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Reborn Human (undead husk)
+  species_id: null
+  occupation: former militia sergeant
+  narrative_roles:
+  - adventure NPC
+  - former militia sergeant
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A withered undead human man with ember-yellow eyes beneath a rotting burlap hood, ragged bindings, and an iron pitchfork.
+continuity:
+  current_status: active undead existence
+  home_location_id: location.severed-valleys.blackwood-basin
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids:
+  - faction.severed-valleys.oakhaven-militia
+  relationship_ids:
+  - relationship.severed-valleys.holt-family
+  event_ids: []
+  chronology_notes: Marek, late brother of Councilor Mara Holt, was an Oakhaven militia sergeant whose husk now repeats fragments of a failed verification ritual.
+knowledge:
+  public_facts:
+  - He recognizes old militia calls, family voices, and the true sequence used to test whether a returning patrol is itself.
+  gm_only_facts:
+  - 'Marek, late brother of Councilor Mara Holt, was an Oakhaven militia sergeant whose husk now repeats fragments of a failed verification ritual. Broken Muster: living militia within 30 feet gain advantage against fear; false identities take 1d8 psychic damage.'
+  secrets:
+  - Someone changed the final line of the ritual on the night Marek died, allowing a hostile echo into town.
+presentation:
+  personality: Protective, confused, and violently reactive to false commands.
+  motivations:
+  - Fulfill the obligations of former militia sergeant without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Ragged drill commands interrupted by lucid apologies.
+  appearance: A withered undead human man with ember-yellow eyes beneath a rotting burlap hood, ragged bindings, and an iron pitchfork.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Reborn Human (undead husk). Class/archetype: Undead Fighter. CR 5; AC 18; HP 95; speed 30 ft.; PB +3. STR 18, DEX 12, CON 18, INT 11, WIS 14, CHA 13. Saves: Con +7, Wis +5. Skills: Athletics +7, Perception +5. Traits: Undead Nature; Turn Resistance; Relentless Sentinel. Actions: Multiattack (2); ancient weapon +7 (1d10+4 plus 1d8 necrotic); Grave Glare DC 14. Signature feature: Broken Muster: living militia within 30 feet gain advantage against fear; false identities take 1d8 psychic damage. Languages: Common plus one language appropriate to family or profession. Token source: SV_145_Sergeant_Marek_Holt.png (assets/tokens/npcs/SV_145_Sergeant_Marek_Holt.png).'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

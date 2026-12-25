@@ -1,0 +1,96 @@
+schema_version: 2
+id: creature.severed-valleys.snarf
+record_type: creature
+title: Snarf
+aliases:
+- Snarfs
+status: draft
+visibility: gm-only
+summary: A being overtaken by predator and death energy; some may be deliverable, while most are too far gone and should be allowed to die in peace if they can be delivered.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Snarf
+- Snarfs
+- death-energy-overrun being
+tags:
+- creature
+- snarf
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
+asset_ids:
+- asset.severed-valleys.token-snarf
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Snarfs
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: World Beasts
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Snarf adventure material
+  evidence_kind: aggregated
+  notes: ''
+- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  creature_kind: species
+  parent_creature_id: null
+  classification: death-energy-overrun being
+  sapience_notes: Not established by the current sources.
+  distinguishing_features: []
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.severed-valleys
+  biome_tags: []
+  diet: ''
+  behavior: Behavior varies by condition; adventure drafts explore defensive, wounded, peaceful, aggressive, and communicative examples.
+  society: ''
+  corruption_notes: ''
+  harvested_material_item_ids: []
+mechanics:
+  system: None
+  dossier_status: draft
+  stat_block_references: []
+  tactical_roles: []
+  abilities: []
+  weaknesses: []

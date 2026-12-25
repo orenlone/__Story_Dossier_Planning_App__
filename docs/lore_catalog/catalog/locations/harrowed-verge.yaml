@@ -1,0 +1,83 @@
+schema_version: 2
+id: location.severed-valleys.harrowed-verge
+record_type: location
+title: "The Harrowed Verge"
+aliases:
+- "Harrowed Verge"
+status: canon
+visibility: gm-only
+summary: "An undead-blighted region located directly south of Vey's Fortress beyond the southern mountain pass and curtain wall, situated near the ancient ruins of Vael-Solaar."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- "Harrowed Verge"
+- "undead"
+- "Vael-Solaar"
+tags:
+- region
+- undead
+- gothic-horror
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.vael-solaar
+- map.severed-valleys.1d-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator lore rulings establishing the Harrowed Verge south of Vey's Fortress
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical location record for The Harrowed Verge per operator ruling.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Located below and directly south of Vey's Fortress, past the cliff switchbacks and fortified gorge curtain wall (Set-1D-K--Set-2-Final-b). Tonally similar to the undead-blighted regions of World of Warcraft, it lies near the ancient ruins of Vael-Solaar. Neither the Drowned March nor Blackwood Basin is near the Harrowed Verge."
+geography:
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.veys-dungeon
+  - location.severed-valleys.vael-solaar
+  biomes:
+  - name: undead-blighted lowlands
+    role: primary
+    notes: Necrotic, haunted region south of the Mount Vey pass.
+  access_notes: "Reached by descending south from Vey's Fortress along the rear mountain pass (1D-v1), switchbacks, and southern curtain wall gatehouse."
+  spatial_notes: "Directly south of Vey's Fortress and near the ancient ruins of Vael-Solaar; far removed from the Drowned March and Blackwood Basin."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids:
+  - concept.severed-valleys.shroud
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Undead-blighted territory lying south of the Alpine curtain wall below Vey's Fortress."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

@@ -1,0 +1,39 @@
+id: 6
+name: Trigger an action when a player enters an area
+technicalName: Spatial Trigger Regions
+tier: A
+domain: foundry-core
+track: native-foundry
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/006-spatial-trigger-regions.md
+overlapsWith:
+- 121
+overlapGuide: 'Triggers on entering a region. Add #121 when interactions must also verify wall line-of-sight
+  so players cannot trigger pickups through walls.'
+aliases:
+- trigger zone
+- haunt region
+- region enter
+- loot radius
+description: 'Fires automatic events when tokens enter ghost wake zones, trap pads, finish lines, or reeds.
+  Pattern: Multi-client enter/exit/move triggers.'
+howToUse: Enter the purple map region to wake the ghost. The exit checks its own trigger area.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Interactable & trigger checks (Gilded Lock)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints:
+  - tryInteract
+chimera: []
+demos:
+- gilded-lock
+- hollow-gate
+- reedwater

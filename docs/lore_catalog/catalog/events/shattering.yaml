@@ -1,0 +1,95 @@
+schema_version: 2
+id: event.severed-valleys.shattering
+record_type: event
+title: The Shattering
+aliases: []
+status: canon
+visibility: gm-only
+summary: "The cataclysmic dimensional separation that occurred when the Agromancers worked with the Vael-Solaar elves to seal Gar-De-Shah into eternal blindness and the Vael-Solaar star-portal was destroyed, creating an unintended feedback loop of separation across The Vael."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+- location.severed-valleys.the-vael
+- location.severed-valleys.vael-solaar
+area_ids: []
+keywords:
+- Scorched Earth Defense
+- veil
+- separation
+- Vael-Solaar star portal
+- feedback loop
+tags:
+- historical-event
+- cosmology
+canon_dependencies: []
+related_ids:
+- story.severed-valleys.elves-of-vael-solaar
+- concept.severed-valleys.shroud
+- concept.severed-valleys.agromancy
+- deity.severed-valleys.gar-de-shah
+- faction.severed-valleys.agromancers
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
+- manuscript.severed-valleys.hemingway-severed-valleys
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Shattering
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+- source_path: manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  - manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+event:
+  time:
+    time_kind: era
+    display: Pre-current era; exact date unknown
+    start: null
+    end: null
+    relative_to_event_ids: []
+    sequence_order: null
+    certainty: unknown
+    notes: The current sources do not establish a calendar date.
+  participant_ids: []
+  faction_ids:
+  - faction.severed-valleys.agromancers
+  cause_event_ids: []
+  consequence_event_ids: []
+  preceding_event_ids: []
+  following_event_ids: []
+  outcome_of_adventure_id: null
+  details: "The Agromancers worked to sever the connection between Gar-De-Shah's dimension and the physical world, sealing the Predator into an eternal blindness where it forgets and cannot perceive what lies outside. At the same time, the elves tied to Vael-Solaar forced open a portal to return to their ancestral star and destroyed the portal behind them so they could not be followed. That destruction triggered an unintended feedback loop of dimensional separation into our own world around The Vael, fracturing the continent into the isolated pockets known as the Severed Valleys."

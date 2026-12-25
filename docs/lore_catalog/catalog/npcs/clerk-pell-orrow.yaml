@@ -1,0 +1,136 @@
+schema_version: 2
+id: npc.severed-valleys.clerk-pell-orrow
+record_type: npc
+title: Clerk Pell Orrow
+aliases:
+- Pell Orrow
+status: canon
+visibility: gm-only
+summary: Pell maintains Council minutes, property records, route closures, and public notices.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Clerk Pell Orrow
+- Pell Orrow
+- records clerk
+- Council records clerk
+- Human
+- Blackwood Basin Volume 1
+- SV_076_Clerk_Pell_Orrow.png
+tags:
+- npc
+- group-oakhaven-governance-and-parish
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-clerk-pell-orrow
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Clerk Pell Orrow
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 19: The Merchant of Memories > NPCs and Factions > Pell Orrow'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 28: The Peaceful Onslaught > NPCs and Factions > Pell Orrow'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 33: The Sanguine Map > NPCs and Factions > Pell Orrow'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 34: The Mirror of Stasis > NPCs and Factions > Pell Orrow'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 40: The Library of the Unmade > NPCs and Factions > Pell Orrow'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 74: The Memory-Thief > NPCs and Factions > Pell Orrow'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Council records clerk
+  narrative_roles:
+  - records clerk
+  - Council records clerk
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A Black human man with close-cropped hair, dark leather coat, brass badge, and a guarded administrative expression.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.oakhaven-council
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Pell maintains Council minutes, property records, route closures, and public notices.
+knowledge:
+  public_facts:
+  - He can trace a dispute across generations of damaged ledgers and contradictory spellings.
+  gm_only_facts:
+  - 'Pell maintains Council minutes, property records, route closures, and public notices. Perfect Filing: locate a relevant local record or contradiction after 10 minutes of research.'
+  secrets:
+  - Someone has inserted meeting minutes in Pell's handwriting for sessions that have not occurred.
+presentation:
+  personality: Meticulous, understated, and privately delighted by administrative puzzles.
+  motivations:
+  - Fulfill the obligations of Council records clerk without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Precise dates and document names; refuses to summarize when wording matters.
+  appearance: A Black human man with close-cropped hair, dark leather coat, brass badge, and a guarded administrative expression.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Human. Class/archetype: Expert Sidekick. CR 1; AC 13; HP 27; speed 30 ft.; PB +2. STR 10, DEX 14, CON 12, INT 14, WIS 14, CHA 13. Saves: Dex +4, Wis +4. Skills: Insight +4, Investigation +4, Perception +4, one occupation skill +6. Traits: Canny Professional: expertise with the tools of the NPC''s occupation. Actions: Shortsword or staff +4 (1d6+2); Helpful Direction (bonus action, ally gains 1d4 on next check). Signature feature: Perfect Filing: locate a relevant local record or contradiction after 10 minutes of research. Languages: Common plus one language appropriate to family or profession. Token source: SV_076_Clerk_Pell_Orrow.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

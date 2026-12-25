@@ -1,0 +1,46 @@
+id: 41
+name: Aim a turret and reuse its shots
+technicalName: Turret Aiming & Fixed Bullet Pool
+tier: A
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/041-turret-aiming-fixed-bullet-pool.md
+aliases:
+- turret aiming
+- tracking
+- bullet pool
+description: 'Rotates barrels smoothly toward cursors and recycles dead projectiles with zero allocation
+  churn. Pattern: Math.atan2 + recycled sprite pool.'
+howToUse: Hold Space or turn on Auto-fire. The barrel follows your aim and each bullet reuses a fixed
+  slot, with a start point, time and velocity.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Turret fire & aiming (Briarwatch)
+  workspacePath: src/games/briarwatch/sim.ts
+  entryPoints:
+  - fireGun
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/041-turret-aiming-fixed-bullet-pool.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function fire(spread = 0) {
+      const b = bullets[bulletCursor++ % bullets.length], angle = a + spread;
+      b.live = true; b.t0 = t;
+      b.x0 = center.x + Math.cos(angle) * 17; b.y0 = center.y + Math.sin(angle) * 17;
+      b.dx = Math.cos(angle) * 1110; b.dy = Math.sin(angle) * 1110;
+      shots++;
+    }
+chimera: []
+demos:
+- briarwatch
+- relay-siege

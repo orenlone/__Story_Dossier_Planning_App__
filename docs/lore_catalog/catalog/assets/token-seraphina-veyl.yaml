@@ -1,0 +1,74 @@
+schema_version: 2
+id: asset.severed-valleys.token-seraphina-veyl
+record_type: asset
+title: Token — Seraphina Veyl
+aliases:
+- SV_157_Seraphina_Veyl.png
+- SVB_018_Mist_Weaver.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Seraphina Veyl (unassigned High Fantasy
+  pool). Visual evidence: A stern, middle-aged human woman in a pointed deep-indigo
+  hood and silver-filigree robes with luminous pale-blue eyes, holding a smoking ornate
+  brass censer-jar in her right hand and crackling pale-blue arcane mist in her left.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Seraphina Veyl
+- SV_157_Seraphina_Veyl.png
+- graphic token
+- unassigned
+tags:
+- asset
+- token
+- token-backed
+- unassigned
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.seraphina-veyl
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_157_Seraphina_Veyl.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Agro 5e authoritative token library (renamed from SVB_018_Mist_Weaver.png
+    per operator instruction)
+  created_or_acquired: '2026-10-12'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Renamed from SVB_018_Mist_Weaver.png to SV_157_Seraphina_Veyl.png and assigned
+    to new unassigned NPC Seraphina Veyl per operator instruction; image bytes were
+    not altered.
+  notes: 'Authoritative runtime filename: SV_157_Seraphina_Veyl.png (formerly SVB_018_Mist_Weaver.png).'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_157_Seraphina_Veyl.png
+  media_type: image/jpeg
+  sha256: 200ab11b418507679ae985facffadc5e26c487137e2d53a41fa638758c9b0a85
+  byte_size: 827944
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.seraphina-veyl
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

@@ -1,0 +1,105 @@
+schema_version: 2
+id: npc.severed-valleys.brother-oren-pell
+record_type: npc
+title: Brother Oren Pell
+aliases: []
+status: canon
+visibility: gm-only
+summary: Oren compares modern Parish rules with older manuscripts and serves as institutional memory when doctrine becomes convenient.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Brother Oren Pell
+- brother
+- Parish historian
+- Human
+- Blackwood Basin Volume 1
+- SV_093_Brother_Oren_Pell.png
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-brother-oren-pell
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 17: The Silent Monastery > NPCs and Factions > Brother Oren Pell'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled to the rendered Agro 5e token on 2026-09-09.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Parish historian
+  narrative_roles:
+  - adventure NPC
+  - Parish historian
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - An elderly Black human man with bald crown, long white beard, spectacles, saffron-and-crimson robes, and a brass-clasped tome.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.parish-of-the-dawn
+  relationship_ids:
+  - relationship.severed-valleys.pell-family
+  - relationship.severed-valleys.zara-and-parish-team
+  event_ids: []
+  chronology_notes: Oren compares modern Parish rules with older manuscripts and serves as institutional memory when doctrine becomes convenient.
+knowledge:
+  public_facts:
+  - He can cite the origin and revision history of nearly every Parish custom.
+  gm_only_facts:
+  - 'Oren compares modern Parish rules with older manuscripts and serves as institutional memory when doctrine becomes convenient. Citation of Doubt: force a creature relying on authority or doctrine to reroll a successful social check.'
+  secrets:
+  - He found proof that an early prior deliberately removed warnings about Reliquary stone from the public rulebook.
+presentation:
+  personality: Patient, incisive, and quietly subversive toward bad precedent.
+  motivations:
+  - Fulfill the obligations of Parish historian without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Measured teaching voice; distinguishes the text, the tradition, and his judgment.
+  appearance: An elderly Black human man with bald crown, long white beard, spectacles, saffron-and-crimson robes, and a brass-clasped tome.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Human. Class/archetype: Cleric (Knowledge Domain). CR 7; AC 18; HP 104; speed 30 ft.; PB +3. STR 14, DEX 12, CON 16, INT 14, WIS 19, CHA 17. Saves: Wis +7, Cha +6. Skills: Insight +7, Medicine +7, Religion +5. Traits: Spellcasting (9th-level cleric); Channel Divinity (2/rest); Aura of Resolve. Actions: Multiattack or spell; mace +5 (1d6+2 plus 1d8 radiant); spell save DC 15. Signature feature: Citation of Doubt: force a creature relying on authority or doctrine to reroll a successful social check. Languages: Common plus one language appropriate to family or profession. Token source: SV_093_Brother_Oren_Pell.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

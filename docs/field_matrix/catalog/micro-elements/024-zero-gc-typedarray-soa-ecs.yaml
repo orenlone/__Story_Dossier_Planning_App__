@@ -1,0 +1,35 @@
+id: 24
+name: Store many creatures in compact tables
+technicalName: Zero-GC TypedArray SoA ECS
+tier: A
+domain: engine-sync
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/024-zero-gc-typedarray-soa-ecs.md
+overlapsWith:
+- 26
+overlapGuide: 'Single-threaded TypedArray SoA ECS works everywhere (Foundry, Owlbear, Standalone). #26
+  adds SharedArrayBuffer multithreading which requires COOP/COEP headers.'
+aliases:
+- typed arrays
+- ECS
+- structure of arrays
+description: 'Eliminates V8 GC pauses and boosts cache locality 1.58×–24.9× using contiguous TypedArray
+  tables. Pattern: Flat Float32/Uint32 column stores.'
+howToUse: Fight a wave. Enemy position, health, class and hit-stop state live in separate TypedArrays;
+  bullets and sparks use fixed pools.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (024-zero-gc-typedarray-soa-ecs.md)
+  workspacePath: catalog/elements/024-zero-gc-typedarray-soa-ecs.md
+  entryPoints: []
+chimera: []
+demos: []

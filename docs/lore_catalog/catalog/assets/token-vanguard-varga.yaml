@@ -1,0 +1,83 @@
+schema_version: 2
+id: asset.severed-valleys.token-vanguard-varga
+record_type: asset
+title: Token — Vanguard Varga
+aliases:
+- SV_016_DFA_Field_Guard_Vanguard.png
+- SV_004_Vanguard.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Vanguard Varga. Visual evidence:
+  A fully armored woman with warm brown skin visible around ember-bright eyes, dark
+  hair, a red scarf, heavy steel plate, and a contained flame torch.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Vanguard Varga
+- department-of-forbidden-archaeology
+- graphic token
+- SV_016_DFA_Field_Guard_Vanguard.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-department-of-forbidden-archaeology
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.vanguard-varga
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_004_Vanguard.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 5024e437f88baca8105d39e2e1c03c38a100f0dbc4ab738491f4cc9fb736211c'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_004_Vanguard.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_004_Vanguard.png. Original intake SHA-256: 5024e437f88baca8105d39e2e1c03c38a100f0dbc4ab738491f4cc9fb736211c.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_016_DFA_Field_Guard_Vanguard.png
+  media_type: image/png
+  sha256: 5024e437f88baca8105d39e2e1c03c38a100f0dbc4ab738491f4cc9fb736211c
+  byte_size: 6675277
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.vanguard-varga
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

@@ -1,0 +1,59 @@
+id: 11
+name: Play a timed animation and its sound together
+technicalName: Canvas Layer Animation Pipeline & A/V Sync
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/011-canvas-layer-animation-pipeline-a-v-sync.md
+aliases:
+- A/V sync
+- sequencer
+- audio cues
+description: 'Manages custom canvas layer lifecycles, chained visual/audio effects, and multi-client playback
+  sync. Pattern: Chained WebM/sprite FX + easing.'
+howToUse: Enable Sound and Spectator, then play Beat strip. Scheduled tracks share a beat origin with
+  the note strip. The spectator receives delayed score events.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Two-tier Web Audio engine
+  workspacePath: src/shell/audio.ts
+  entryPoints:
+  - ArcadeAudioEngine
+  language: typescript
+  snippet: |
+    export class ArcadeAudioEngine {
+      private ctx: AudioContext | null = null;
+      private sfxGain: GainNode | null = null;
+      private ambGain: GainNode | null = null;
+      private tensionGain: GainNode | null = null;
+
+      // Keyed by resolved asset URL so per-game audioOverrides never collide with global SFX buffers
+      private readonly sfxBuffers = new Map<string, AudioBuffer>();
+      private readonly sfxLoading = new Map<string, Promise<AudioBuffer | null>>();
+      private readonly ambBuffers = new Map<AmbienceTrack, AudioBuffer>();
+      private readonly ambLoading = new Map<AmbienceTrack, Promise<AudioBuffer | null>>();
+      private gameAudio: GameAudioRegistry = {};
+
+      private activeAmbTrack: AmbienceTrack | null = null;
+      private activeAmbSource: AudioBufferSourceNode | null = null;
+      private tensionSource: AudioBufferSourceNode | null = null;
+
+      // Natural stone footsteps: 10s gentle walking clip played once on motion start with quiet mix
+      private stoneSource: AudioBufferSourceNode | null = null;
+      private stoneGain: GainNode | null = null;
+      private wasMovingStone = false;
+      private lastStoneTriggerMs = 0;
+      private lastSoftStepMs = 0;
+    // ...
+chimera: []
+demos:
+- signal-runner

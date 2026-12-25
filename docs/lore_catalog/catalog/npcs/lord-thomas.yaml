@@ -1,0 +1,128 @@
+schema_version: 2
+id: npc.severed-valleys.lord-thomas
+record_type: npc
+title: Lord Thomas Thorne
+aliases:
+- Lord Thomas
+status: canon
+visibility: gm-only
+summary: Thomas manages Thorne's Folly's timber, farm, transport, and credit obligations
+  and is a locked patron in Scourge.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Lord Thomas
+- noble patron
+- Lord Thomas Thorne
+- Thorne estate lord and trade patron
+- Human
+- Blackwood Basin Volume 1
+- 5N_003_Lord_Thomas.png
+tags:
+- npc
+- five-nights-of-horror
+- blackwood-basin
+- volume-1
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-lord-thomas-thorne
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Lord Thomas (Father)
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Thorne estate lord and trade patron
+  narrative_roles:
+  - quest giver
+  - parent
+  - Thorne estate lord and trade patron
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - An older light-skinned human man with black-and-gray hair and beard, blue noble
+    coat, worried eyes, and a bowl or purse of coin.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.blackwood-basin
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids: []
+  relationship_ids:
+  - relationship.severed-valleys.elara-and-lord-thomas-family
+  - relationship.severed-valleys.thomas-and-eleanor-marriage
+  - relationship.severed-valleys.elias-and-thomas-siblings
+  event_ids: []
+  chronology_notes: Thomas manages Thorne's Folly's timber, farm, transport, and credit
+    obligations and is a locked patron in Scourge.
+knowledge:
+  public_facts:
+  - He can mobilize estate workers, credit, horses, and Council contacts on short
+    notice.
+  gm_only_facts:
+  - 'Thomas manages Thorne''s Folly''s timber, farm, transport, and credit obligations
+    and is a locked patron in Scourge. Estate Credit: secure ordinary local transport,
+    lodging, or supplies for the group once per story.'
+  secrets:
+  - He approved Elias's relic cellar despite Eleanor's objections and fears his signature
+    enabled the cult's access.
+presentation:
+  personality: Controlled, exhausted, and prepared to spend status as readily as money
+    for family.
+  motivations:
+  - Fulfill the obligations of Thorne estate lord and trade patron without sacrificing
+    Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Formal courtesy collapsing into blunt paternal fear when Elara is threatened.
+  appearance: An older light-skinned human man with black-and-gray hair and beard,
+    blue noble coat, worried eyes, and a bowl or purse of coin.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Human. Class/archetype: Noble / Expert Sidekick. CR 2; AC 14; HP 39; speed 30
+    ft.; PB +2. STR 10, DEX 14, CON 12, INT 15, WIS 14, CHA 16. Saves: Wis +4, Cha
+    +5. Skills: History +4, Insight +4, Persuasion +5. Traits: Position of Trust;
+    Coordinated Order (recharge 5–6). Actions: Rapier +4 (1d8+2); Direct Ally (reaction,
+    allied creature moves half speed). Signature feature: Estate Credit: secure ordinary
+    local transport, lodging, or supplies for the group once per story. Languages:
+    Common plus one language appropriate to family or profession. Token source:
+    5N_003_Lord_Thomas.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.sentry-vesa-dorn
+record_type: npc
+title: Sentry Vesa Dorn
+aliases:
+- Sentry Vesa Dorn
+status: canon
+visibility: internal
+summary: 'Sentry Vesa Dorn — Crossbow sentry covering the gate airlock. in Map 1A-v3, Room 1 (Upper Mezzanine / Winch Murder Hole).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Sentry Vesa Dorn
+- SV_177_Sentry_Vesa_Dorn.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-sentry-vesa-dorn
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-sentry-vesa-dorn
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Sentry Vesa Dorn
+  lineage: 'Human Woman (she/her), highland mercenary'
+  occupation: 'Crossbow sentry covering the gate airlock.'
+  location: 'Map 1A-v3, Room 1 (Upper Mezzanine / Winch Murder Hole)'
+appearance:
+  visual_description: 'Crossbow sentry covering the gate airlock. (Human Woman (she/her), highland mercenary). Depicted in token SV_177_Sentry_Vesa_Dorn.png.'
+personality:
+  traits: 'Cold, detached, disciplined; finger resting steadily beside the heavy crossbow trigger sear.'
+background:
+  history: 'Deserted from a bankrupt merchant guild down south and found steady silver working Sula Vahn''s gatehouse.'
+voice:
+  model_id: '61e1480d128b473095a9bf6a7b92779b'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

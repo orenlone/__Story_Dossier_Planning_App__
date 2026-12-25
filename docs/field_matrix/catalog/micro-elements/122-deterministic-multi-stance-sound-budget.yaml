@@ -1,0 +1,30 @@
+id: 122
+name: Compare Sneak, Walk, and Sprint footstep reach without alerting guards
+technicalName: Deterministic Multi-Stance Sound-Budget Comparison
+tier: B
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/122-deterministic-multi-stance-sound-budget-comparison.md
+overlapsWith:
+- 47
+- 87
+overlapGuide: 'Interactive tactical preview built on #47 sound Dijkstra maps; complements #87 passive
+  telemetry by letting players compare stance footprints proactively.'
+description: Simultaneously evaluates Sneak (`6`), Walk (`12`), and Sprint (`20`) sound-cost budgets from
+  the player's exact tile over the acoustic terrain map, counting reachable tiles and highlighting guard
+  ear exposure without triggering alerts.
+howToUse: Run `grid.computeSoundField(origin, budget)` for each stance in read-only inspection mode to
+  preview exact wall-wrapping noise reach.
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/reedwater/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- reedwater

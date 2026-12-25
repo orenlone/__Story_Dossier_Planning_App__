@@ -1,0 +1,74 @@
+schema_version: 2
+id: asset.severed-valleys.token-mist-weaver-cultist
+record_type: asset
+title: Token — Mist-Weaver Cultist
+aliases:
+- 5N_009_Mist_Weaver_Cultist.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Mist-Weaver Cultist. Visual
+  evidence: A hooded human ritualist with gray-violet skin cast, luminous purple eyes,
+  dark robes, a bird-skull staff, and a ring of violet fog runes.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Mist-Weaver Cultist
+- graphic token
+- five-nights-of-horror
+- Mist-Weaver Cultist
+- 5N_009_Mist_Weaver_Cultist.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- five-nights-of-horror
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.mist-weaver
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/5N_009_Mist_Weaver_Cultist.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 5N_009_Mist_Weaver_Cultist.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/5N_009_Mist_Weaver_Cultist.png
+  media_type: image/png
+  sha256: 54de8ff2720603ab5c3e038c2c0d2365b188c82ce434f6099fb303473555f2a2
+  byte_size: 1188241
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.mist-weaver
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

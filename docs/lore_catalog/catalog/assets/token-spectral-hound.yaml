@@ -1,0 +1,73 @@
+schema_version: 2
+id: asset.severed-valleys.token-spectral-hound
+record_type: asset
+title: Token — Spectral Hound
+aliases:
+- SV_008_Spectral_Hound.png
+- SV_058_Hound.png
+status: draft
+visibility: internal
+summary: Graphic token depicting Spectral Hound.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.ghost-woods
+area_ids: []
+keywords:
+- Spectral Hound
+- silver-stag-and-spectral-patrols
+- graphic token
+tags:
+- asset
+- token
+- group-silver-stag-and-spectral-patrols
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.spectral-hound
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_058_Hound.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 6623d5f5bdfc602451c8dd399fae8d550533462b20a517cd5ee8a4ad42679887'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_058_Hound.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  notes: 'Original filename: SV_058_Hound.png. Original intake SHA-256: 6623d5f5bdfc602451c8dd399fae8d550533462b20a517cd5ee8a4ad42679887.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SV_008_Spectral_Hound.png
+  media_type: image/png
+  sha256: 6623d5f5bdfc602451c8dd399fae8d550533462b20a517cd5ee8a4ad42679887
+  byte_size: 6534999
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.spectral-hound
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

@@ -1,0 +1,29 @@
+id: 109
+name: Pick deterministic or randomized powerup spawns from a room's candidate pool
+technicalName: Candidate Powerup Spawn Pool & Randomized Room Distribution
+tier: B
+domain: powerups
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/109-candidate-powerup-spawn-pool-randomized-room-distribution.md
+overlapsWith:
+- 90
+- 108
+overlapGuide: 'Supplies floor coordinates for #90 powerup pickups inside #108 multi-area room manifests.'
+description: Stores a per-room pool of valid floor spawn spots (`candidateSpots[]`, e.g., 7 spots in `vault-room`)
+  and supports deterministic default placement or seeded random assignment (`randomizePlacement`) for
+  that room's designated powerups.
+howToUse: 'Author `powerupSpawns: { candidateSpots, placements, randomizePlacement }` inside each #108
+  area manifest and resolve placements using the seeded PRNG in `sim.init`.'
+code:
+- label: 2.0 reference (types.ts)
+  workspacePath: src/games/gilded-lock/areas/types.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

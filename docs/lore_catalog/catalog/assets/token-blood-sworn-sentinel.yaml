@@ -1,0 +1,74 @@
+schema_version: 2
+id: asset.severed-valleys.token-blood-sworn-sentinel
+record_type: asset
+title: Token — Blood-Sworn Sentinel
+aliases:
+- SV_054_Blood_Sworn_Sentinel.png
+- 48_Blood_Sworn_Sentinel.jpg
+status: draft
+visibility: internal
+summary: Graphic token depicting Blood-Sworn Sentinel.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.false-cathedral
+area_ids: []
+keywords:
+- Blood-Sworn Sentinel
+- coastal-ashen-and-fiend-antagonists
+- graphic token
+tags:
+- asset
+- token
+- group-coastal-ashen-and-antagonists
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.blood-sworn-sentinel
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/48_Blood_Sworn_Sentinel.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 2d683450be8e9533dd2d7226a8d3189de73f6ee9e3f4cf14f7a45912d882087e'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/48_Blood_Sworn_Sentinel.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  notes: 'Original filename: 48_Blood_Sworn_Sentinel.jpg. Original intake SHA-256:
+    2d683450be8e9533dd2d7226a8d3189de73f6ee9e3f4cf14f7a45912d882087e.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SV_054_Blood_Sworn_Sentinel.png
+  media_type: image/jpeg
+  sha256: 2d683450be8e9533dd2d7226a8d3189de73f6ee9e3f4cf14f7a45912d882087e
+  byte_size: 485774
+  width: 1344
+  height: 1344
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.blood-sworn-sentinel
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

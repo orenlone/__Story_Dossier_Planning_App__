@@ -1,0 +1,86 @@
+﻿schema_version: 2
+id: npc.severed-valleys.ysolde-fen
+record_type: npc
+title: Yara Belu
+aliases:
+- Ysolde Fen
+status: canon
+visibility: gm-only
+summary: Young herbalist who has argued for years that the sacrifice is unnecessary.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Yara Belu
+- Ysolde Fen
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_154_Yara_Belu.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-ysolde-fen
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 14: The Sacrifice of the Stags > NPCs and Factions > Yara Belu'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Stout Halfling
+  species_id: null
+  occupation: young herbalist
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Young Stout Halfling with warm brown skin, copper curls, determined green eyes, patched field dress, healing-herb basket, pruning knife, and protective ward ribbons.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Young Stout Halfling with warm brown skin, copper curls, determined green eyes, patched field dress, healing-herb basket, pruning knife, and protective ward ribbons.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Druid / young herbalist. Token source: SV_154_Yara_Belu.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

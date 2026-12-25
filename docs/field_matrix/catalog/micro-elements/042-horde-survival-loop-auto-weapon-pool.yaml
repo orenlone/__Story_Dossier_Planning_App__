@@ -1,0 +1,47 @@
+id: 42
+name: Spawn waves and grant power from pickups
+technicalName: Horde Survival Loop & Auto-Weapon Pool
+tier: B
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/042-horde-survival-loop-auto-weapon-pool.md
+aliases:
+- horde mode
+- XP
+- auto-fire
+- survival
+description: 'Inspectable vampire-survivors style enemy waves, XP pickups, and pooled projectile firing.
+  Pattern: Complete browser survivor loop.'
+howToUse: Survive the 48-second wave. Kills drop XP that flies to the turret, and each eight pickups grant
+  repair and overdrive.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Wave spawning & pack defense
+  workspacePath: src/games/briarwatch/sim.ts
+  entryPoints:
+  - stepBriarwatch
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/042-horde-survival-loop-auto-weapon-pool.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function launch() {
+      const pos=entrances[(spawn*5+wave*2)%entrances.length], kind=(spawn+wave*2)%5;
+      enemies.push({x:pos.x+(rng()-.5)*9,y:pos.y+(rng()-.5)*9,a:0,phase:rng()*tau,type:kind===0?"brute":kind>=3?"runner":"raider",
+        hp:kind===0?4:kind>=3?1:2,flash:0,id:killId++});
+      spawn++;
+      if(spawn===1)events.add(t,"Wave "+(wave+1)+" entered at the "+pos.name+" trail marker.");
+    }
+chimera: []
+demos:
+- briarwatch
+- relay-siege

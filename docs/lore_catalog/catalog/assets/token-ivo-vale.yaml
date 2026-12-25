@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-ivo-vale
+record_type: asset
+title: Token — Babatunde Aderin
+aliases:
+- SV_114_Babatunde_Aderin.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Babatunde Aderin (Blackwood Basin — unrendered NPC). Visual evidence: Elder Yoruba-inspired human with deep dark-brown skin, close silver beard, indigo-and-gold mantle, melancholy eyes, and an heirloom compass.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Babatunde Aderin
+- SV_114_Babatunde_Aderin.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.ivo-vale
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_114_Babatunde_Aderin.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_114_Babatunde_Aderin.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_114_Babatunde_Aderin.png
+  media_type: image/png
+  sha256: 9f60897d0bef52d69316e1e7d34f0fb35815b57735b1184a5b495f170b946765
+  byte_size: 6661167
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.ivo-vale
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

@@ -1,0 +1,31 @@
+id: 113
+name: Play a layered body-drop foley cue on silent takedowns with MP3 override support
+technicalName: Layered Kill-Foley Audio Hook (body-drop)
+tier: B
+domain: audio-input
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/113-layered-kill-foley-audio-hook-body-drop.md
+overlapsWith:
+- 66
+- 70
+- 111
+overlapGuide: 'Applies #66 procedural Web Audio synthesis to #111 backstab takedowns, timed ~100ms after
+  blade hitstop (#70), while staying drop-in overridable by recorded audio.'
+description: Dedicated foley SFX cue emitted on silent takedowns (`body-drop`), backed by a multi-stage
+  low-end torso thump + settle bounce + cloth/leather floor slump Web Audio synthesizer with automatic
+  override support when a recorded `.mp3` is added via `extraSfx` or global SFX.
+howToUse: 'Emit `{ type: "sfx", cue: "body-drop" }` from pure `sim.ts` on takedowns; swap in a studio
+  `.mp3` later via `extraSfx["body-drop"]` with zero sim code changes.'
+code:
+- label: 2.0 reference (audio.ts)
+  workspacePath: src/shell/audio.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

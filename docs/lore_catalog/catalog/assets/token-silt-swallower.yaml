@@ -1,0 +1,65 @@
+schema_version: 2
+id: asset.severed-valleys.token-silt-swallower
+record_type: asset
+title: Token — Silt-Swallower
+aliases:
+- SVB_024_Silt_Swallower.png
+status: draft
+visibility: internal
+summary: Graphic token depicting Silt-Swallower in the Blackwood Basin token set.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Silt-Swallower
+- Blackwood Basin token
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.silt-swallower
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SVB_024_Silt_Swallower.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Agro 5e authoritative Blackwood Basin token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from the Agro 5e authoritative runtime token library; no
+    image transformation performed.
+  notes: 'Authoritative runtime filename: SVB_024_Silt_Swallower.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_024_Silt_Swallower.png
+  media_type: image/png
+  sha256: b50ef6072582151e8b90cf1f2e315b5ed2ffaa829d5d387f21b1931ad20fac37
+  byte_size: 1626897
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.silt-swallower
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

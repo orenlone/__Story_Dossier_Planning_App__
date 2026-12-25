@@ -1,0 +1,156 @@
+schema_version: 2
+id: map.severed-valleys.1f-v1
+record_type: map
+title: 1F-v1
+aliases: []
+status: draft
+visibility: gm-only
+summary: "Standalone conceptual idea map of an anomalous twilight woodland reached through a planar rift from concept map 1H-v1, featuring megaliths, bioluminescent spores, a sacred oak grove, and abandoned hunters' paths."
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- 1F-v1
+- "planar woodland"
+- "megaliths"
+tags:
+- map
+- maps
+- idea
+- idea-group-1
+- unassigned-location
+canon_dependencies: []
+related_ids:
+- map.severed-valleys.1h-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/1/F/v1/1F-v1.synopsis
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Entire synopsis
+  evidence_kind: direct
+  notes: Stripped of all legacy references to Vey and Vey's Dungeon per operator ruling (2026-11-10) and retained as a standalone anomalous woodland idea.
+- source_path: docs/logs/canon-decisions/decision-20261102-decouple-1e-1f-1h-idea-group.md
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Decoupling and stripping of Idea Group
+  evidence_kind: operator-ruling
+  notes: Completely removes all legacy references to Vey and Vey's Fortress.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/1/F/v1/1F-v1.synopsis
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Unassigned Idea Group map concept (1F-v1)
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Completely stripped of all legacy references to Magister Vey, Vey's Fortress, and Oakenheart per operator ruling (2026-11-10); retained as a standalone magical anomalous woodland map concept for potential future use.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Retained as an unassigned conceptual idea map (magical anomalous woodland) for potential future use. Completely stripped of any connection or reference to Magister Vey or Vey's Fortress."
+map_data:
+  backstory: "This twilight woodland was once reachable by ordinary roads before old magic cut it off in a dimensional fold. Hunters' shelters and neglected paths remain beneath monumental ironwood trees, while predatory beasts prowl the bramble runs and a shimmering planar rift hums inside a ring of mossy megaliths."
+  synopsis: |
+    # STORY AND MAP SYNOPSIS: 1F-v1
+    ================================================================================
+    Map Identifier: 1F-v1
+    Working Title:  The Planar Fold — Anomalous Twilight Woodland
+    Project:        Unassigned Idea Group — Standalone Magical Woodland Concept
+    Canvas Scale:   51 tiles wide × 33 tiles high (255 × 165 ft)
+    Pixel Scale:    5100 × 3300 px (100 ppi reference) / 13056 × 8448 woxels
+    Palette:        Primeval Temperate Rainforest, Colossal 20-ft Ironwood Trunks,
+                    Mossy Megaliths, Bioluminescent Violet Spores, Autumn Twilight
+    Status:         Unassigned Concept / Idea Group Baseline
+
+    --------------------------------------------------------------------------------
+    1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
+    --------------------------------------------------------------------------------
+    Stepping through the vertical, shimmering celestial rift of the **Planar Tear**
+    from concept Map 1H-v1 (Chamber H02), travelers emerge into an open, primeval
+    twilight rainforest held within an anomalous dimensional fold.
+
+    Monumental, twenty-foot-thick ironwood trees tower into an ethereal twilight
+    canopy; pale bioluminescent spores drift upon cool evening breezes; and ancient
+    stone megaliths hum with residual harmonics.
+
+    Core Objectives & Wilderness Hazards:
+    - **The Sacred Oak Grove (F04):** A monumental 300-year-old weeping oak tree whose
+      drooping boughs form a living domed arbor over a bubbling spring, holding the
+      **Ironwood Heart Acorn** (sprouts into an obedient Awakened Tree for 24 hours).
+    - **The Beast Run (F06):** Navigate a dense, 10-foot-high labyrinth of petrified
+      ironwood thorn-brambles stalked by a pair of predatory **Shadow Panthers**
+      (Displacer Beasts) using displacement illusions to ambush travelers.
+    - **The Hunter's Legacy (F05):** Investigate an abandoned timber watch-cabin built
+      into an ancient ironwood fork to recover preserved rations, a frontier journal
+      charting local beasts, and a cached *Composite Recurve Longbow*.
+    - **The Spore Glade (F03):** Harvest luminous *Veil-Stool* mushrooms capable of
+      brewing Potions of Invisibility or neutralizing poisons.
+
+    --------------------------------------------------------------------------------
+    2. SPATIAL ARCHITECTURE & KEYED ZONE BREAKDOWN
+    --------------------------------------------------------------------------------
+    Scale: 1 tile = 5 ft = 100 pixels (woxels: 256 per tile).
+    Canvas Bounds: 51 × 33 tiles (13056 × 8448 woxels).
+
+    Spatial Topology:
+      [From Map 1H-v1 Planar Tear] (North, x=5, y=0)
+                     │
+                     ▼
+      [F01: The Terminus Megaliths] <──(Canopy Trail)──> [F02: Ironwood Canopy Trail]
+                     │                                              │
+                     ▼ (Needle Path)                                ▼ (Tree Bridge)
+      [F03: Bioluminescent Spore Glade] <──────────────> [F05: Hunter's Watch-Blind]
+                     │                                              │
+                     ▼ (Sacred Runoff)                              ▼ (Game Track)
+      [F04: The Sacred Oak Grove] <─────────────────────> [F06: Bramble Maze & Beasts]
+                     │                                              │
+                     │                                              ▼
+                     └───────────────> [F07: Creek Crossing] <──────┘
+                                              │
+                                              ▼
+                                   [F08: Frontier Trailhead]
+
+    Keyed Zones (8 Functional Areas):
+    - F01 — The Terminus Megaliths (x: 1..11, y: 0..7)
+      A semicircular ring of six massive mossy granite megaliths surrounding the 4×4
+      tile **Planar Tear**, shimmering with deep indigo and emerald aurora light.
+
+    - F02 — The Primeval Ironwood Canopy (x: 12..28, y: 1..8)
+      A forest trail winding beneath colossal 20-foot-wide ironwood trunks carpeted
+      with soft pine needles and russet leaves.
+
+    - F03 — The Bioluminescent Spore Glade (x: 1..13, y: 8..15)
+      A shadowed woodland hollow where massive shelf fungi (*Veil-Stools*) sprout from
+      rotting logs, pulsing with rhythmic violet light.
+
+    - F04 — The Sacred Oak Grove (x: 1..15, y: 14..21)
+      Features a monumental 300-year-old weeping oak tree over a bubbling spring.
+
+    - F05 — The Hunter's Watch-Blind & Ruin (x: 15..30, y: 8..14)
+      A wooden watch-cabin built into the triple-fork of an ironwood tree, holding a
+      cached *Composite Recurve Longbow*.
+
+    - F06 — The Bramble Maze & Beast Run (x: 18..32, y: 13..20)
+      A 10-foot-high labyrinth of dense ironwood thorn-brambles and lair of two
+      **Shadow Panthers** (Displacer Beasts).
+
+    - F07 — The Creek Crossing & Stepping Stones (x: 5..16, y: 19..21)
+      A swift, 2-foot-deep mountain brook tumbling over mossy granite boulders.
+
+    - F08 — The Frontier Trailhead (x: 22..33, y: 19..21)
+      The forest canopy opens onto a packed dirt wagon road bordered by wild blackberry
+      bushes.
+  map_kind: tactical-grid
+  areas: []
+  transit_nexus_ids: []
+  wireframe_ascii: ''
+  cartographic_notes: Standalone Idea Group concept map. F01 connects to the portal in concept map 1H-v1; F08 exits along a forest road.

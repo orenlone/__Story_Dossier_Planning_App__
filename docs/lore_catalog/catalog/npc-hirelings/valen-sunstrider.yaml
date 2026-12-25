@@ -1,0 +1,94 @@
+schema_version: 2
+id: npc-hireling.severed-valleys.valen-sunstrider
+record_type: npc-hireling
+title: Valen Sunstrider
+aliases:
+- Sunstrider
+status: canon
+visibility: public
+summary: Scholarly High Elf arcanist and restorative medic who analyzes planar resonance, manipulates thermal energy with frost cantrips, and stabilizes wounded allies with sacred rites.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Hireling
+- High Elf
+- Wizard
+- Valen Sunstrider
+- companion hireling
+- SV_HIR_005_Valen_Sunstrider.png
+tags:
+- npc-hireling
+- companion
+- hireling
+- token-backed
+- oakhaven
+- blackwood-basin
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-valen-sunstrider
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  pronouns: he/him
+  ancestry_or_species: High Elf
+  species_id: null
+  occupation: Wizard (Evocation) / Cleric Arcanist
+  narrative_roles:
+  - Companion Hireling
+  - Expedition Specialist
+  distinguishing_features:
+  - "Slender High Elf with silver-white hair bound in an ivory comb, striking lavender eyes."
+  - "Midnight-blue robes embroidered with silver astrolabe geometry over lightweight elven chain."
+  - "Wields an engraved star-glass wand and carries bound anatomical and planar codices."
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: 'Available for expedition contracts originating from Oakhaven and the Basin frontiers.'
+knowledge:
+  public_facts:
+  - "Known in Oakhaven as a reliable expedition companion available for contract."
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: "Analytical, intellectual, compassionate healer who remains serene even during chaotic magical ruptures."
+  motivations:
+  - "Fulfilling expeditionary contracts with professional distinction."
+  - "Surviving the supernatural hazards of the Severed Valleys."
+  voice_notes: "Cultured elven voiceover, incisive arcane diagnostics, calming restorative prayers."
+  appearance: "Elegant High Elf scholar with luminous eyes, flowing robes, and shimmering arcane aura."
+mechanics:
+  system: 5e
+  dossier_status: complete
+  actor_notes: "Arcane and restorative scholar. Uses Ray of Frost to freeze rising sluice gates, analyzes thermodynamics and leyline resonance (Arcana/Nature), and casts restorative healing to stabilize injured hirelings."
+  stat_block_ids: []
+provenance:
+  source_type: operator-authored
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261111-hireling-tokens-and-dossiers
+  creator: ''
+  source: Severed Valleys Companion Hirelings Dossier Register
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Fully articulated into canonical Lore Catalog npc-hireling schema with complete visual and behavioral dossiers.
+  notes: 'Canonical companion hireling record backed by token SV_HIR_005_Valen_Sunstrider.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+
+voice:
+  model_id: 'NA'

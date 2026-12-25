@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.captain-marenna-holt
+record_type: npc
+title: Captain Marenna Holt
+aliases:
+- Captain Marenna Holt
+status: canon
+visibility: internal
+summary: 'Captain Marenna Holt — Commander of the Fortress perimeter guard; reports directly to Trade-Factor Sula Vahn. in Map 1A-v3, Room 2 (Guardroom & Armory).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Captain Marenna Holt
+- SV_178_Captain_Marenna_Holt.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-captain-marenna-holt
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-captain-marenna-holt
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Captain Marenna Holt
+  lineage: 'Human Woman (she/her), stern mercenary commander'
+  occupation: 'Commander of the Fortress perimeter guard; reports directly to Trade-Factor Sula Vahn.'
+  location: 'Map 1A-v3, Room 2 (Guardroom & Armory)'
+appearance:
+  visual_description: 'Commander of the Fortress perimeter guard; reports directly to Trade-Factor Sula Vahn. (Human Woman (she/her), stern mercenary commander). Depicted in token SV_178_Captain_Marenna_Holt.png.'
+personality:
+  traits: 'Severe, tactical, intolerant of sloppiness or drunken guards; knows Sula Vahn is up to dirty business but is paid well enough not to ask questions.'
+background:
+  history: 'Veteran of several alpine conflicts. Replaced the former guard captain who "vanished" down the cellar stairs three months ago. Keeps her troops in line with harsh discipline.'
+voice:
+  model_id: '651539914d6445d5adf9b203962fc71a'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

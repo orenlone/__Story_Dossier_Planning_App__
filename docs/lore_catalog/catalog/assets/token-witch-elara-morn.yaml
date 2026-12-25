@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-witch-elara-morn
+record_type: asset
+title: Token — Witch Xalythra Nerezza
+aliases:
+- SV_153_Witch_Xalythra_Nerezza.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Witch Xalythra Nerezza (Blackwood Basin — unrendered NPC). Visual evidence: Drow woman with cool dark-violet skin, long white braid, practical ritual robes, leaf-and-candle charms, and a lantern used to tend the Beacon.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Witch Xalythra Nerezza
+- SV_153_Witch_Xalythra_Nerezza.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.witch-elara-morn
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_153_Witch_Xalythra_Nerezza.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_153_Witch_Xalythra_Nerezza.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_153_Witch_Xalythra_Nerezza.png
+  media_type: image/png
+  sha256: 4ab1106021f4a0352fa056e5f974d10ac55e3fa4b44daf4bf0c6046f4f60895c
+  byte_size: 5943040
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.witch-elara-morn
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

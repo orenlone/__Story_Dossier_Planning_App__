@@ -1,0 +1,83 @@
+schema_version: 2
+id: asset.severed-valleys.token-romero-aglasi
+record_type: asset
+title: Token — Romero Aglasi
+aliases:
+- SV_004_Romero_Aglasi.png
+- SV_035_Aglasi.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Romero Aglasi. Visual evidence:
+  A tan, weathered man with long black hair and beard, green leathers, fur mantle,
+  longbow, quiver, and practical forest gear.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Romero Aglasi
+- boundary-rangers-trappers-and-outskirts
+- graphic token
+- SV_004_Romero_Aglasi.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-boundary-rangers-and-outskirts
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.romero-aglasi
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_035_Aglasi.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 0a0691de0d8f483bc2a5be66d3a8b20dce1e3733800aabdb12016ac843deed2f'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_035_Aglasi.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_035_Aglasi.png. Original intake SHA-256: 0a0691de0d8f483bc2a5be66d3a8b20dce1e3733800aabdb12016ac843deed2f.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_004_Romero_Aglasi.png
+  media_type: image/png
+  sha256: 0a0691de0d8f483bc2a5be66d3a8b20dce1e3733800aabdb12016ac843deed2f
+  byte_size: 7032736
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.romero-aglasi
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

@@ -1,0 +1,141 @@
+schema_version: 2
+id: npc.severed-valleys.damon-king
+record_type: npc
+title: Damon King
+aliases: []
+status: canon
+visibility: gm-only
+summary: Damon King is a rare white human in the Severed Valleys, a renegade Agromancer
+  sorcerer, theatrical producer, heavy drinker, and anti-hero who carries his productions
+  from town to town through Blackwood Basin.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Damon King
+- sorcerer
+- Clockwork Soul
+- rogue Agromancer
+- anti-hero
+- theatrical producer
+- theatrical presentations
+- heavy drinker
+- white human
+- Blackwood Basin Volume 1
+- SV_156_Damon_King.png
+tags:
+- npc
+- independent
+- performer
+- agromancer
+- anti-hero
+- renegade
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids:
+- concept.severed-valleys.agromancy
+- faction.severed-valleys.agromancers
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-damon-king
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/SV_156_Damon_King.png
+  ingestion_batch_ids:
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: david
+  source: Operator-authored identity and biography supplied during the Blackwood Basin
+    Volume 1 reconciliation
+  created_or_acquired: '2026-09-10'
+  ownership_or_license: operator-authored setting material
+  source_asset_id: asset.severed-valleys.token-damon-king
+  transformations:
+  - Structured from the operator's direct identification and biography.
+  - Completed as a Volume 1 Actor dossier from the operator's 2026-09-10 characterization
+    of Damon King as a rare white human, rogue Agromancer, and anti-hero.
+  notes: The depicted character represents the operator as a Severed Valleys NPC.
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity established by direct operator ruling. No adventure owns
+  this NPC.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: renegade Agromancer, sorcerer, and theatrical producer
+  narrative_roles:
+  - rogue Agromancer anti-hero
+  - creator of theatrical presentations
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A white human man with dark hair and beard, a weathered hooded leather coat, and
+    a marked map held under warm theatrical light.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.blackwood-basin
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Damon travels among Blackwood Basin communities creating and staging
+    theatrical presentations enhanced by Agromancy. He works outside any present Agromancer
+    institution and belongs to no adventure by default.
+knowledge:
+  public_facts:
+  - He is one of the relatively few white humans in the Severed Valleys.
+  - He creates theatrical presentations for several Blackwood Basin towns and uses
+    Agromancy as part of their staging.
+  - He drinks heavily.
+  - He is a rogue Agromancer in the sense of being an independent, renegade practitioner
+    rather than a member of a current Agromancer institution.
+  gm_only_facts:
+  - Damon understands a performance as a temporary model of reality. Blocking, light,
+    sound, audience attention, and emotion become variables in an Agromantic working.
+  secrets: []
+presentation:
+  personality: Theatrical, irreverent, sardonic, stubbornly independent, and willing
+    to help for reasons he may refuse to explain. Heavy drinking is a conspicuous
+    part of his life.
+  motivations:
+  - Create memorable theatrical presentations for Blackwood Basin communities.
+  - Keep Agromancy from becoming the exclusive property of institutions or authorities.
+  - Protect people in the Severed Valleys when his conscience overcomes his instinct
+    to remain uninvolved.
+  voice_notes: Speaks with dry humor, blunt judgments, and the practical urgency of
+    a director preparing the next production.
+  appearance: A white human man with dark hair and beard, a weathered hooded leather
+    coat, and a marked map held under warm theatrical light.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Human; a white human, an uncommon demographic in the Severed Valleys. Class/archetype:
+    Sorcerer (Clockwork Soul), reflavored as a renegade Agromancer. “Rogue Agromancer”
+    means renegade practitioner, not the Rogue class. CR 6; AC 15 (mage armor); HP
+    91; speed 30 ft.; PB +3. STR 9, DEX 14, CON 16, INT 15, WIS 13, CHA 18. Saves:
+    Con +6, Cha +7. Skills: Arcana +5, Deception +7, Insight +4, Performance +7, Persuasion
+    +7. Traits: Spellcasting (10th-level sorcerer; Charisma; save DC 15, +7 to hit);
+    Font of Magic; Metamagic (Subtle Spell, Twinned Spell); Restore Balance (3/day).
+    Cantrips: fire bolt, mage hand, message, minor illusion, prestidigitation. 1st
+    level: disguise self, shield, silent image. 2nd level: mirror image, misty step,
+    suggestion. 3rd level: counterspell, hypnotic pattern, major image. 4th level:
+    dimension door, greater invisibility. 5th level: seeming, synaptic static. Actions:
+    Dagger +5 (1d4+2 piercing); Agromantic Bolt +7 (3d10 force). Signature feature
+    — Rewrite the Scene (Recharge 5–6): Damon projects an Agromantic theatrical set
+    into a 20-foot cube within 90 feet for up to 1 minute (concentration). The area
+    is difficult terrain for enemies; a hostile creature entering it or starting its
+    turn there must make a DC 15 Wisdom save or be charmed or frightened (Damon''s
+    choice) until the start of its next turn. Language: Common. Token source: SV_156_Damon_King.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

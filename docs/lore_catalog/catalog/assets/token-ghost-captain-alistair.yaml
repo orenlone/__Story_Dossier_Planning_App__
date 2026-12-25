@@ -1,0 +1,85 @@
+schema_version: 2
+id: asset.severed-valleys.token-ghost-captain-alistair
+record_type: asset
+title: Token — Ghost Captain Varkash Alistair
+aliases:
+- SV_049_Ghost_Captain_Alistair.png
+- 44_Ghost_Captain_Alistair.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Ghost Captain Varkash Alistair.
+  Visual evidence: A blue spectral Orc man with short horns or tusk ridges, pale burning
+  eyes, ancient armor, and a long spear amid ghost flame.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Ghost Captain Varkash Alistair
+- silver-stag-and-spectral-patrols
+- graphic token
+- SV_049_Ghost_Captain_Alistair.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-silver-stag-and-spectral-patrols
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.ghost-captain-alistair
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/44_Ghost_Captain_Alistair.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 22343ec93a81541f05098e2807b8c38a64478154870774d8fdb2952a6c998455'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/44_Ghost_Captain_Alistair.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 44_Ghost_Captain_Alistair.jpg. Original intake SHA-256:
+    22343ec93a81541f05098e2807b8c38a64478154870774d8fdb2952a6c998455.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_049_Ghost_Captain_Alistair.png
+  media_type: image/jpeg
+  sha256: 22343ec93a81541f05098e2807b8c38a64478154870774d8fdb2952a6c998455
+  byte_size: 471065
+  width: 1344
+  height: 1344
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.ghost-captain-alistair
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

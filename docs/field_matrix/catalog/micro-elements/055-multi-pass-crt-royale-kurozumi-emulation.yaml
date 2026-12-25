@@ -1,0 +1,34 @@
+id: 55
+name: Draw scanlines and a curved CRT screen
+technicalName: Multi-Pass CRT-Royale & Kurozumi Emulation
+tier: C
+domain: shaders-visuals
+track: standalone-shader
+coverage: Approximation
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/055-multi-pass-crt-royale-kurozumi-emulation.md
+foundryNote: Heavy multi-pass LUT/curvature CRT post-processing distorts Foundry VTT battlemaps, text,
+  and PIXI UI layers.
+overlapsWith:
+- 54
+- 56
+overlapGuide: 'Heavy retro full-screen shader for Standalone arcade builds. On Foundry, use lightweight
+  selective filters from #54 or #56 instead.'
+aliases:
+- multi-pass CRT
+- analog screen
+- chromatic offset
+description: 'Reference multi-pass GLSL CRT pipeline using LUT mipmapping and compile-time specialization
+  to avoid Moiré. Pattern: Aperture grille + halation + #define.'''
+howToUse: Do not select for Foundry VTT builds (Heavy multi-pass LUT/curvature CRT post-processing distorts
+  Foundry VTT battlemaps, text, and PIXI UI layers.). Use in standalone builds when appropriate.
+portabilityNotes: Heavy multi-pass LUT/curvature CRT post-processing distorts Foundry VTT battlemaps,
+  text, and PIXI UI layers.
+code:
+- label: Catalog spec (055-multi-pass-crt-royale-kurozumi-emulation.md)
+  workspacePath: catalog/elements/055-multi-pass-crt-royale-kurozumi-emulation.md
+  entryPoints: []
+chimera: []
+demos: []

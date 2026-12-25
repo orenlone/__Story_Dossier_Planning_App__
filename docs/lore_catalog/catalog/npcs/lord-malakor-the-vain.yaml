@@ -1,0 +1,118 @@
+schema_version: 2
+id: npc.severed-valleys.lord-malakor-the-vain
+record_type: npc
+title: Lord Malakor the Vain
+aliases:
+- Lord Malakor
+status: canon
+visibility: gm-only
+summary: Malakor fled the Ashen Wastes and keeps an elegant, distrusted noble household,
+  trading old-world knowledge for protection and influence.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Lord Malakor the Vain
+- Lord Malakor
+- vampire noble
+- exiled noble and information broker
+- Dhampir (High Elf origin)
+- SV_057_Lord_Malakor.png
+tags:
+- npc
+- group-coastal-ashen-and-antagonists
+- token-backed
+- unassigned
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-lord-malakor-the-vain
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Lord Malakor the Vain
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Unassigned character reserved for high-fantasy region assignment; visual identity locked to accepted Agro 5e token art (`SV_057_Lord_Malakor.png`).
+identity:
+  pronouns: he/him
+  ancestry_or_species: Dhampir (High Elf origin)
+  species_id: null
+  occupation: exiled noble and information broker
+  narrative_roles:
+  - vampire noble
+  - exiled noble and information broker
+  - unassigned free agent
+  distinguishing_features:
+  - A pale High Elf dhampir man with pointed ears, black hair, red eyes, a black-and-crimson
+    noble coat, ornate armor, and a slender sword.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Malakor fled the Ashen Wastes and keeps an elegant, distrusted
+    household, trading old-world knowledge for protection and influence.
+knowledge:
+  public_facts:
+  - He identifies Ashen relics and hosts neutral meetings no local faction wants attributed
+    to itself.
+  gm_only_facts:
+  - 'Malakor fled the Ashen Wastes and keeps an elegant, distrusted household, trading
+    old-world knowledge for protection and influence. Courtly Riposte: reaction
+    to reduce melee damage and move 10 feet without provoking.'
+  secrets:
+  - He feeds only from willing donors but hides that the Shroud, not blood, is slowly
+    starving him.
+presentation:
+  personality: Charming, vain, fastidious, and unexpectedly faithful to negotiated
+    terms.
+  motivations:
+  - Fulfill the obligations of exiled noble and information broker while preserving
+    his household.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Polished compliments, theatrical offense, and brutally literal contracts.
+  appearance: A pale High Elf dhampir man with pointed ears, black hair, red eyes,
+    a black-and-crimson noble coat, ornate armor, and a slender sword.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Dhampir (High Elf origin). Class/archetype: Rogue (Swashbuckler) / Bard. CR 7;
+    AC 19; HP 127; speed 30 ft.; PB +3. STR 19, DEX 14, CON 18, INT 12, WIS 15, CHA
+    15. Saves: Str +7, Con +7, Wis +5. Skills: Athletics +7, Intimidation +5, Perception
+    +5. Traits: Second Wind; Action Surge; Indomitable; Commanding Presence. Actions:
+    Multiattack (3); martial weapon +7 (1d10+4 plus 1d6); heavy crossbow +5 (1d10+2).
+    Signature feature: Courtly Riposte: reaction to reduce melee damage and move 10
+    feet without provoking. Languages: Common, Elvish. Token source: SV_057_Lord_Malakor.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

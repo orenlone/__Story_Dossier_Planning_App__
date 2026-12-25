@@ -1,0 +1,71 @@
+schema_version: 2
+id: item.severed-valleys.gatebreaker
+record_type: item
+title: "Gatebreaker"
+aliases: []
+status: canon
+visibility: gm-only
+summary: "An ancient warhammer stored in the sealed armory vault (1G-v1 Room G06) of Vey's Fortress."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- "Gatebreaker"
+- "Vey's Dungeon"
+- "Vey's Fortress"
+tags:
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- map.severed-valleys.1g-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1g-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1g-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator-approved Vey's Fortress lore rulings and map records
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Removed legacy reference to decoupled Idea Group map 1H-v1 per operator ruling.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Recovering or using this item in 1G-v1 is conditional; legacy link to decoupled map 1H-v1 has been removed."
+item:
+  identity:
+    item_kind: "Warhammer"
+    unique: true
+    rarity_or_significance: Source-described signature item
+    creator_ids: []
+  ownership:
+    current_owner_ids: []
+    current_location_ids:
+    - location.severed-valleys.veys-dungeon
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: ''
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: "The source describes a +2 warhammer that deals double damage to stone or structures and emits a resonant pulse revealing secret seams within 30 feet."
+  adventure_functions:
+  - "Signature weapon reward in G06 capable of breaching sealed stone masonry."

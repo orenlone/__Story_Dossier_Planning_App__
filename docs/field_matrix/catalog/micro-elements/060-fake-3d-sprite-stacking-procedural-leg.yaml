@@ -1,0 +1,39 @@
+id: 60
+name: Stack sprite layers to suggest depth
+technicalName: Fake-3D Sprite Stacking & Procedural Leg IK
+tier: B
+domain: shaders-visuals
+track: pixi-renderer
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/060-fake-3d-sprite-stacking-procedural-leg.md
+aliases:
+- sprite stacking
+- leg IK
+- faux 3D
+description: 'Renders rotating 3D turrets, vehicles, and towers from PNG slice strips with zero 3D engine
+  overhead. Pattern: Stacked 2D slices = rotating 3D.'
+howToUse: Run over a platform to see the stacked runner and its two-link legs. Arena's turret also uses
+  stacked layers.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (060-fake-3d-sprite-stacking-procedural-leg.md)
+  workspacePath: catalog/elements/060-fake-3d-sprite-stacking-procedural-leg.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function leg(ctx,hx,hy,fx,fy,side) {
+      const dx=fx-hx,dy=fy-hy,d=Math.hypot(dx,dy);
+      const bend=Math.sqrt(Math.max(0,7.5**2-(d*.5)**2)), kx=(hx+fx)*.5-dy/Math.max(1,d)*bend*side, ky=(hy+fy)*.5+dx/Math.max(1,d)*bend*side;
+      line(ctx,hx,hy,kx,ky,"#debcf4",3);line(ctx,kx,ky,fx,fy,"#9296d4",3);
+    }
+chimera: []
+demos:
+- signal-runner

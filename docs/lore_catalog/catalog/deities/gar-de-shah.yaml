@@ -1,0 +1,109 @@
+schema_version: 2
+id: deity.severed-valleys.gar-de-shah
+record_type: deity
+title: Gar De Shah
+aliases:
+- Gar-De-Shah
+- The Predator
+- The Harrower
+- Context-Eater
+status: canon
+visibility: gm-only
+summary: "The distant Predator entity whose connection to the physical world was severed by the Agromancers, sealing it into an eternal blindness and self-contained fantasy behind the Shroud; it never appears as a direct gameplay actor."
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- Gar De Shah
+- Gar-De-Shah
+- The Predator
+- The Harrower
+- Context-Eater
+- Predator spirit
+- non-actor patron
+tags:
+- deity
+- patron
+- cosmology
+- non-actor
+canon_dependencies: []
+related_ids:
+- concept.severed-valleys.agromancy
+- concept.severed-valleys.shroud
+- event.severed-valleys.shattering
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Gar De Shah
+  evidence_kind: direct
+  notes: Establishes Gar De Shah as the Predator spirit and describes the reach, limits, and decline of his influence.
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: COSMIC / SHROUD ENTITIES
+  evidence_kind: direct
+  notes: Supporting entity summary; the operator's later classification ruling controls the record type.
+- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls the structured summary.
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 71: The Dreaming God > Gar De Shah'
+  evidence_kind: direct
+  notes: Explicitly states that Gar De Shah should not appear as a normal monster with a battlefield and hit points.
+- source_path: docs/logs/canon-decisions/decision-20260809-deity-record-model-and-classifications.md
+  ingestion_batch_id: null
+  locator: Decision
+  evidence_kind: operator-ruling
+  notes: Classifies Gar De Shah as a non-actor deity and patron who never appears directly in gameplay.
+claims: []
+deity:
+  deity_kind: patron
+  epithets:
+  - The Predator
+  - The Harrower
+  - Context-Eater
+  domains: []
+  symbols: []
+  tenets: []
+  associated_faction_ids: []
+  associated_location_ids: []
+  associated_concept_ids:
+  - concept.severed-valleys.agromancy
+  - concept.severed-valleys.shroud
+  direct_play_presence: never
+  theological_relations:
+  - faction_id: faction.severed-valleys.veys-dungeon-syndicate
+    relationship: rejection
+    notes: The Syndicate rejects and does not believe in Gar-De-Shah. They view the Agromancers as evil control figures and tyrannical puppet-masters who caused the Shattering, blaming the world's ruined condition, suffering, and fragmentation directly on the Shroud and the Agromancers.
+  interaction_notes: Gar De Shah is represented through indirect influence, belief, dream or proximity phenomena, and consequences. He is not an NPC, creature, combatant, stat block, or scene participant. Any future manifest avatar must be a separate actor record related to this deity.
+provenance:
+  source_type: source-extraction-and-operator-ruling
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  - docs/logs/canon-decisions/decision-20260809-deity-record-model-and-classifications.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts and classification ruling
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Reclassified from a creature record to a first-class non-actor deity record.
+  notes: The broader lore remains draft; the operator ruling establishes the entity class and direct-play boundary.
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''

@@ -1,0 +1,88 @@
+﻿schema_version: 2
+id: npc.severed-valleys.prior-avel-marr
+record_type: npc
+title: Prior Belro Tavan
+aliases:
+- Prior Avel Marr
+status: canon
+visibility: gm-only
+summary: Leader of the monastery.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Prior Belro Tavan
+- Prior Avel Marr
+- prior
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_138_Prior_Belro_Tavan.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-prior-avel-marr
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 17: The Silent Monastery > NPCs and Factions > Prior Belro Tavan'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Stout Halfling
+  species_id: null
+  occupation: monastery prior
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Elder Stout Halfling with medium-brown skin, bald crown, white side curls, formal saffron-and-charcoal vestments, abbey keys, and a worn seal.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids:
+  - faction.severed-valleys.parish-of-the-dawn
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Elder Stout Halfling with medium-brown skin, bald crown, white side curls, formal saffron-and-charcoal vestments, abbey keys, and a worn seal.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Cleric / monastery prior. Token source: SV_138_Prior_Belro_Tavan.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

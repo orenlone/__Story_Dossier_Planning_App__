@@ -1,0 +1,74 @@
+schema_version: 2
+id: location.severed-valleys.blackwood-forest
+record_type: location
+title: Blackwood Forest
+aliases: []
+status: canon
+visibility: gm-only
+summary: "A vast, rain-soaked black-pine forest spanning hundreds of miles across the realm and enveloping Lower Blackwood Basin."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Blackwood Forest
+- Lower Blackwood Basin
+tags:
+- location
+- blackwood-basin
+canon_dependencies:
+- location.severed-valleys.blackwood-basin
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Regional Map of Lower Blackwood Basin
+  created_or_acquired: '2026-10-11'
+  ownership_or_license: operator-owned
+  source_asset_id: null
+  transformations:
+  - Structured from authoritative regional map.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Operator ruling: The Blackwood Forest is hundreds of miles across, not 15 miles. Sectors 5, 6, and 7 are connected across vast distances rather than forming a single small valley, correcting the early localized compression used for 'The Scourge of Blackwood Basin'."
+geography:
+  location_kind: location
+  parent_location_id: location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes:
+  - name: rain-soaked black-pine forest
+    role: primary
+    notes: "Spans hundreds of miles across the realm."
+  access_notes: "Connected internally by logging roads and long-distance fog-corridors across hundreds of miles."
+  spatial_notes: "Hundreds of miles across (not 15 miles). Far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), Vael-Solaar, and the Harrowed Verge."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "A vast, rain-soaked black-pine forest spanning hundreds of miles across the realm and enveloping Lower Blackwood Basin."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

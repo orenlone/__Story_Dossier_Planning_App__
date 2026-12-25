@@ -1,0 +1,74 @@
+schema_version: 2
+id: asset.severed-valleys.token-lord-thomas-thorne
+record_type: asset
+title: Token — Lord Thomas Thorne
+aliases:
+- 5N_003_Lord_Thomas.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Lord Thomas Thorne. Visual evidence:
+  An older light-skinned human man with black-and-gray hair and beard, blue noble
+  coat, worried eyes, and a bowl or purse of coin.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Lord Thomas Thorne
+- graphic token
+- five-nights-of-horror
+- Lord Thomas Thorne
+- 5N_003_Lord_Thomas.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- five-nights-of-horror
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.lord-thomas
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/5N_003_Lord_Thomas.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 5N_003_Lord_Thomas.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/5N_003_Lord_Thomas.png
+  media_type: image/png
+  sha256: 52af5d0e42baaa19e814f42787f4108b9d4f2714e428b52bb19efe61232fe84c
+  byte_size: 2278202
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.lord-thomas
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

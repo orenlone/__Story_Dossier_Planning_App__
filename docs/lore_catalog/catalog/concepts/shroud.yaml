@@ -1,0 +1,92 @@
+schema_version: 2
+id: concept.severed-valleys.shroud
+record_type: concept
+title: The Shroud
+aliases:
+- Encroaching Fog
+status: canon
+visibility: gm-only
+summary: The protective Agromantic barrier created through the Shattering to confuse
+  Gar De Shah away from the living; it disrupts place and memory between severed valleys.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- The Shroud
+- Encroaching Fog
+- Agromantic barrier
+- spatial disorientation
+- amnesia
+tags:
+- lore-concept
+- world-rule
+canon_dependencies:
+- event.severed-valleys.shattering
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+- manuscript.severed-valleys.ravenloft-comparison-and-redefinition-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Shroud
+  evidence_kind: direct
+  notes: Current maintained source.
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: THE SEVERED VALLEYS
+  evidence_kind: direct
+  notes: Current maintained source.
+- source_path: manuscripts/sources/lore/ravenloft-comparison-and-redefinition-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Severed Valleys Shroud contrast
+  evidence_kind: direct
+  notes: Explicitly distinguishes the Shroud from WotC Ravenloft's Mists.
+claims: []
+provenance:
+  source_type: operator-ruling-and-maintained-lore
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  - manuscripts/sources/lore/ravenloft-comparison-and-redefinition-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Current Lore Catalog manuscripts and operator ruling dated 2026-08-14
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Removed deprecated claims that the Shroud is lethal, suffocating, choking, evil,
+    or semi-sentient.
+  - Locked the protective barrier, spatial disorientation, amnesia, and Gar De Shah
+    distraction canon.
+  notes: See decision-20260814-scourge-and-shroud-current-authority.
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Travelers can become lost and die from exposure, hazards, or other threats
+  while disoriented. The Shroud itself does not hunt, judge, choke, or suffocate them.
+  The Red Countess did not create or seal it.
+concept:
+  concept_kind: world-rule
+  definition: A protective Agromantic veil created through the Shattering that obscures
+    routes between severed realities and causes spatial disorientation and amnesia.
+    It was made to confuse Gar De Shah away from the living.
+  preferred_term: The Shroud
+  deprecated_terms: []
+  scope_ids:
+  - location.severed-valleys.severed-valleys
+  examples:
+  - A traveler returns to a known marker from the wrong direction.
+  - A traveler forgets the immediate purpose of entering the boundary.
+  - Maintained ruts, trained drivers, and warded thresholds reduce practical risk.
+  exceptions:
+  - The Shroud is not evil or sentient.
+  - The Shroud does not choke or suffocate travelers.
+  - Cult fog and ordinary weather are separate phenomena.

@@ -1,0 +1,126 @@
+schema_version: 2
+id: npc.severed-valleys.spectral-elf-captain
+record_type: npc
+title: Captain Seralyth Venn
+aliases:
+- Spectral Elf Captain
+status: canon
+visibility: gm-only
+summary: Seralyth holds the Ghost Woods' western command post and coordinates patrols
+  that cannot always remember the same century.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.ghost-woods
+- location.severed-valleys.reliquary-road
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Spectral Elf Captain
+- spectral captain
+- Captain Seralyth Venn
+- Silver Stag spectral captain
+- High Elf (Reborn spirit)
+- Blackwood Basin Volume 1
+- SV_051_Spectral_Elf_Captain.png
+tags:
+- npc
+- group-silver-stag-and-spectral-patrols
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-spectral-elf-captain
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Spectral Elf Captain
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: High Elf (Reborn spirit)
+  species_id: null
+  occupation: Silver Stag spectral captain
+  narrative_roles:
+  - spectral captain
+  - Silver Stag spectral captain
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A pale blue High Elf spirit with long white hair, pointed ears, white-and-blue
+    command armor, and a silver staff.
+continuity:
+  current_status: active spectral existence
+  home_location_id: location.severed-valleys.ghost-woods
+  current_location_id: location.severed-valleys.ghost-woods
+  faction_ids:
+  - faction.severed-valleys.silver-stags
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Seralyth holds the Ghost Woods' western command post and coordinates
+    patrols that cannot always remember the same century.
+knowledge:
+  public_facts:
+  - She keeps a roll of every spirit under her command and every living traveler they
+    saved.
+  gm_only_facts:
+  - 'Seralyth holds the Ghost Woods'' western command post and coordinates patrols
+    that cannot always remember the same century. Roll Call: allied spirits regain
+    hit points and end one charm or fear effect.'
+  secrets:
+  - Her surname links her to Zahra Venn, but neither knows whether the relationship
+    is blood, adoption, or Shroud repetition.
+presentation:
+  personality: Severe, perceptive, and devoted to preserving names.
+  motivations:
+  - Fulfill the obligations of Silver Stag spectral captain without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Clear military diction; begins each conversation by confirming names
+    and date.
+  appearance: A pale blue High Elf spirit with long white hair, pointed ears, white-and-blue
+    command armor, and a silver staff.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: High Elf (Reborn spirit). Class/archetype: Fighter (Battle Master).
+    CR 8; AC 18; HP 136; speed 0 ft., fly 40 ft. (hover); PB +3. STR 18, DEX 16, CON
+    18, INT 15, WIS 18, CHA 19. Saves: Con +7, Wis +7, Cha +7. Skills: History +5,
+    Perception +7, Persuasion +7. Traits: Incorporeal Movement; Magic Resistance;
+    Oathbound Commander; Legendary Resistance (1/day). Actions: Multiattack (3); spectral
+    weapon +7 (2d10+4 force); Command the Crossing (recharge 5–6). Signature feature:
+    Roll Call: allied spirits regain hit points and end one charm or fear effect.
+    Languages: Common, Elvish. Token source: SV_051_Spectral_Elf_Captain.png (assets/tokens/npcs/SV_051_Spectral_Elf_Captain.png).'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

@@ -1,0 +1,104 @@
+schema_version: 2
+id: npc.severed-valleys.brother-malcor
+record_type: npc
+title: Brother Malcor
+aliases:
+- Initiate Malcor
+- Malcor
+status: canon
+visibility: gm-only
+summary: Novice scribe and ritual assistant who fled the scriptoriums of Eagle's Nest to study under Witch Elara Morn; tends the glass carboys collecting crimson sap from the Witching Tree.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Brother Malcor
+- Initiate Malcor
+- Malcor
+- Eagle's Nest
+- Blackthorne Hollow
+- Scribe Apprentice
+- Cult Fanatic
+- SV_061_Scribe_Aldous_Vane.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.witch-elara-morn
+- npc.severed-valleys.dorrin-slatehand
+- npc.severed-valleys.lord-vaelen
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Initiate Brother Malcor (WT-04)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest regional reassignment
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical NPC record for Brother Malcor in Blackthorne Hollow, Eagle's Nest.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Token SV_061_Scribe_Aldous_Vane.png (or SV_192) backed. Voiceover audio suite fully generated in C:/Work/DungeonDraft/Maps/2/witch-tree/audio/Brother_Malcor.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Herbalist scribe apprentice, ritual sap-tender
+  narrative_roles:
+  - acolyte
+  - ritual informant
+  - parley target
+  distinguishing_features:
+  - Gaunt, wide-eyed young human man in a threadbare ink-stained novice tunic, nervous tremor in his hands, terrified of breaking glass carboys.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Formerly copied medical texts in an Eagle's Nest dispensary before Witch Elara convinced him to follow her into Blackthorne Hollow to assist in her alchemical breakthroughs.
+knowledge:
+  public_facts:
+  - Tends the glass carboys beneath the iron sap-taps on the barrow mound.
+  - Warns strangers not to bump the fragile glassware under penalty of severe punishment from Mistress Elara.
+  gm_only_facts:
+  - Has heard rhythmic knocking from inside the sealed barrow vault beneath the mound turf.
+  - Knows from old folios that the barrow spirit can only rest when the iron taps are removed and the stone bowls are cleansed with fresh water.
+  secrets:
+  - Secretly regrets joining the expedition and wants to flee back to Eagle's Nest at the first opportunity.
+presentation:
+  personality: High-strung, nervous, superstitious, intimidated by Elara, desperate to avoid violence.
+  motivations:
+  - Learn true alchemy without getting killed or devoured by awakened barrow horrors.
+  voice_notes: Anxious, stammering, hurried whisper; jumps at sudden sounds.
+  appearance: Frail young man in brown novice robes, ink-and-resin stained fingers, holding a brass measuring rod.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Cult Fanatic (CR 2, AC 13 with leather, HP 33, Spellcasting DC 11, Hold Person, Spiritual Weapon, Sacred Flame).
+  stat_block_ids: []
+voice:
+  model_id: '1d281022a97149fdaf0d2bc47af9bd48'

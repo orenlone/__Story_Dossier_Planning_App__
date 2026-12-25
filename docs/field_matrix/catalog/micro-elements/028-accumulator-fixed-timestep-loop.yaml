@@ -1,0 +1,65 @@
+id: 28
+name: Update game rules at a steady rate
+technicalName: Accumulator Fixed-Timestep Loop
+tier: A
+domain: engine-sync
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/028-accumulator-fixed-timestep-loop.md
+aliases:
+- fixed step
+- accumulator
+- 60 Hz
+description: 'Keeps physics identical on 60/120/144 Hz displays while clamping spiral-of-death lag spikes.
+  Pattern: Fixed dt + render lerp + panic clamp.'
+howToUse: Play any game. All four simulate at 60 fixed updates per second with a clamped accumulator and
+  independently scheduled rendering.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Fixed-timestep accumulator (FixedStepper)
+  workspacePath: src/core/fixedStep.ts
+  entryPoints:
+  - FixedStepper
+  language: typescript
+  snippet: |
+    export class FixedStepper {
+      private accumulator = 0;
+      public elapsed = 0;
+      public readonly dt: number;
+
+      constructor(dt = FIXED_DT) {
+        this.dt = dt;
+      }
+
+      public reset(): void {
+        this.accumulator = 0;
+        this.elapsed = 0;
+      }
+
+      public advance(rawDtSeconds: number, onTick: (dt: number, elapsed: number) => boolean | void): number {
+        const clamped = Math.min(MAX_FRAME_DT, Math.max(0, rawDtSeconds));
+        this.accumulator = Math.min(MAX_FRAME_DT * 3, this.accumulator + clamped);
+        let steps = 0;
+        while (this.accumulator >= this.dt) {
+          this.accumulator -= this.dt;
+          this.elapsed += this.dt;
+          steps++;
+          const keepGoing = onTick(this.dt, this.elapsed);
+          if (keepGoing === false) {
+    // ...
+chimera: []
+demos:
+- gilded-lock
+- briarwatch
+- hollow-gate
+- reedwater
+- relay-siege
+- signal-runner

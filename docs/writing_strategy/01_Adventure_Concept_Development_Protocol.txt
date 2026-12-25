@@ -1,0 +1,53 @@
+WHITE PAPER 01 — ADVENTURE CONCEPT DEVELOPMENT PROTOCOL
+Reconstructed working draft | 2026-11-01
+
+ROLE
+Define the output format for a developed D&D 5e adventure idea. This is neither a one-paragraph pitch nor a finished module. It must be sufficiently concrete to evaluate and later expand into play-ready scenes and encounters.
+
+INSTRUCTIONS
+1. Use the exact 12-part structure below for each concept, in order. Replace bracketed setting-specific headings with labels supplied by the assignment. When none are supplied, retain the neutral headings 'Setting-Specific Principle' and 'Setting-Specific Treatment'; do not invent setting doctrine or a special magic system.
+2. Describe an actionable problem and what the characters can do about it. The structure must be coherent, but outcomes and character reactions are not predetermined.
+3. Include only information relevant to this concept. A section may say 'Not applicable' or 'Not established' rather than fabricate a twist, NPC, special theme, or unsolved mystery.
+4. Separate what PCs can discover from what the GM knows and what remains unknown. Respect the setting facts and limits supplied in the assignment.
+5. Stay at concept depth. Do not add boxed text, exact DCs, encounter balancing, full statistics, maps, or implementation details unless the assignment asks for them.
+
+REQUIRED STRUCTURE
+
+# [NUMBER]. [TITLE]
+An identifying, evocative title; it may reflect an in-world interpretation rather than objective truth.
+
+## Current Premise
+What is happening, who is affected, why it matters now, and the immediate hook. Do not spoil an investigation in the premise.
+
+## Adventure Structure
+What PCs can actually do: principal locations or situations, lines of inquiry, escalation, decisive encounters or choices, and plausible ways to address the immediate problem. This is a playable progression, not a scripted solution.
+
+## NPCs and Factions
+Only the participants needed to run the concept; state each significant actor's role, objective, and relevant knowledge. 'None required' is acceptable.
+
+## Mystery and Reveals
+The initial understanding, relevant evidence, and any change in understanding. If no mystery is central, explain the straightforward conflict instead of manufacturing a twist.
+
+## [SETTING-SPECIFIC PRINCIPLE]
+The supplied theme or principle as expressed through play. If none is mandated, note the natural thematic tension without inventing doctrine, or state 'Not specified'.
+
+## [SETTING-SPECIFIC TREATMENT]
+How the supplied defining practice, culture, technology, magic, or other setting feature can be interacted with. If no special treatment is supplied, state 'Not specified'.
+
+## 5e Magical-Path Opportunities
+Relevant opportunities for different 5e character capabilities, including martial and nonmagical approaches. These are examples of leverage, not required party classes.
+
+## [SETTING NAME] Lore Connection
+Which established setting elements the concept uses or may illuminate; state any important boundary on what it does NOT establish. For an unnamed setting, use 'Setting Lore Connection'.
+
+## Player-Facing Discoveries
+Facts or strongly supported conclusions the PCs can reasonably learn through play; distinguish claims by witnesses from proven facts.
+
+## GM-Only Underlying Truth
+The minimum true explanation needed for coherent GM adjudication. Do not resolve protected world mysteries to fill the section.
+
+## Unresolved Mysteries
+Intentional open questions, if any. 'None required' is valid for a self-contained concept.
+
+COMPLETION STANDARD
+The concept is ready for review when its initial situation, player activities, usable information, immediate stakes, and possible outcome are intelligible, and the sections do not contradict one another. No separate checklist is required.

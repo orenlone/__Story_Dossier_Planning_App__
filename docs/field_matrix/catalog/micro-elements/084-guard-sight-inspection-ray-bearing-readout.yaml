@@ -1,0 +1,33 @@
+id: 84
+name: Click a guard to inspect their exact sightline, range, and bearing
+technicalName: Guard Sight-Inspection Ray & Bearing Readout
+tier: B
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/084-guard-sight-inspection-ray-bearing-readout.md
+overlapsWith:
+- 2
+- 4
+- 48
+- 105
+overlapGuide: 'Consolidates the Part 2 sightline-inspection note. Uses #4 clicking and #2/#48 raycasting
+  to expose tactical guard sightlines visually and inside #105 Inspector.'
+description: Clicking any sentry focuses them with a dashed selection ring, casts a live wall-clipped
+  line-of-sight inspection ray toward the player, and reports real-time distance in feet, bearing angle,
+  and clear/blocked status in the Dev Inspector.
+howToUse: Store `selectedGuardId` in headless state, run `grid.raycast` between sentry and player, render
+  the dashed sightline in `render.ts`, and expose telemetry in `inspect()`.
+consolidatedNotes: '- Merged Part 2 duplicate: "Inspect a guard''s exact sightline on click".'
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

@@ -1,0 +1,31 @@
+id: 97
+name: Strike the nearest enemy with a procedural lightning bolt for heavy damage
+technicalName: Nearest-Enemy Procedural Lightning Strike & Heavy HP Chunk
+tier: A
+domain: powerups
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/097-nearest-enemy-procedural-lightning-strike-heavy-hp.md
+overlapsWith:
+- 70
+- 98
+- 115
+overlapGuide: 'Triggers #70 feel effects and chains into #98 thunder masking; uses nearest-target selection
+  like #115 without requiring line-of-sight.'
+description: Locates the nearest living guard, constructs a procedurally jittered multi-segment bolt from
+  above (`buildLightningSegments`) with impact ring, electric flash, hitstop, camera shake, stun, and
+  heavy flat HP damage (`3 HP` against `5 HP` guards).
+howToUse: 'Generate deterministic bolt polyline segments from seeded RNG in `sim.ts`, apply flat HP damage
+  + stun + hitstop (#70), and optionally chain #98 thunder masking.'
+code:
+- label: 2.0 reference (powerups.ts)
+  workspacePath: src/games/gilded-lock/powerups.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

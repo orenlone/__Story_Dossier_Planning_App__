@@ -1,0 +1,84 @@
+schema_version: 2
+id: asset.severed-valleys.token-echo-knight-soldier
+record_type: asset
+title: Token — Echo Knight Soldier
+aliases:
+- SV_033_Echo_Knight.png
+- SV_021_Knight.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Echo Knight Tal-3. Visual evidence:
+  A hooded, fully armored blue-and-silver warrior with a cyan energy blade and a body
+  formed from cold projected light.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Echo Knight Soldier
+- silver-stag-and-spectral-patrols
+- graphic token
+- Echo Knight Tal-3
+- SV_033_Echo_Knight.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-silver-stag-and-spectral-patrols
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.echo-knight-soldier
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_021_Knight.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 04af274b9df870a8d9dca0110064924e8a8c3babb58e2dc8a54fe549421a1d3c'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_021_Knight.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_021_Knight.png. Original intake SHA-256: 04af274b9df870a8d9dca0110064924e8a8c3babb58e2dc8a54fe549421a1d3c.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_033_Echo_Knight.png
+  media_type: image/png
+  sha256: 04af274b9df870a8d9dca0110064924e8a8c3babb58e2dc8a54fe549421a1d3c
+  byte_size: 1631459
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.echo-knight-soldier
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

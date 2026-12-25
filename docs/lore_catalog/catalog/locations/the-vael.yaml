@@ -1,0 +1,91 @@
+schema_version: 2
+id: location.severed-valleys.the-vael
+record_type: location
+title: The Vael
+aliases:
+- Continent of The Vael
+- Vael
+status: canon
+visibility: gm-only
+summary: "The ancient unbroken continent of the realm, known in high elven lore as The Vael (meaning Sun / Dawn-Light, contrasted with Elen meaning Star), now fractured into isolated sectors by the Shroud phenomenon."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- The Vael
+- Vael
+- Continent
+- Sun-Light
+- Dawn-Light
+- Severed Valleys
+tags:
+- continent
+- macro-geography
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.severed-valleys
+- location.severed-valleys.blackwood-basin
+- location.severed-valleys.eagles-nest
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.talon-outpost
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261111-batch-4-vael-chronicles-1
+  creator: ''
+  source: Operator canonical setting ruling on continental nomenclature and macro-geography
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical continental landmass record for The Vael.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "The term 'Severed Valleys' refers to the cosmological phenomenon of the world's fragmentation separated by the Shroud and the product line name. The continent itself is canonically named The Vael. The valleys and forests are massive continental features spanning hundreds of miles."
+geography:
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.eagles-nest
+  - location.severed-valleys.talon-outpost
+  - location.severed-valleys.veys-dungeon
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.elen-solaar
+  - location.severed-valleys.vael-solaar
+  - location.severed-valleys.harrowed-verge
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes: []
+  access_notes: "Vast continental landmass divided into isolated sectors by the Shroud."
+  spatial_notes: "Macro scale spanning hundreds of miles across mountain ranges, deep ancient forests, and high alpine passes."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids:
+  - concept.severed-valleys.shroud
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Fractured by the Shroud into isolated sectors reachable only by warded mountain passes, foggy roads, and warded spurs."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

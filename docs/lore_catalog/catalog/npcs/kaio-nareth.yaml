@@ -1,0 +1,125 @@
+schema_version: 2
+id: npc.severed-valleys.kaio-nareth
+record_type: npc
+title: Kaio Nareth
+aliases:
+- Formerly misidentified as Jori Nall in DFA adventure seeds
+status: canon
+visibility: gm-only
+summary: Kaio Nareth is a male half-elf DFA assistant responsible for collecting soil and water samples; later exposure to an unfinished Agromantic equation drives an escalating obsession with completing it.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Kaio Nareth
+- DFA assistant
+- soil and water samples
+- Agromantic equation
+- Half-Elf
+- Blackwood Basin Volume 2
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- volume-2
+- unrendered
+- token-backed
+- SV_155_Kaio_Nareth.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-kaio-nareth
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 25: The Void-Blight > NPCs and Factions > Kaio Nareth'
+  evidence_kind: direct
+  notes: Reassigned from the conflicting Jori Nall name by operator ruling.
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 61: The Equation of Hunger > NPCs and Factions > Kaio Nareth'
+  evidence_kind: direct
+  notes: Reassigned from the conflicting Jori Nall name by operator ruling.
+- source_path: manuscripts/sources/adventures/evaluation-oakhaven-dfa-23-to-30.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Entry 25: THE VOID-BLIGHT > Complete NPC Roster & Data Transfer > Kaio Nareth'
+  evidence_kind: direct
+  notes: Reassigned from the conflicting Jori Nall name by operator ruling.
+- source_path: manuscripts/sources/adventures/critical-evaluation-oakhaven-entries-1-to-30.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Entry 15: The Waystone of the Lost > Kaio Nareth'
+  evidence_kind: direct
+  notes: Reassigned from the conflicting Jori Nall name by operator ruling.
+- source_path: manuscripts/sources/adventures/critical-evaluation-oakhaven-entries-1-to-30.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Entry 28: The Autopsy of a Snarf > Kaio Nareth'
+  evidence_kind: direct
+  notes: Reassigned from the conflicting Jori Nall name by operator ruling.
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  - manuscripts/sources/adventures/evaluation-oakhaven-dfa-23-to-30.md
+  - manuscripts/sources/adventures/critical-evaluation-oakhaven-entries-1-to-30.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Preserved DFA assistant lore separated from the token-controlled Jori Nall identity by operator ruling
+  created_or_acquired: '2026-09-10'
+  ownership_or_license: operator-authored setting material
+  source_asset_id: null
+  transformations:
+  - Reassigned every DFA-assistant appearance formerly attributed to Jori Nall; no underlying role or adventure-seed lore was deleted.
+  notes: Assigned planned Volume 2 slot SV_155.
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 2, unrendered. Adventure appearances remain non-binding seeds; they preserve potential uses rather than establishing ownership or completed history.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Half-Elf
+  species_id: null
+  occupation: DFA field and laboratory assistant
+  narrative_roles:
+  - sample collector
+  - laboratory assistant
+  - equation-exposure researcher
+  distinguishing_features:
+  - Male half-elf; other visual details are not yet established.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Kaio collects soil and water samples during the Void-Blight investigation. In the separate Equation of Hunger seed, prolonged exposure drives him to become increasingly obsessed with completing the formula.
+knowledge:
+  public_facts:
+  - He collects and preserves soil and water samples for DFA field investigations.
+  - He believes the Void-Blight contamination is magical but cannot identify its source.
+  gm_only_facts:
+  - In the Equation of Hunger seed, exposure to the incomplete formula drives his escalating obsession with completing it.
+  secrets: []
+presentation:
+  personality: Not yet established.
+  motivations:
+  - Complete assigned DFA sample work accurately.
+  voice_notes: Not yet established.
+  appearance: Male half-elf; other visual details are not yet established.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: Half-elf man and DFA assistant. Class, challenge rating, statistics, complete visual concept, and Actor implementation remain to be established during Volume 2 production.
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

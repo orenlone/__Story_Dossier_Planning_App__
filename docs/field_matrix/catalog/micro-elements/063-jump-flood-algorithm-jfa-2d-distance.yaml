@@ -1,0 +1,37 @@
+id: 63
+name: Measure clearance from the nearest obstacle
+technicalName: Jump Flood Algorithm (JFA) 2D Distance Fields
+tier: C
+domain: shaders-visuals
+track: standalone-shader
+coverage: Implemented
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/063-jump-flood-algorithm-jfa-2d-distance.md
+foundryNote: Multi-pass GPU Jump Flood distance fields duplicate Foundry's built-in wall geometry & lighting
+  passes and add heavy per-frame framebuffer overhead.
+overlapsWith:
+- 2
+- 48
+- 64
+overlapGuide: 'Screen-space SDF solver powering #64 bounce light in Standalone WebGL builds. On Foundry/Owlbear,
+  use #2 wall raycasts and #48 visibility sweeps.'
+aliases:
+- JFA
+- jump flood
+- distance field
+- soft shadows
+description: 'Computes screen-space Voronoi/distance fields in logarithmic GPU passes for soft shadows,
+  glows, and sonar. Pattern: Log-pass GPU SDF, outlines & sonar.'''
+howToUse: Do not select for Foundry VTT builds (Multi-pass GPU Jump Flood distance fields duplicate Foundry's
+  built-in wall geometry & lighting passes and add heavy per-frame framebuffer overhead.). Use in standalone
+  builds when appropriate.
+portabilityNotes: Multi-pass GPU Jump Flood distance fields duplicate Foundry's built-in wall geometry
+  & lighting passes and add heavy per-frame framebuffer overhead.
+code:
+- label: Catalog spec (063-jump-flood-algorithm-jfa-2d-distance.md)
+  workspacePath: catalog/elements/063-jump-flood-algorithm-jfa-2d-distance.md
+  entryPoints: []
+chimera: []
+demos: []

@@ -1,0 +1,78 @@
+schema_version: 2
+id: faction.severed-valleys.parish-of-the-dawn
+record_type: faction
+title: Parish of the Dawn
+aliases: []
+status: canon
+visibility: gm-only
+summary: Oakhaven's warded sanctuary, clinic, archive, and civic faith community,
+  distinct from the ancient Sanguine Reliquary.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Parish of the Dawn
+tags:
+- faction
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Parish of the Dawn
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Oakhaven & Rural Outskirts
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Organization completed for Blackwood Basin Volume 1 on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  faction_kind: parish
+  public_description: Oakhaven's warded sanctuary, clinic, archive, and civic faith
+    community, distinct from the ancient Sanguine Reliquary.
+  symbols: []
+organization:
+  leader_ids:
+  - npc.severed-valleys.high-priestess-zara
+  - npc.severed-valleys.father-lucian
+  parent_faction_id: null
+  branch_faction_ids: []
+  territory_location_ids:
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.parish-of-the-dawn
+  goals: []
+  doctrines: []
+  methods: []
+  organization_notes: ''

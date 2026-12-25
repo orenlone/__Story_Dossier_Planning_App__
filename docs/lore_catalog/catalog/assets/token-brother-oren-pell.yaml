@@ -1,0 +1,71 @@
+schema_version: 2
+id: asset.severed-valleys.token-brother-oren-pell
+record_type: asset
+title: Token — Brother Oren Pell
+aliases:
+- SV_093_Brother_Oren_Pell.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Brother Oren Pell. Visual evidence: An elderly Black human man with bald crown, long white beard, spectacles, saffron-and-crimson robes, and a brass-clasped tome.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Brother Oren Pell
+- Blackwood Basin token
+- graphic token
+- SV_093_Brother_Oren_Pell.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- token-backed
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.brother-oren-pell
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/SV_093_Brother_Oren_Pell.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Agro 5e authoritative Blackwood Basin token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from the Agro 5e authoritative runtime token library; no image transformation performed.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10; image bytes were not altered.
+  notes: 'Authoritative runtime filename: SV_093_Brother_Oren_Pell.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_093_Brother_Oren_Pell.png
+  media_type: image/png
+  sha256: 0717ec36d994f6af32b07c3ce531fe257489347617399d35cea8e660b37322eb
+  byte_size: 1811612
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.brother-oren-pell
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

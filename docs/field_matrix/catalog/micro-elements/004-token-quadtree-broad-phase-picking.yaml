@@ -1,0 +1,58 @@
+id: 4
+name: Click a creature to target it
+technicalName: Token Quadtree Broad-Phase & Picking
+tier: A
+domain: foundry-core
+track: native-foundry
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/004-token-quadtree-broad-phase-picking.md
+aliases:
+- token picking
+- pointer selection
+- nearest click
+description: 'Filters overlapping tokens in a hitbox or maps cursor pixels to exact world coordinates.
+  Pattern: Instant bounding-box candidate query.'
+howToUse: Click a hostile to aim at it and draw a selection box. A point quadtree narrows the candidates
+  before the distance check.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Target picking & click combat (Gilded Lock)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints:
+  - tryBeginDagger
+  - strikeGuard
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/004-token-quadtree-broad-phase-picking.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    class PointTree {
+      constructor(x, y, w, h, depth = 0) { Object.assign(this, { x,y,w,h,depth }); this.points = []; this.kids = null; }
+      insert(p) {
+        if (this.kids) { this.kids[(p.x >= this.x + this.w / 2 ? 1 : 0) + (p.y >= this.y + this.h / 2 ? 2 : 0)].insert(p); return; }
+        this.points.push(p);
+        if (this.points.length > 5 && this.depth < 5) {
+          const w = this.w / 2, h = this.h / 2;
+          this.kids = [0,1,2,3].map(i => new PointTree(this.x + (i % 2) * w, this.y + (i >> 1) * h, w, h, this.depth + 1));
+          const existing = this.points.splice(0);
+          for (const n of existing) this.insert(n);
+        }
+      }
+      pick(x,y,r,out) {
+        if (x + r < this.x || x - r > this.x + this.w || y + r < this.y || y - r > this.y + this.h) return;
+        if (this.kids) for (const k of this.kids) k.pick(x,y,r,out);
+        else for (const p of this.points) if (Math.hypot(p.x - x, p.y - y) < r) out.push(p);
+      }
+    }
+chimera: []
+demos:
+- gilded-lock
+- relay-siege

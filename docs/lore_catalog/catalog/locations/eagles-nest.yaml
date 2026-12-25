@@ -1,0 +1,96 @@
+schema_version: 2
+id: location.severed-valleys.eagles-nest
+record_type: location
+title: "Eagle's Nest"
+aliases:
+- "The Eagle's Nest"
+- "City of Eagle's Nest"
+status: canon
+visibility: gm-only
+summary: "A high-fantasy trading hub in the massive Alpine mountain range (Sector 1) rebuilt on ancient elven terraces along a continuous mountainside with multiple approaches and a major north-south through-road, overlooking a ravine that leads to Needlewash Gorge. It governs frontier outposts such as Talon Outpost, features the Eagle's Nest Inn, and its Town Mayor is secretly a Syndicate spy."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- "Eagle's Nest"
+- "Alpine"
+- "Needlewash Gorge"
+- "Talon Outpost"
+tags:
+- settlement
+- alpine
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.talon-outpost
+- location.severed-valleys.needlewash-gorge
+- location.severed-valleys.veys-dungeon
+- faction.severed-valleys.veys-dungeon-syndicate
+- npc.severed-valleys.scholar-lyra-vance
+- npc.severed-valleys.corbin-the-rat
+- map.severed-valleys.1g-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1g-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: operator-ruling
+  notes: "Establishes that the scout camp in 1G-v1 (G02) holds the secret that the Town Mayor of Eagle's Nest is a covert Syndicate spy."
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator lore rulings on Alpine sector geography, Eagle's Nest, and Talon Outpost
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical location record for Eagle's Nest per operator ruling.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Eagle's Nest sits on a continuous mountainside in the massive Alpine mountain range (Sector 1) overlooking a ravine that eventually leads to Needlewash Gorge (not a solitary mountaintop reached by only one bridge). Situated in a region of The Vael that was once an elven province with many small elven towns and spiritual centers, its rebuilt terraces carry an alpine elven civic cultural identity shared with established dwarven, goliath, and diverse non-human communities alongside occasional human residents and travelers. Its central inn and tavern is Eagle's Nest Inn (distinct from The Wayfarer's Rest at Talon Outpost south along the road). Eagle's Nest governs a network of regional outposts, including Talon Outpost near Vey's Fortress. Secret lore stored at the Syndicate scout camp in 1G-v1 (Room G02) reveals that the Town Mayor of Eagle's Nest is a covert spy for the Syndicate."
+geography:
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.talon-outpost
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.talon-outpost
+  biomes:
+  - name: high alpine crags
+    role: primary
+    notes: Continuous mountainside in the massive Alpine mountain range overlooking a ravine leading toward Needlewash Gorge.
+  access_notes: "Multiple approaches and a major north-south through-road connect Eagle's Nest south to Talon Outpost (north of the T-junction), across Needlewash Gorge, and onward to Vey's Fortress."
+  spatial_notes: "Far removed from Blackwood Basin and the Drowned March across hundreds of miles of the realm."
+population:
+  resident_ids:
+  - npc.severed-valleys.scholar-lyra-vance
+  creature_ids: []
+  faction_ids:
+  - faction.severed-valleys.veys-dungeon-syndicate
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids:
+  - concept.severed-valleys.shroud
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Active high-fantasy trading hub and seat of regional government on a continuous Alpine mountainside, featuring Eagle's Nest Inn, an alpine elven civic identity with dwarven, goliath, and diverse non-human communities, and frontier outposts like Talon Outpost while its Town Mayor secretly serves as a Syndicate spy. Government Scope: Eagle's Nest maintains a legitimate regional government strictly governing the Alpine high passes and border approaches immediately surrounding Eagle's Nest, with a mandate confined to trade facilitation, regional defense, and public safety. It does not exercise global or totalitarian control over unmapped valleys or independent enclaves."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

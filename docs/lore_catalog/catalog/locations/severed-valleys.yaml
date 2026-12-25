@@ -1,0 +1,113 @@
+schema_version: 2
+id: location.severed-valleys.severed-valleys
+record_type: location
+title: The Severed Valleys
+aliases:
+- Severed Valleys
+status: draft
+visibility: gm-only
+summary: The world of isolated pockets produced by the Shattering, divided by the
+  Shroud rather than by ordinary geographic distance.
+collection_ids:
+- severed-valleys
+location_ids: []
+keywords:
+- isolated valleys
+- Shattering
+- Shroud
+tags:
+- world
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+- manuscript.severed-valleys.hemingway-severed-valleys
+- manuscript.severed-valleys.ravenloft-comparison-and-redefinition-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Severed Valleys
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: THE SEVERED VALLEYS
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+- source_path: manuscripts/sources/lore/ravenloft-comparison-and-redefinition-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  - manuscripts/sources/adventures/hemingway-severed-valleys.md
+  - manuscripts/sources/lore/ravenloft-comparison-and-redefinition-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Operator ruling: 'Severed Valleys' is the phenomenon that has happened to the world and the name of the product line (analogous to Ravenloft), not the geographic name of the continent. The ancient unbroken continent is known in elven lore as The Vael ('Sun / Dawn-Light' in high elven, contrasted with Elen meaning Star). Furthermore, the 8-sector diagram is an abstract conceptual tool rather than a small-scale geographic map: Sector 1 is a massive mountain range, the Blackwood Forest is hundreds of miles across (not 15 miles), and Sectors 5, 6, and 7 are connected across vast distances rather than forming a single small valley."
+geography:
+  location_kind: world
+  parent_location_id: null
+  child_location_ids:
+  - location.severed-valleys.the-vael
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.drowned-march
+  - location.severed-valleys.eagles-nest
+  - location.severed-valleys.elen-solaar
+  - location.severed-valleys.harrowed-verge
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.unassigned
+  - location.severed-valleys.vael-solaar
+  - location.severed-valleys.veys-dungeon
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes: []
+  access_notes: "Unshrouded foggy roads and mountain passes connect certain fractured sectors across hundreds of miles, while portals and warded paths cross the Shroud."
+  spatial_notes: "Spans hundreds of miles across distinct regions; the Alpine sector (Eagle's Nest, Talon Outpost, Vey's Fortress), the southern Harrowed Verge and Vael-Solaar ruins, the Drowned March, and Blackwood Basin are separated by vast distances."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: ''
+  effective_from_event_id: null
+  source_references: []
+  notes: ''
+area_ids: []

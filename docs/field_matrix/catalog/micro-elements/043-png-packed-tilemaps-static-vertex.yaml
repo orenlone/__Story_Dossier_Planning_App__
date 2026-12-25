@@ -1,0 +1,40 @@
+id: 43
+name: Load level layout from a packed PNG
+technicalName: PNG-Packed Tilemaps & Static Vertex Buffer Reset
+tier: B
+domain: physics-spatial
+track: headless-spatial
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/043-png-packed-tilemaps-static-vertex.md
+overlapsWith:
+- 44
+- 116
+overlapGuide: 'Use #43 when loading full tilemaps from packed PNGs, #44 for runtime-carved RGBA terrain/concealment
+  masks, and #116 for simple obstacle footprints layered over a painted battlemap PNG.'
+aliases:
+- palette PNG
+- tilemap decode
+- static layer
+description: 'Decodes whole 64×64 tilemaps via native browser PNG decoding and resets only dynamic vertices
+  per frame. Pattern: 300-byte PNG maps + O(N²) fast loop.'
+howToUse: Start Course. A palette PNG encodes platform spans, decoded by the browser into collision data
+  and a cached static render layer.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Hollow Gate battlemap & grid setup
+  workspacePath: src/games/hollow-gate/sim.ts
+  entryPoints:
+  - createHollowGateState
+chimera: []
+demos:
+- hollow-gate
+- signal-runner
+- reedwater

@@ -1,0 +1,64 @@
+schema_version: 2
+id: asset.severed-valleys.token-spirit-fawn
+record_type: asset
+title: Token — Spirit Fawn
+aliases:
+- 5N_014_Spirit_Fawn.png
+status: canon
+visibility: internal
+summary: Graphic token depicting the ethereal spirit fawn guiding lost souls through
+  the Shroud.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Spirit Fawn
+- graphic token
+- five-nights-of-horror
+tags:
+- asset
+- token
+- five-nights-of-horror
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.spirit-fawn
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/5N_014_Spirit_Fawn.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: 5N_014_Spirit_Fawn.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/5N_014_Spirit_Fawn.png
+  media_type: image/jpeg
+  sha256: 54153f5c3340cc4986a8b5f5034b2d9ba457dbff3aae28940f5452890369aca2
+  byte_size: 616293
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.spirit-fawn
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

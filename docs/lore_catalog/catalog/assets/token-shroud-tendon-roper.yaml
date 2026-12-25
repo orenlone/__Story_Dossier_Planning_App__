@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-shroud-tendon-roper
+record_type: asset
+title: Token — Shroud-Tendon Roper
+aliases:
+- SVB_008_Shroud_Tendon_Roper.png
+status: canon
+visibility: internal
+summary: Graphic token depicting an ambush cave predator with lash-tendons.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Shroud-Tendon Roper
+- graphic token
+- severed-valleys-beasts
+tags:
+- asset
+- token
+- severed-valleys-beasts
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.shroud-tendon-roper
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SVB_008_Shroud_Tendon_Roper.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SVB_008_Shroud_Tendon_Roper.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_008_Shroud_Tendon_Roper.png
+  media_type: image/jpeg
+  sha256: 832daf05f990218d99743e0c2dc7fd70cb65efa17f9f4217dd8b81efcadebd2f
+  byte_size: 846115
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.shroud-tendon-roper
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

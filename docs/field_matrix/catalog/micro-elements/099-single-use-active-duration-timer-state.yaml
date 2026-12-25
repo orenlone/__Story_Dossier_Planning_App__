@@ -1,0 +1,28 @@
+id: 99
+name: Track one-time consumables across Empty, Ready, Active, and Spent
+technicalName: Single-Use Active-Duration Timer State Machine
+tier: A
+domain: powerups
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/099-single-use-active-duration-timer-state-machine.md
+overlapsWith:
+- 90
+- 103
+overlapGuide: 'Timer lifecycle companion to #90 (collection/trigger) and #103 (HUD display + `ActivePowerupTimers.tsx`).'
+description: Tracks one-time consumables across `Empty → Ready → Active (remaining / max) → Spent` with
+  zero recharge cooldowns, exposing live tabular timer snapshots for HUD bars or upper-right timer pills.
+howToUse: Store `status`, `remaining`, and `maxDuration` per slot in pure sim state and decrement by fixed
+  `dt` inside `sim.step`.
+code:
+- label: 2.0 reference (powerups.ts)
+  workspacePath: src/games/gilded-lock/powerups.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

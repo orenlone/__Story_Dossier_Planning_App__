@@ -1,0 +1,77 @@
+schema_version: 2
+id: creature.severed-valleys.shroud-warped-greatbeast
+record_type: creature
+title: Shroud-Warped Greatbeast
+aliases: []
+status: draft
+visibility: gm-only
+summary: A featherless grey apex predator with an owl-like beak, bear claws, and exposed
+  ribs.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Shroud-Warped Greatbeast
+- monstrosity
+tags:
+- creature
+- bestiary
+- beast
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-shroud-warped-greatbeast
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Shroud-Warped Greatbeast
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  creature_kind: variant
+  parent_creature_id: null
+  classification: monstrosity
+  sapience_notes: Not established by the current sources.
+  distinguishing_features: []
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags: []
+  diet: ''
+  behavior: ''
+  society: ''
+  corruption_notes: ''
+  harvested_material_item_ids: []
+mechanics:
+  system: None
+  dossier_status: draft
+  stat_block_references:
+  - 'Source comparison: owlbear'
+  tactical_roles: []
+  abilities: []
+  weaknesses: []

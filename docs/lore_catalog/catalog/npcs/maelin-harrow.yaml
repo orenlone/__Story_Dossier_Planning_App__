@@ -1,0 +1,86 @@
+﻿schema_version: 2
+id: npc.severed-valleys.maelin-harrow
+record_type: npc
+title: Caelen Ashovar
+aliases:
+- Maelin Harrow
+status: canon
+visibility: gm-only
+summary: Widower who first publicly reports seeing his dead wife.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Caelen Ashovar
+- Maelin Harrow
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_121_Caelen_Ashovar.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-maelin-harrow
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 24: The Mimic Snarf > NPCs and Factions > Caelen Ashovar'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Half-Elf
+  species_id: null
+  occupation: frontier farmer
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Weathered Half-Elf widower with olive-tan skin, graying brown hair, haunted hazel eyes, shearling farm coat, and Grave-Wax lantern.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Weathered Half-Elf widower with olive-tan skin, graying brown hair, haunted hazel eyes, shearling farm coat, and Grave-Wax lantern.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Commoner / frontier farmer. Token source: SV_121_Caelen_Ashovar.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

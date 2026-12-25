@@ -1,0 +1,34 @@
+id: 13
+name: Build and edit a side-scrolling level
+technicalName: Networked Platformer Physics & Level Editor
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/013-networked-platformer-physics-level.md
+aliases:
+- platformer editor
+- checkpoints
+- movable platforms
+description: 'Turns Foundry scenes into real-time multiplayer side-scrollers with spikes, portals, hearts,
+  and checkpoints. Pattern: Gravity, wall-jump & triggers on scene.'
+howToUse: Use Level editor to add or remove jump-through platforms, then run the edited course. Spectator
+  shows a delayed copy of the runner.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Signal Runner course builder
+  workspacePath: src/games/signal-runner/sim.ts
+  entryPoints:
+  - buildCourseGeometry
+  - switchMode
+chimera: []
+demos:
+- signal-runner

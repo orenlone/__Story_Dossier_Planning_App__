@@ -1,0 +1,86 @@
+schema_version: 2
+id: creature.severed-valleys.harvest-zealot-brute
+record_type: creature
+title: Harvest Zealot Brute
+aliases:
+- Harvest Brute
+- Crimson Synod Cleaver
+status: canon
+visibility: gm-only
+summary: A hulking mutated zealot infused with harvest cult magic and wielding heavy
+  bone-cleaving implements.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Harvest Zealot Brute
+- cultist
+- monstrosity
+- blackwood-basin
+- SVB_016_Harvest_Zealot_Brute.png
+tags:
+- creature
+- monstrosity
+- cultist
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-harvest-zealot-brute
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_016_Harvest_Zealot_Brute.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys beast intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 canonical catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Token source: SVB_016_Harvest_Zealot_Brute.png (assets/tokens/beasts/SVB_016_Harvest_Zealot_Brute.png).'
+identity:
+  creature_kind: variant
+  parent_creature_id: null
+  classification: monstrosity
+  sapience_notes: Fanatical cult obedience.
+  distinguishing_features:
+  - Towering muscular frame scarred by blood rites
+  - Wears ragged burlap robes and heavy spiked iron bracers
+  - Glowing red eyes and jagged cleaver blade
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - swamp
+  - decayed-farmland
+  diet: Carnivore / cult rations.
+  behavior: Aggressive vanguard in cult harvesting rituals.
+  society: Cult unit.
+  corruption_notes: Severely mutated by blood rites.
+  harvested_material_item_ids: []
+mechanics:
+  system: dnd5e
+  dossier_status: complete
+  stat_block_references:
+  - 5e Core SRD
+  tactical_roles:
+  - brute
+  abilities:
+  - Reckless Attack
+  - Blood Frenzy
+  - Unholy Fortitude
+  weaknesses:
+  - Radiant damage

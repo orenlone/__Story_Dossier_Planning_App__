@@ -1,0 +1,36 @@
+id: 50
+name: Give hostiles a charge, leap, or cloaked trail
+technicalName: Chargers, Shadow-Jumpers & Trail-Leaving Cloakers
+tier: A
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/050-chargers-shadow-jumpers-trail-leaving.md
+aliases:
+- charger
+- toad
+- landing shadow
+- cloaker
+description: 'Adds prop-smashing chargers, mud-skipping jumpers telegraphed by shadows, and invisible
+  foes leaving trails. Pattern: Bounce Back fair-telegraph enemies.'
+howToUse: Let a red charger near a barricade or reveal cloaker trails with E. Reedwater Run adds a leaper
+  that paints its landing shadow before impact.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Reedwater telegraphed leaper & hazards
+  workspacePath: src/games/reedwater/sim.ts
+  entryPoints:
+  - damageScout
+  - stepReedwater
+chimera: []
+demos:
+- reedwater
+- relay-siege

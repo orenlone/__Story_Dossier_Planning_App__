@@ -1,0 +1,133 @@
+schema_version: 2
+id: location.severed-valleys.oakhaven
+record_type: location
+title: Oakhaven
+aliases:
+- Oakhaven Village
+status: canon
+visibility: gm-only
+summary: Blackwood Basin's practical settlement hub, where roads, refuge, wards, information,
+  timber traffic, and trained Shroud transport are maintained.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+keywords:
+- logging town
+- border village
+tags:
+- settlement
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 1. OAKHAVEN
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Volume 1 resident and faction links reconciled on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+geography:
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.blackwood-basin
+  child_location_ids:
+  - location.severed-valleys.parish-of-the-dawn
+  - location.severed-valleys.the-leaky-flagon
+  contained_location_ids:
+  - location.severed-valleys.parish-of-the-dawn
+  - location.severed-valleys.the-leaky-flagon
+  connected_location_ids: []
+  biomes: []
+  access_notes: ''
+  spatial_notes: ''
+population:
+  resident_ids:
+  - npc.severed-valleys.amra-pell
+  - npc.severed-valleys.apothecary-nasira
+  - npc.severed-valleys.barkeep-garrick
+  - npc.severed-valleys.berren-holt
+  - npc.severed-valleys.blacksmith-goran
+  - npc.severed-valleys.brann-tal
+  - npc.severed-valleys.brother-oren-pell
+  - npc.severed-valleys.celia-morn
+  - npc.severed-valleys.clerk-pell-orrow
+  - npc.severed-valleys.corren-vey
+  - npc.severed-valleys.councilor-edrin-vale
+  - npc.severed-valleys.councilor-mara-holt
+  - npc.severed-valleys.della-voss
+  - npc.severed-valleys.father-lucian
+  - npc.severed-valleys.guard-captain-maren
+  - npc.severed-valleys.innkeeper-vanya
+  - npc.severed-valleys.jessa-pell
+  - npc.severed-valleys.jessa-reed
+  - npc.severed-valleys.lady-eleanor
+  - npc.severed-valleys.lio-carrow
+  - npc.severed-valleys.lord-thomas
+  - npc.severed-valleys.malik-vance
+  - npc.severed-valleys.marta-reed
+  - npc.severed-valleys.master-corrin-pell
+  - npc.severed-valleys.milo-the-servant
+  - npc.severed-valleys.mother-orla
+  - npc.severed-valleys.odo-fen
+  - npc.severed-valleys.old-barnaby
+  - npc.severed-valleys.oren-dask
+  - npc.severed-valleys.pitchfork-peasant
+  - npc.severed-valleys.reva-marr
+  - npc.severed-valleys.sava-rell
+  - npc.severed-valleys.sergeant-marek-holt
+  - npc.severed-valleys.sister-amelie-voss
+  - npc.severed-valleys.sister-talia-fen
+  - npc.severed-valleys.tessa-marr
+  - npc.severed-valleys.timber-boss-kaelen
+  - npc.severed-valleys.torch-bearing-villager
+  - npc.severed-valleys.valley-village-militia-captain
+  - npc.severed-valleys.warden-kaelen-vane
+  - npc.severed-valleys.widow-ansel-vey
+  - npc.severed-valleys.woodsman-guard
+  creature_ids: []
+  faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  - faction.severed-valleys.ironwood-watch
+  - faction.severed-valleys.lantern-bearers
+  - faction.severed-valleys.oakhaven-council
+  - faction.severed-valleys.oakhaven-militia
+  - faction.severed-valleys.parish-of-the-dawn
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: ''
+  effective_from_event_id: null
+  source_references: []
+  notes: ''
+area_ids: []

@@ -1,0 +1,110 @@
+﻿schema_version: 2
+id: npc.severed-valleys.witch-elara-morn
+record_type: npc
+title: Witch Elara Morn
+aliases:
+- Elara Morn
+- The Sap-Weaver
+status: canon
+visibility: gm-only
+summary: Former master alchemist and blood-botanist excommunicated from the Eagle's Nest Physicians' College, currently bleeding the ancient Witching Tree in Blackthorne Hollow to distill immortal restorative sap.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Witch Elara Morn
+- Elara Morn
+- The Sap-Weaver
+- Eagle's Nest
+- Physicians' College
+- Bleeding Witching Tree
+- Blackthorne Hollow
+- Mage
+- Druid
+- 5N_001_Elara_Lucid.png
+- SV_046_Orlana_Deepwood_Herbalist.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+- SV_153_Witch_Xalythra_Nerezza.png
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.brannic-cole
+- npc.severed-valleys.brother-malcor
+- npc.severed-valleys.dorrin-slatehand
+- npc.severed-valleys.lord-vaelen
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-witch-elara-morn
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Witch Elara Morn, The Sap-Weaver (WT-04)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest regional reassignment
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Promoted from draft stub to authoritative canonical record for Witch Elara Morn in Eagle's Nest.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Token 5N_001_Elara_Lucid.png / SV_046_Orlana_Deepwood_Herbalist.png backed. Voiceover audio suite fully generated in C:/Work/DungeonDraft/Maps/2/witch-tree/audio/Witch_Elara_Morn.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Blood-botanist, hedge-witch, excommunicated master apothecary
+  narrative_roles:
+  - primary regional antagonist / parley boss
+  - alchemical scholar
+  - ritualist
+  distinguishing_features:
+  - Pale, severe woman with dark hair woven with dried mountain herbs, intense dark eyes, hands stained crimson with ironwood sap, wearing embroidered scholar robes pinned with bone needles.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Expelled from the Eagle's Nest Physicians' College after using banned blood-grafting rites in attempts to cure terminal diseases. Discovered the location of the First Cairn in mountain archives and set up her ritual camp in Blackthorne Hollow.
+knowledge:
+  public_facts:
+  - Occupies the stone-ringed barrow mound at Blackthorne Hollow, harvesting glowing red sap from the Bleeding Witching Tree.
+  - Pays Brannic Cole's highwaymen 100 gp daily to secure the canyon perimeter against travelers and bailiffs.
+  gm_only_facts:
+  - Believes the "Heart-Amber" inside Lord Vaelen's tomb will halt mortal aging and decay permanently.
+  - Chained master mason Dorrin Slatehand to the tomb door because her spells could not breach the cold-iron mortar.
+  secrets:
+  - Completely blind to the fact that her iron taps are enraging the barrow spirit and locking the root-doors shut.
+presentation:
+  personality: Fanatically obsessive, intellectually arrogant, cold but articulate; dismisses ancient curses as mere peasant superstition.
+  motivations:
+  - Conquer physical mortality and compile the ultimate botanical panacea, regardless of moral cost.
+  voice_notes: Sharp, cultured scholar's articulation laced with fanatical intensity; piercing and commanding.
+  appearance: Slender woman in stained physician-coven robes, holding a gnarl-wood staff tipped with a glowing sap-amber orb.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Mage (CR 6, AC 15 with Mage Armor, HP 40, Staff of Crimson Sap [Wand of Entangle + Blight/Vampiric Touch charges], Spellcasting DC 14).
+  stat_block_ids: []
+voice:
+  model_id: '66502a6575d74d5d824d35e4b8c95289'

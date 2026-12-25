@@ -1,0 +1,78 @@
+schema_version: 2
+id: creature.severed-valleys.gar-deshah
+record_type: creature
+title: Gar-DeShah
+aliases:
+- Gar-DeShah
+status: canon
+visibility: gm-only
+summary: Ancient cosmic shadow predator with multifaceted void eyes that hunts across
+  planar boundaries.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Gar-DeShah
+- aberration
+- bestiary
+- SVB_010_Gar_DeShah.png
+tags:
+- creature
+- aberration
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-gar-deshah
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: authoring
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Severed Valleys Bestiary
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations: []
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Token source: SVB_010_Gar_DeShah.png (assets/tokens/beasts/SVB_010_Gar_DeShah.png).'
+identity:
+  creature_kind: unique
+  parent_creature_id: null
+  classification: aberration
+  sapience_notes: Instinctual predator
+  distinguishing_features:
+  - Multi-faceted void eyes
+  - Shifting shadow tentacles
+  - Gravity-bending aura
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - forest
+  - swamp
+  diet: Eldritch energy and dimensional travelers.
+  behavior: Distorts local gravity and bends line-of-sight to terrorize prey.
+  society: Solitary
+  corruption_notes: Warped by necrotic fog.
+  harvested_material_item_ids: []
+mechanics:
+  system: dnd5e
+  dossier_status: complete
+  stat_block_references:
+  - 5e Core SRD
+  tactical_roles:
+  - striker
+  abilities:
+  - Darkvision 60ft
+  weaknesses:
+  - Radiant damage

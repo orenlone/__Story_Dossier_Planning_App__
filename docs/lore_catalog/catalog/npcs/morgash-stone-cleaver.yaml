@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.morgash-stone-cleaver
+record_type: npc
+title: Morgash Stone-Cleaver
+aliases:
+- Morgash Stone-Cleaver
+status: canon
+visibility: internal
+summary: 'Morgash Stone-Cleaver — Master of the heavy mechanical cargo hoist connecting the valley smuggling routes to the fortress. in Map 1D-v1 (Upper Hoist Winch Platform & Cliff Edge).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Morgash Stone-Cleaver
+- SV_183_Morgash_Stone_Cleaver.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-morgash-stone-cleaver
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-morgash-stone-cleaver
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Morgash Stone-Cleaver
+  lineage: 'Orc Woman (she/her), massive muscular build, shaved skull with ridge scars'
+  occupation: 'Master of the heavy mechanical cargo hoist connecting the valley smuggling routes to the fortress.'
+  location: 'Map 1D-v1 (Upper Hoist Winch Platform & Cliff Edge)'
+appearance:
+  visual_description: 'Master of the heavy mechanical cargo hoist connecting the valley smuggling routes to the fortress. (Orc Woman (she/her), massive muscular build, shaved skull with ridge scars). Depicted in token SV_183_Morgash_Stone_Cleaver.png.'
+personality:
+  traits: 'Boisterous, brutal, loves the high winds and vertigo; regards anyone unable to stand on the cliff edge without vomiting as weak meat.'
+background:
+  history: 'Commanded mountain logistics for mercenary bands before Sula hired her to operate the great wooden hoist platform over Needlewash Gorge. Can operate the winch ratchets blindfolded in a blizzard.'
+voice:
+  model_id: '8a80677072fe4c4887c157c0bccd82a1'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

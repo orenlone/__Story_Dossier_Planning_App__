@@ -1,0 +1,62 @@
+id: 15
+name: Click a destination and follow a route
+technicalName: Right-Click RTS Token Movement
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/015-right-click-rts-token-movement.md
+aliases:
+- right click
+- RTS
+- pathing
+- move to point
+description: 'Replaces drag-and-drop movement with fluid real-time RTS right-click steering. Pattern:
+  Real-time click-to-steer tokens.'
+howToUse: Right-click an open destination in Top-down view. The player follows an A* route until you take
+  over the controls.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Weighted flow-field follower
+  workspacePath: src/core/grid.ts
+  entryPoints:
+  - Grid.followField
+  - Grid.lowestNeighbor
+  language: typescript
+  snippet: |
+    public followField(
+      actor: Point2D,
+      target: Point2D,
+      dist: Uint16Array,
+      speed: number,
+      dt: number,
+      radiusPx = 8,
+      prefer = 0,
+      ignoreGates = false
+    ): number {
+      const i = this.index(actor.x, actor.y);
+      const j = this.lowestNeighbor(i, dist, prefer, ignoreGates);
+      const here = this.cellCenter(i);
+      const next = this.cellCenter(j);
+      const centerSnap = Math.max(4, this.tileSize * 0.16);
+      const tx = j === i ? target.x : next.x === here.x ? here.x : Math.abs(actor.y - here.y) > centerSnap ? here.x : next.x;
+      const ty = j === i ? target.y : next.y === here.y ? here.y : Math.abs(actor.x - here.x) > centerSnap ? here.y : next.y;
+      const dx = tx - actor.x;
+      const dy = ty - actor.y;
+      const len = Math.hypot(dx, dy);
+      const move = Math.min(len, speed * dt);
+      if (len > 0.1 && (j !== i || dist[i] === 0)) {
+        this.moveSlide(actor, actor.x + (dx / len) * move, actor.y + (dy / len) * move, radiusPx, ignoreGates);
+      }
+    // ...
+chimera: []
+demos:
+- hollow-gate

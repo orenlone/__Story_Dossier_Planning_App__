@@ -1,0 +1,96 @@
+id: 47
+name: Carry footsteps around walls or route a crowd
+technicalName: Flow Fields & Wall-Wrapping Sound Dijkstra Map
+tier: A
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/047-footsteps-around-walls.md
+overlapsWith:
+- 118
+- 119
+- 122
+overlapGuide: 'Core Dijkstra flow-field & sound-cost engine. Pair with #118 to reject wall edits that
+  break routes, #119 for smooth corner steering, and #122 to inspect multi-stance sound budgets.'
+aliases:
+- sound circle
+- footstep ripple
+- sound ripple
+- hear footsteps around corners
+- sound around walls
+- dampen sound
+- acoustic field
+- route around rocks
+- Dijkstra
+- navigation
+description: Propagate a footstep through open tiles using terrain costs and walls. The visible ripple
+  only marks the pulse origin for the player. The weighted Dijkstra sound grid (`propagateSound` in Reedwater
+  Run and `Grid.field` in the field demos) supplies the routed cost around walls that determines whether
+  a guard hears the noise. The same weighted grid can also route a crowd around cover.
+howToUse: Open Reedwater Run (presentation/games-2.html#swamp) and click Compare footsteps. At the fixed
+  test points on opposite sides of the rock, the routed path costs 16. Walking has a budget of 14 (unheard),
+  sprinting has a budget of 19 (heard), and sneaking emits no step pulse (budget 0, unheard). Toggle Sound
+  field to inspect the live spread, and click Test splash to emit a manual 19-cost pulse. In The Gilded
+  Lock (presentation/field-demos.html#heist), aim and press Q to toss a pebble, then inspect Sound costs,
+  Guard routes, and the event log.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Shared weighted Dijkstra flow field (src/core/grid.ts)
+  workspacePath: src/core/grid.ts
+  entryPoints:
+  - Grid.computeField
+  - Grid.followField
+  - Grid.lowestNeighbor
+  language: typescript
+  snippet: |
+    public computeField(
+      originIdx: number,
+      budget = this.size * 3,
+      kind: 'move' | 'sound' = 'move',
+      out?: Uint16Array,
+      ignoreGates = false
+    ): Uint16Array {
+      const dist = out && out.length === this.size ? out : new Uint16Array(this.size);
+      dist.fill(UNREACHABLE);
+      const ox = originIdx % this.cols;
+      const oy = Math.floor(originIdx / this.cols);
+      if (this.isSolid(ox, oy, ignoreGates)) return dist;
+
+      const maxCost = Math.min(Math.ceil(budget), this.size * 3);
+      const buckets: number[][] = Array.from({ length: maxCost + 1 }, () => []);
+      dist[originIdx] = 0;
+      buckets[0].push(originIdx);
+
+      for (let cost = 0; cost <= maxCost; cost++) {
+        const bucket = buckets[cost];
+        if (!bucket.length) continue;
+        for (let b = 0; b < bucket.length; b++) {
+          const i = bucket[b];
+          if (dist[i] !== cost) continue;
+    // ...
+- label: Reedwater sound propagation & multi-stance comparison
+  workspacePath: src/games/reedwater/sim.ts
+  entryPoints:
+  - emitSoundPulse
+  - runFootstepComparison
+  - stepReedwater
+- label: Gilded Lock sentry hearing & alarm propagation
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints:
+  - emitSound
+  - raiseAlarm
+  - stepGildedLock
+chimera: []
+demos:
+- reedwater
+- gilded-lock
+- briarwatch
+- relay-siege

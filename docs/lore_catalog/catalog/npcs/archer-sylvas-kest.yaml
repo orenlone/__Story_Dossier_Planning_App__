@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.archer-sylvas-kest
+record_type: npc
+title: Archer Sylvas Kest
+aliases:
+- Archer Sylvas Kest
+status: canon
+visibility: internal
+summary: 'Archer Sylvas Kest — High-angle marksman watching the trail approaches and the hoist platform. in Map 1D-v1 (Upper Stone Rampart & Cliff Bastion).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Archer Sylvas Kest
+- SV_184_Archer_Sylvas_Kest.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-archer-sylvas-kest
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-archer-sylvas-kest
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Archer Sylvas Kest
+  lineage: 'Wood Elf Man (he/him), composite longbow, alpine leathers'
+  occupation: 'High-angle marksman watching the trail approaches and the hoist platform.'
+  location: 'Map 1D-v1 (Upper Stone Rampart & Cliff Bastion)'
+appearance:
+  visual_description: 'High-angle marksman watching the trail approaches and the hoist platform. (Wood Elf Man (he/him), composite longbow, alpine leathers). Depicted in token SV_184_Archer_Sylvas_Kest.png.'
+personality:
+  traits: 'Aloof, calm, calculates wind drift constantly; ignores small talk.'
+background:
+  history: 'Former canopy scout from the deep vales who took mercenary coin to guard the high mountain passes.'
+voice:
+  model_id: '6e294c216f1e4b4c94449341a5db5da9'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

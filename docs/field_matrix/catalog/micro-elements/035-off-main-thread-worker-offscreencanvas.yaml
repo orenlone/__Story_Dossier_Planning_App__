@@ -1,0 +1,36 @@
+id: 35
+name: Draw radar in a background worker
+technicalName: Off-Main-Thread Worker + OffscreenCanvas
+tier: C
+domain: engine-sync
+track: standalone-worker
+coverage: Implemented
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/035-off-main-thread-worker-offscreencanvas.md
+foundryNote: OffscreenCanvas background worker rendering cannot share Foundry's main-thread PIXI.Application
+  stage and requires isolation headers for zero-copy paths.
+overlapsWith:
+- 26
+- 34
+- 74
+overlapGuide: Useful in Standalone games with heavy secondary canvas/radar views. On Foundry, render overlays
+  on Foundry PIXI layers (#7) or the DOM HUD (#74).
+aliases:
+- OffscreenCanvas
+- worker render
+- radar inset
+description: 'Isolates heavy rendering from DOM/HUD; checks crossOriginIsolated and falls back to transferable
+  buffers. Pattern: 3×–9× render lift; auto-degrades cleanly.'''
+howToUse: Do not select for Foundry VTT builds (OffscreenCanvas background worker rendering cannot share
+  Foundry's main-thread PIXI.Application stage and requires isolation headers for zero-copy paths.). Use
+  in standalone builds when appropriate.
+portabilityNotes: OffscreenCanvas background worker rendering cannot share Foundry's main-thread PIXI.Application
+  stage and requires isolation headers for zero-copy paths.
+code:
+- label: Catalog spec (035-off-main-thread-worker-offscreencanvas.md)
+  workspacePath: catalog/elements/035-off-main-thread-worker-offscreencanvas.md
+  entryPoints: []
+chimera: []
+demos: []

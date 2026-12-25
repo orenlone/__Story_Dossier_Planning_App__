@@ -1,0 +1,84 @@
+schema_version: 2
+id: asset.severed-valleys.token-hessa-lorn
+record_type: asset
+title: Token — Hessa Lorn
+aliases:
+- SV_078_Baker_Hessa_Lorn.png
+- SV_054_Lorn.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Hessa Lorn. Visual evidence:
+  An East Asian-featured human woman with black hair, a red hood, dark work clothes,
+  and a large wood axe for oven fuel and defense.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Hessa Lorn
+- oakhaven-townspeople-artisans-and-farmers
+- graphic token
+- SV_078_Baker_Hessa_Lorn.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-oakhaven-townspeople-and-trades
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.hessa-lorn
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_054_Lorn.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 86d232b69e12775fc8c019d4aa4a499a91420633a7dddacdc8e5e34109a316c2'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_054_Lorn.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_054_Lorn.png. Original intake SHA-256: 86d232b69e12775fc8c019d4aa4a499a91420633a7dddacdc8e5e34109a316c2.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_078_Baker_Hessa_Lorn.png
+  media_type: image/jpeg
+  sha256: 86d232b69e12775fc8c019d4aa4a499a91420633a7dddacdc8e5e34109a316c2
+  byte_size: 793863
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.hessa-lorn
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

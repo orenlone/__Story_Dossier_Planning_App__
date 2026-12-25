@@ -1,0 +1,69 @@
+schema_version: 2
+id: item.severed-valleys.chasms-edge
+record_type: item
+title: Chasm's Edge
+aliases: []
+status: draft
+visibility: gm-only
+summary: The double-bitted felling axe carried by Warden Kaelen Vane.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Chasm's Edge
+- weapon
+tags:
+- item
+- weapon
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Warden Kaelen Vane
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+item:
+  identity:
+    item_kind: weapon
+    unique: true
+    rarity_or_significance: Named personal weapon.
+    creator_ids: []
+  ownership:
+    current_owner_ids: []
+    current_location_ids: []
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: ''
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: ''
+  adventure_functions: []

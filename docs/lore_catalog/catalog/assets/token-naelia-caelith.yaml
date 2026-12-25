@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-naelia-caelith
+record_type: asset
+title: Token — Naelia Caelith
+aliases:
+- SV_167_Naelia_Caelith.png
+status: canon
+visibility: internal
+summary: Accepted canonical NPC token for Naelia Caelith (High Elf Woman; pack-mule and draft-beast wrangler, harness repair specialist.).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Naelia Caelith
+- SV_167_Naelia_Caelith.png
+- graphic token
+- Set 1 Vey Fortress
+- Talon Outpost
+- The Vael Chronicles
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.naelia-caelith
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_167_Naelia_Caelith.png
+  ingestion_batch_ids:
+  - ingest-20261111-batch-4-vael-chronicles-1
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Ingested into tektos-lite and Lore Catalog token libraries for The Vael Chronicles #1 as High Elf Woman Naelia Caelith.
+  notes: 'Authoritative runtime filename: SV_167_Naelia_Caelith.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_167_Naelia_Caelith.png
+  media_type: image/png
+  sha256: 28c2ea196aa3ae2a1fa917ccc299c2f002f427ee9bba13e6e1c277ec040ec2fa
+  byte_size: 6642544
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.naelia-caelith
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

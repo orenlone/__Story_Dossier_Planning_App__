@@ -1,0 +1,35 @@
+id: 64
+name: Approximate bounce light around obstacles
+technicalName: 2D Radiance Cascades Global Illumination
+tier: C
+domain: shaders-visuals
+track: standalone-shader
+coverage: Approximation
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/064-2d-radiance-cascades-global-illumination.md
+foundryNote: Custom 2D Radiance Cascades global illumination conflicts with and duplicates Foundry VTT's
+  native PIXI lighting & fog-of-war pipeline.
+overlapsWith:
+- 48
+- 63
+overlapGuide: 'Depends on #63 JFA distance fields for Standalone 2D GI. On Foundry, lean on Foundry native
+  lights + #48 guard vision cones.'
+aliases:
+- radiance cascades
+- global illumination
+- light bands
+description: 'Real-time 2D global illumination with soft colored bounce light and penumbras in GLSL/WebGL.
+  Pattern: Multi-resolution probe 2D GI.'''
+howToUse: Do not select for Foundry VTT builds (Custom 2D Radiance Cascades global illumination conflicts
+  with and duplicates Foundry VTT's native PIXI lighting & fog-of-war pipeline.). Use in standalone builds
+  when appropriate.
+portabilityNotes: Custom 2D Radiance Cascades global illumination conflicts with and duplicates Foundry
+  VTT's native PIXI lighting & fog-of-war pipeline.
+code:
+- label: Catalog spec (064-2d-radiance-cascades-global-illumination.md)
+  workspacePath: catalog/elements/064-2d-radiance-cascades-global-illumination.md
+  entryPoints: []
+chimera: []
+demos: []

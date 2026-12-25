@@ -1,0 +1,58 @@
+schema_version: 2
+id: npc.severed-valleys.sentry-lin-kett
+record_type: npc
+title: Sentry Lin Kett
+aliases:
+- Sentry Lin Kett
+status: canon
+visibility: internal
+summary: Sentry Lin Kett — Front sentry and checkpoint challenger. in Map 1A-v3, Room
+  1 (Exterior Gatehouse Checkpoint & Murder Hole Approach).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Sentry Lin Kett
+- SV_176_Sentry_Lin_Kett.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-sentry-lin-kett
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-sentry-lin-kett
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Sentry Lin Kett
+  lineage: Human Woman (she/her), East Asian alpine mercenary
+  occupation: Front sentry and checkpoint challenger.
+  location: Map 1A-v3, Room 1 (Exterior Gatehouse Checkpoint & Murder Hole Approach)
+  ancestry_or_species: Human (East Asian)
+  pronouns: she/her
+appearance:
+  visual_description: Front sentry and checkpoint challenger. (Human Woman (she/her),
+    East Asian alpine mercenary). Depicted in token SV_176_Sentry_Lin_Kett.png.
+personality:
+  traits: Cynical, blunt mountain mercenary sentry. Sizes up visitors instantly; challenges
+    with the security/supplies check.
+background:
+  history: Hired by Captain Holt three months ago when Sula Vahn began recruiting
+    extra muscle. Cares only about getting paid and surviving her shift without boiler
+    steam scalding her. Younger sister to Crimson Synod witch-hunter Sorya Kett.
+voice:
+  model_id: 3529c2d6bf8748b3ba93f41d3940f8b3
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

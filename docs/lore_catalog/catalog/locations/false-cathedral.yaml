@@ -1,0 +1,110 @@
+schema_version: 2
+id: location.severed-valleys.false-cathedral
+record_type: location
+title: The False Cathedral
+aliases:
+- The Sanguine Reliquary
+- The Blood Temple
+- Blood Temple
+status: canon
+visibility: gm-only
+summary: Monumental pre-Shattering Agromantic temple vault carved directly into the
+  cavernous mountain face at the summit of Reliquary Road, containing an abyssal portal,
+  power structures, and cult altars.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+area_ids: []
+keywords:
+- The False Cathedral
+- The Sanguine Reliquary
+- Reliquary Road
+- Northern Alpine Heights
+- temple
+- abyssal portal
+- cult altar
+tags:
+- location
+- dungeon
+- reliquary
+- reliquary-road
+- northern-alpine-heights
+canon_dependencies:
+- location.severed-valleys.reliquary-road
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Sanguine Reliquaries
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 4. THE SANGUINE RELIQUARY
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Regional Map of the Reliquary Road and Severed Valleys source manuscripts
+  created_or_acquired: '2026-10-11'
+  ownership_or_license: operator-owned
+  source_asset_id: null
+  transformations:
+  - Structured from authoritative alpine map.
+  - Merged duplicate sanguine-reliquary record into false-cathedral.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+geography:
+  location_kind: dungeon
+  parent_location_id: location.severed-valleys.reliquary-road
+  child_location_ids:
+  - location.severed-valleys.sanguine-reliquary-cathedral
+  - location.severed-valleys.sanguine-reliquary-portal-sanctum
+  - location.severed-valleys.sanguine-reliquary-torture-chamber
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes:
+  - name: slate mountain
+    role: primary
+    notes: Alpine slate cliffs and high plateaus.
+  access_notes: Reachable via the steep mountain switchbacks.
+  spatial_notes: ''
+population:
+  resident_ids:
+  - npc.severed-valleys.arch-agromancer-ghost
+  creature_ids: []
+  faction_ids:
+  - faction.severed-valleys.agromancers
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: Monumental colonnaded temple carved directly into the cavernous mountain
+    face.
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

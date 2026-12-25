@@ -1,0 +1,124 @@
+schema_version: 2
+id: npc.severed-valleys.dfa-surveyor-apprentice
+record_type: npc
+title: Mireya Sol, DFA Surveyor Apprentice
+aliases:
+- DFA Surveyor Apprentice
+status: canon
+visibility: gm-only
+summary: Mireya is Nia Okoye's apprentice, trusted to reconcile hand-drawn maps after
+  Shroud distortions.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- DFA Surveyor Apprentice
+- surveyor apprentice
+- Mireya Sol, DFA Surveyor Apprentice
+- DFA surveyor apprentice
+- Human
+- SV_020_DFA_Surveyor_Apprentice.png
+- Blackwood Basin Volume 1
+tags:
+- npc
+- group-department-of-forbidden-archaeology
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-dfa-surveyor-apprentice
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: DFA Surveyor Apprentice
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: DFA surveyor apprentice
+  narrative_roles:
+  - surveyor apprentice
+  - DFA surveyor apprentice
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A young light-brown-skinned human woman with dark hair tied back, a practical
+    field coat, and a round brass map-and-measurement instrument.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Mireya is Nia Okoye's apprentice, trusted to reconcile hand-drawn
+    maps after Shroud distortions.
+knowledge:
+  public_facts:
+  - She discovered that maps made from shared memory remain stable longer than solitary
+    surveys.
+  gm_only_facts:
+  - 'Mireya is Nia Okoye''s apprentice, trusted to reconcile hand-drawn maps after
+    Shroud distortions. Consensus Map: after 1 minute comparing accounts, grant advantage
+    on the group''s next navigation check.'
+  secrets:
+  - One corrected map reveals a room inside Thorne's Folly that the building does
+    not physically contain.
+presentation:
+  personality: Curious, diligent, and unwilling to hide an error behind seniority.
+  motivations:
+  - Fulfill the obligations of DFA surveyor apprentice without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Bright, careful speech; says “show me” whenever a claim can be tested.
+  appearance: A young light-brown-skinned human woman with dark hair tied back, a
+    practical field coat, and a round brass map-and-measurement instrument.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Human. Class/archetype: Expert Sidekick. CR 1; AC 13; HP 27;
+    speed 30 ft.; PB +2. STR 10, DEX 14, CON 12, INT 14, WIS 14, CHA 13. Saves: Dex
+    +4, Wis +4. Skills: Insight +4, Investigation +4, Perception +4, one occupation
+    skill +6. Traits: Canny Professional: expertise with the tools of the NPC''s occupation.
+    Actions: Shortsword or staff +4 (1d6+2); Helpful Direction (bonus action, ally
+    gains 1d4 on next check). Signature feature: Consensus Map: after 1 minute comparing
+    accounts, grant advantage on the group''s next navigation check. Languages: Common
+    plus one language appropriate to family or profession. Token source: SV_020_DFA_Surveyor_Apprentice.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

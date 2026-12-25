@@ -1,0 +1,30 @@
+id: 104
+name: Separate Foundry GM controls from disposable prototype harness controls
+technicalName: GM-Only vs. Temporary Prototype Control Isolation
+tier: A
+domain: ui-hud
+track: foundry-pattern
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/104-gm-only-vs-temporary-prototype-control-isolation.md
+overlapsWith:
+- 86
+- 105
+overlapGuide: 'Structural boundary isolating #86 theme/prototype controls and #105 Dev drawer so export
+  to Foundry requires zero UI surgery.'
+description: 'Separates Foundry GM-permissioned tools (`#gm-controls-box`: theme switcher, guard routes,
+  stage pauses, SFX/Amb/Pause/Reset) from disposable development harness controls (`#temp-throwaway-box`:
+  Game List, Catalog & Recipes, Dev drawer) for clean Foundry export.'
+howToUse: Gate `#gm-controls-box` on `game.user.isGM` in Foundry and strip `#temp-throwaway-box` completely
+  in production Foundry/Owlbear builds.
+code:
+- label: 2.0 reference (PlayerHudPanel.tsx)
+  workspacePath: src/styles/gilded-lock/PlayerHudPanel.tsx
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

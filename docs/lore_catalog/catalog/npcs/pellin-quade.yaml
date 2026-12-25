@@ -1,0 +1,141 @@
+schema_version: 2
+id: npc.severed-valleys.pellin-quade
+record_type: npc
+title: Pellin Quade
+aliases:
+- DFA Gnome Engineer Pellin Quade
+status: canon
+visibility: gm-only
+summary: Pellin builds survey instruments robust enough for mud, cold, and Shroud distortion.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Pellin Quade
+- DFA Gnome Engineer Pellin Quade
+- instrument engineer
+- DFA instrument engineer
+- Rock Gnome
+- Blackwood Basin Volume 1
+- SV_067_Pellin_Quade_DFA_Gnome_Engineer.png
+tags:
+- npc
+- group-department-of-forbidden-archaeology
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-pellin-quade
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Pellin Quade
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 8: Thorne’s Fog Recorder > NPCs and Factions > Pellin Quade'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 31: The Kabbalistic Gears > NPCs and Factions > Pellin Quade'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 38: The Inversion Obelisk > NPCs and Factions > Pellin Quade'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 42: Elias Thorne’s Journal > NPCs and Factions > Pellin Quade'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 64: The Geometry of the Shroud > NPCs and Factions > Pellin Quade'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 65: The Siphon’s Toll > NPCs and Factions > Pellin Quade'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 68: The Void-Counter > NPCs and Factions > Pellin Quade'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Rock Gnome
+  species_id: null
+  occupation: DFA instrument engineer
+  narrative_roles:
+  - instrument engineer
+  - DFA instrument engineer
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A copper-brown rock gnome woman with a compact build, expressive rounded face, dark curly hair, pointed gnome ears, white field shirt, leather harness, DFA medallion, calipers, and an actively calibrated brass survey instrument.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Pellin builds survey instruments robust enough for mud, cold, and Shroud distortion.
+knowledge:
+  public_facts:
+  - Her instruments include failure indicators that ordinary operators can understand without arcane training.
+  gm_only_facts:
+  - 'Pellin builds survey instruments robust enough for mud, cold, and Shroud distortion. Calibration Pulse: reveal invisible magical effects within 20 feet and grant advantage to disable one.'
+  secrets:
+  - A device built from Elias's notes has started drawing a map of relationships rather than places.
+presentation:
+  personality: Inventive, sociable, and relentlessly empirical.
+  motivations:
+  - Fulfill the obligations of DFA instrument engineer without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Friendly workshop chatter; narrates tests so everyone can challenge the result.
+  appearance: A copper-brown rock gnome woman with a compact build, expressive rounded face, dark curly hair, pointed gnome ears, white field shirt, leather harness, DFA medallion, calipers, and an actively calibrated brass survey instrument.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Rock Gnome. Class/archetype: Artificer (Artillerist). CR 4; AC 17; HP 66; speed 30 ft.; PB +2. STR 10, DEX 14, CON 16, INT 18, WIS 13, CHA 11. Saves: Con +5, Int +6. Skills: Arcana +6, Investigation +6, Perception +3; two tool expertises. Traits: Infusions; Flash of Genius (3/day); Field Device. Actions: Repeating crossbow +4 (1d8+2); device discharge +6 (2d8 force); repair 2d8+4. Signature feature: Calibration Pulse: reveal invisible magical effects within 20 feet and grant advantage to disable one. Languages: Common, Gnomish. Token source: SV_067_Pellin_Quade_DFA_Gnome_Engineer.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

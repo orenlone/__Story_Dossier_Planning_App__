@@ -1,0 +1,52 @@
+schema_version: 2
+id: npc.severed-valleys.joran-vane
+record_type: npc
+title: Joran Vane
+aliases:
+- Joran Vane
+status: canon
+visibility: internal
+summary: 'Joran Vane — Former Syndicate logistics factor seeking reliable contractors to rob Vey''s Fortress before the Synod purges it. in The Wayfarer''s Rest (Talon Outpost), corner booth near the cellar stairs.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Joran Vane
+- SV_164_Joran_Vane.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-joran-vane
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-joran-vane
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Joran Vane
+  lineage: 'Human Man (he/him), weathered highland stock'
+  occupation: 'Former Syndicate logistics factor seeking reliable contractors to rob Vey''s Fortress before the Synod purges it.'
+  location: 'The Wayfarer''s Rest (Talon Outpost), corner booth near the cellar stairs'
+appearance:
+  visual_description: 'Former Syndicate logistics factor seeking reliable contractors to rob Vey''s Fortress before the Synod purges it. (Human Man (he/him), weathered highland stock). Depicted in token SV_164_Joran_Vane.png.'
+personality:
+  traits: 'Cynical, meticulous, speaks in low raspy tones; constantly checks door latches and window sightlines. Distrusts zealots and bureaucrats alike.'
+background:
+  history: 'Ran ledger security for Trade-Factor Sula Vahn for four years until he discovered the Syndicate was bringing aberrant specimens and bound captives through the sub-vaults. Slipped out during a high-pass blizzard with copies of the fortress airway maps and hoist winch schedules.'
+voice:
+  model_id: '94f9d1fa29b441c1b445e7ebdadfee51'
+  character_voice_name: 'Angelo Bronte'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

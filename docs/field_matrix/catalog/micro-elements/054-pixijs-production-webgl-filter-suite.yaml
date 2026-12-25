@@ -1,0 +1,35 @@
+id: 54
+name: Apply glow, warp, or a retro screen filter
+technicalName: PixiJS Production WebGL Filter Suite
+tier: B
+domain: shaders-visuals
+track: pixi-renderer
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/054-pixijs-production-webgl-filter-suite.md
+overlapsWith:
+- 55
+- 56
+overlapGuide: 'Use #54/#56 lightweight PIXI filters in Foundry; #55 multi-pass CRT-Royale is Standalone-only.'
+aliases:
+- post processing
+- WebGL filters
+- bloom
+description: 'Drop-in PixiJS GLSL fragment filters for impact shockwaves, neon bloom, motion blur, and
+  retro CRT modes. Pattern: CRT, Bloom, Shockwave, Blur, Twist.'
+howToUse: Switch on Bloom or CRT for WebGL scene-wide filters. Maze Glow / warp also distorts the picture
+  during the gate motion.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (054-pixijs-production-webgl-filter-suite.md)
+  workspacePath: catalog/elements/054-pixijs-production-webgl-filter-suite.md
+  entryPoints: []
+chimera: []
+demos: []

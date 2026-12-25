@@ -1,0 +1,75 @@
+schema_version: 2
+id: creature.severed-valleys.relic-guard
+record_type: creature
+title: Relic Guard
+aliases: []
+status: draft
+visibility: gm-only
+summary: An ancient skeletal knight associated with the barrows of the Golden Valley.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Relic Guard
+- undead
+tags:
+- creature
+- bestiary
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-relic-guard
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Relic Guard
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  creature_kind: variant
+  parent_creature_id: null
+  classification: undead
+  sapience_notes: Not established by the current sources.
+  distinguishing_features: []
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.severed-valleys
+  biome_tags: []
+  diet: ''
+  behavior: Guards ancient relics and burials.
+  society: ''
+  corruption_notes: ''
+  harvested_material_item_ids: []
+mechanics:
+  system: None
+  dossier_status: draft
+  stat_block_references:
+  - 'Source comparison: barrow wight'
+  tactical_roles: []
+  abilities: []
+  weaknesses: []

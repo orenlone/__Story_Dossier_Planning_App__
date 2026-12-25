@@ -1,0 +1,83 @@
+schema_version: 2
+id: item.severed-valleys.veys-scroll-of-sword-diffusion
+record_type: item
+title: "Vey's Scroll of Sword Diffusion"
+aliases:
+- "Scroll of Sword Diffusion"
+status: canon
+visibility: gm-only
+summary: "A ward-disjunction scroll provided by Magister Aurel Vey in 1C-v1 that diffuses the Animated Flying Longswords in 1G-v1 (Room G05), allowing the party to claim the longswords and dip them in the western runoff water (G03) to kill the Fire Beetles (G04)."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- "Vey's Scroll of Sword Diffusion"
+- "Animated Flying Longswords"
+- "Fire Beetles"
+- "Vey's Fortress"
+tags:
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.aurel-vey
+- location.severed-valleys.veys-dungeon
+- map.severed-valleys.1c-v1
+- map.severed-valleys.1g-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1c-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: operator-ruling
+  notes: Operator ruling establishing Vey's Scroll of Sword Diffusion connecting 1C-v1 and 1G-v1.
+- source_path: catalog/maps/1g-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: operator-ruling
+  notes: Operator ruling establishing the sword diffusion and runoff-water Fire Beetle puzzle in 1G-v1.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1c-v1.yaml
+  - catalog/maps/1g-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator lore ruling on 1G-v1 Animated Flying Longswords and Fire Beetles
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical item record for Vey's Scroll of Sword Diffusion per operator ruling.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Given by Magister Aurel Vey in 1C-v1 to diffuse the Animated Flying Longswords in 1G-v1 (Room G05)."
+item:
+  identity:
+    item_kind: "Arcane scroll"
+    unique: true
+    rarity_or_significance: Source-described puzzle key item
+    creator_ids:
+    - npc.severed-valleys.aurel-vey
+  ownership:
+    current_owner_ids:
+    - npc.severed-valleys.aurel-vey
+    current_location_ids:
+    - location.severed-valleys.veys-dungeon
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: "Prepared by Magister Vey to pacify the ancient elven animated guardian blades in the 1G-v1 vault."
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: "Reading the scroll in 1G-v1 Room G05 diffuses the animation enchantments on the Animated Flying Longswords so they drop harmlessly into the party's hands. Dipping those diffused longswords into the runoff water on the West side of 1G-v1 (G03) quenches and empowers the blades to kill the Fire Beetles in G04."
+  adventure_functions:
+  - "Cross-map puzzle key connecting Magister Vey in 1C-v1 to the Animated Flying Longswords (G05), western runoff water (G03), and Fire Beetles (G04) in 1G-v1."

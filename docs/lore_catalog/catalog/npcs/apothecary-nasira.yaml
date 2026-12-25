@@ -1,0 +1,126 @@
+schema_version: 2
+id: npc.severed-valleys.apothecary-nasira
+record_type: npc
+title: Apothecary Na'sira
+aliases:
+- Na'sira
+status: canon
+visibility: gm-only
+summary: Na'sira runs Oakhaven's dispensary and studies how local plants change near
+  Shroud faults.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Apothecary Na'sira
+- Na'sira
+- apothecary
+- apothecary and poison-reader
+- Human
+- Blackwood Basin Volume 1
+- SV_041_Apothecary_Nasira_The_Old_Herbal_Dispensary.png
+tags:
+- npc
+- group-oakhaven-townspeople-and-trades
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-apothecary-nasira
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Apothecary Na'sira
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: apothecary and poison-reader
+  narrative_roles:
+  - apothecary
+  - apothecary and poison-reader
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - An East Asian-featured human woman with dark hair in a high bun, layered purple
+    work clothes, and a glowing blue-violet potion held in both hands.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids:
+  - relationship.severed-valleys.orla-and-nasira-mentorship
+  event_ids: []
+  chronology_notes: Na'sira runs Oakhaven's dispensary and studies how local plants
+    change near Shroud faults.
+knowledge:
+  public_facts:
+  - She supplies the Parish clinic, Watch antidote kits, and coded warning dyes for
+    Lantern crews.
+  gm_only_facts:
+  - 'Na''sira runs Oakhaven''s dispensary and studies how local plants change near
+    Shroud faults. Measured Dose: heal 2d8+4 or neutralize one poison after identifying
+    its source.'
+  secrets:
+  - One medicinal fungus can temporarily restore a memory taken by the Shroud but
+    transfers a different memory away.
+presentation:
+  personality: Precise, discreet, and impatient with remedies that rely on mystique
+    instead of dosage.
+  motivations:
+  - Fulfill the obligations of apothecary and poison-reader without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Measured clinical tone; asks about food, sleep, and exposure before
+    symptoms.
+  appearance: An East Asian-featured human woman with dark hair in a high bun, layered
+    purple work clothes, and a glowing blue-violet potion held in both hands.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Human. Class/archetype: Artificer (Alchemist). CR 4; AC 17;
+    HP 66; speed 30 ft.; PB +2. STR 10, DEX 14, CON 16, INT 18, WIS 13, CHA 11. Saves:
+    Con +5, Int +6. Skills: Arcana +6, Investigation +6, Perception +3; two tool expertises.
+    Traits: Infusions; Flash of Genius (3/day); Field Device. Actions: Repeating crossbow
+    +4 (1d8+2); device discharge +6 (2d8 force); repair 2d8+4. Signature feature:
+    Measured Dose: heal 2d8+4 or neutralize one poison after identifying its source.
+    Languages: Common plus one language appropriate to family or profession. Token
+    source: SV_041_Apothecary_Nasira_The_Old_Herbal_Dispensary.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

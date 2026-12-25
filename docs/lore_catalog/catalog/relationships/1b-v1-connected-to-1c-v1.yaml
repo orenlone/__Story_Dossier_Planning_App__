@@ -1,0 +1,66 @@
+schema_version: 2
+id: relationship.severed-valleys.1b-v1-connected-to-1c-v1
+record_type: relationship
+title: "1B-v1 ↔ 1C-v1"
+aliases: []
+status: canon
+visibility: gm-only
+summary: "B's northwest stairwell descends to C01."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- "1B-v1 ↔ 1C-v1"
+tags:
+- veys-dungeon
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1b-v1.yaml
+  ingestion_batch_id: ingest-20261101-veys-dungeon-maps
+  locator: map_data.synopsis and notes
+  evidence_kind: direct
+  notes: Maintained map connections include the owner's controlling C-G-H correction.
+- source_path: catalog/maps/1c-v1.yaml
+  ingestion_batch_id: ingest-20261101-veys-dungeon-maps
+  locator: map_data.synopsis and notes
+  evidence_kind: direct
+  notes: Maintained map connections include the owner's controlling C-G-H correction.
+claims: []
+relationship_type: connected-to
+subject_ids:
+- map.severed-valleys.1b-v1
+object_ids:
+- map.severed-valleys.1c-v1
+reciprocal: true
+reciprocal_type: connected-to
+start_event_id: null
+end_event_id: null
+point_of_view_id: null
+epistemic_status: objective
+details: "B's northwest stairwell descends to C01."
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1b-v1.yaml
+  - catalog/maps/1c-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  creator: ''
+  source: Owner-approved map definitions and connection corrections
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Represented the supported connection using the existing relationship record type.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+

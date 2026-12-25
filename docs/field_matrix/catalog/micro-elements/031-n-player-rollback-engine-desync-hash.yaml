@@ -1,0 +1,39 @@
+id: 31
+name: Check that multiple views agree after replay
+technicalName: N-Player Rollback Engine & Desync Hash
+tier: C
+domain: engine-sync
+track: standalone-netcode
+coverage: Stand-in
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/031-n-player-rollback-engine-desync-hash.md
+foundryNote: Multi-peer rollback + full state re-simulation assumes P2P lockstep transport rather than
+  Foundry's GM-authoritative Socket.IO bus.
+overlapsWith:
+- 25
+- 29
+- 30
+- 32
+overlapGuide: 'Pairs with #30 for N-player Standalone P2P rollback. For Foundry rewind/replay without
+  P2P netcode, use #32 (Deterministic Input Replay & Time-Rewind Buffer) instead.'
+aliases:
+- desync checksum
+- resimulation
+- deterministic peers
+description: 'Adds ring-buffered snapshots, deterministic desync hashing, and compressed transport segmentation.
+  Pattern: InputBuffer + game.hash() desync check.'''
+howToUse: Do not select for Foundry VTT builds (Multi-peer rollback + full state re-simulation assumes
+  P2P lockstep transport rather than Foundry's GM-authoritative Socket.IO bus.). Use in standalone builds
+  when appropriate.
+portabilityNotes: Multi-peer rollback + full state re-simulation assumes P2P lockstep transport rather
+  than Foundry's GM-authoritative Socket.IO bus.
+code:
+- label: Rollback drill checksum verification
+  workspacePath: src/games/relay-siege/sim.ts
+  entryPoints:
+  - stepRollbackDrill
+chimera: []
+demos:
+- relay-siege

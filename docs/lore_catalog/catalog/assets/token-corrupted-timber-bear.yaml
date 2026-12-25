@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-corrupted-timber-bear
+record_type: asset
+title: Token — Corrupted Timber Bear
+aliases:
+- SRD_002_Corrupted_Timber_Bear.png
+status: canon
+visibility: internal
+summary: Graphic token depicting a massive timber bear mutated by Shroud corruption.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Corrupted Timber Bear
+- graphic token
+- universal-bestiary
+tags:
+- asset
+- token
+- universal-bestiary
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.corrupted-timber-bear
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SRD_002_Corrupted_Timber_Bear.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SRD_002_Corrupted_Timber_Bear.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SRD_002_Corrupted_Timber_Bear.png
+  media_type: image/jpeg
+  sha256: 66491e228c2898d5421cc32f661f0b71dd151344bd29408ac75ac4f6b5dd8ab3
+  byte_size: 757182
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.corrupted-timber-bear
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

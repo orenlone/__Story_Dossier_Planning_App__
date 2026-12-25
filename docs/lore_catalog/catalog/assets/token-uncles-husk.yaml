@@ -1,0 +1,64 @@
+schema_version: 2
+id: asset.severed-valleys.token-uncles-husk
+record_type: asset
+title: Token — The Uncle's Husk
+aliases:
+- 5N_010_Uncles_Husk.png
+status: canon
+visibility: internal
+summary: Graphic token depicting the animated scarecrow horror known as the Uncle's
+  Husk.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — The Uncle's Husk
+- graphic token
+- five-nights-of-horror
+tags:
+- asset
+- token
+- five-nights-of-horror
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.uncles-husk
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/5N_010_Uncles_Husk.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: 5N_010_Uncles_Husk.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/5N_010_Uncles_Husk.png
+  media_type: image/jpeg
+  sha256: b73a96314dd0ae15d13858409700f9f9468cef3855abae65145ad6a1d122e717
+  byte_size: 699795
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.uncles-husk
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

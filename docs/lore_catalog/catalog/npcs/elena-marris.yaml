@@ -1,0 +1,88 @@
+schema_version: 2
+id: npc.severed-valleys.elena-marris
+record_type: npc
+title: Seyra Kethari
+aliases:
+- Elena Marris
+status: canon
+visibility: gm-only
+summary: Bride.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Seyra Kethari
+- Elena Marris
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_107_Seyra_Kethari.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-elena-marris
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 11: The Wedding of Oakhaven > NPCs and Factions > Seyra Kethari'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Half-Elf
+  species_id: null
+  occupation: bride
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Young Half-Elf with caramel-bronze skin, auburn hair woven with lavender and silver thread, hazel-gold eyes, and an ivory-and-sage bridal tunic.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Young Half-Elf with caramel-bronze skin, auburn hair woven with lavender and silver thread, hazel-gold eyes, and an ivory-and-sage bridal tunic.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Commoner / bride. Token source: SV_107_Seyra_Kethari.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

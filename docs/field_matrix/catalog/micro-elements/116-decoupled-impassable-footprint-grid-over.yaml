@@ -1,0 +1,31 @@
+id: 116
+name: Store solid wall and rock footprints separately from battlemap PNG art
+technicalName: Decoupled Impassable Footprint Grid Over Battlemap PNG
+tier: A
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/116-decoupled-impassable-footprint-grid-over-battlemap-png.md
+overlapsWith:
+- 43
+- 44
+- 120
+overlapGuide: 'Simpler, battlemap-first alternative to #43 (PNG-packed tilemaps) and #44 (carvable RGBA
+  masks). Use #116 whenever a hand-painted VTT PNG sits beneath tactical grid cells; add #120 for toggleable
+  gates.'
+description: Stores which grid cells are impassable walls/rocks or acoustic terrain separately from the
+  painted 4K background PNG so corridors, line-of-sight, and navigation stay exact regardless of map artwork.
+howToUse: Maintain a `Uint8Array` `Grid` (wall=1, soft=2, floor=0) aligned to `cols × rows` while rendering
+  the battlemap PNG underneath.
+code:
+- label: 2.0 reference (grid.ts)
+  workspacePath: src/core/grid.ts
+  entryPoints: []
+chimera: []
+demos:
+- briarwatch

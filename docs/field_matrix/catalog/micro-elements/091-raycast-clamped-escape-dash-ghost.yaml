@@ -1,0 +1,30 @@
+id: 91
+name: Launch a wall-clamped escape dash with fading ghost afterimages
+technicalName: Raycast-Clamped Escape Dash & Ghost Afterimages
+tier: A
+domain: powerups
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/091-raycast-clamped-escape-dash-ghost-afterimages.md
+overlapsWith:
+- 2
+- 7
+- 90
+overlapGuide: 'Uses #2 wall raycast and #7 wall-clamped movement inside a #90 consumable slot.'
+description: Projects a forward movement burst (`up to 4 tiles`) along the active movement or facing vector,
+  clamps safely short of solid walls via `grid.raycast`, advances in collision-checked `moveSlide` increments,
+  and spawns fading translucent ghost silhouettes (`dashGhosts[]`).
+howToUse: Combine `grid.raycast` + stepped `moveSlide` in pure `sim.ts` and record `dashGhosts[]` timestamps
+  for the renderer.
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

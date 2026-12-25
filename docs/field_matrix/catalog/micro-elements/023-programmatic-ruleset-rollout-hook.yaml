@@ -1,0 +1,49 @@
+id: 23
+name: Record the result when a run ends
+technicalName: Programmatic Ruleset Rollout Hook
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/023-programmatic-ruleset-rollout-hook.md
+foundryNote: Writes run milestones to Foundry Actor/Journal flags; map to localStorage/save-file in Standalone.
+aliases:
+- save score
+- world state
+- system hook
+- milestone
+description: 'Separates fast simulation loops from authoritative Foundry system rollouts and character
+  stats (*Mage-Hand*). Pattern: Commit outcomes to native system docs.'
+howToUse: Finish a record run. The GM-owned simulation commits the record at the end. The browser record
+  stands in for a Foundry Document or system hook.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Local score & rank persistence
+  workspacePath: src/shell/scores.ts
+  entryPoints:
+  - saveScore
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/023-programmatic-ruleset-rollout-hook.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function saveRecord(key, score) {
+      const old = record(key);
+      if (score <= old) return old;
+      memoryRecords.set(key, score);
+      try { localStorage.setItem("arcade-lab:" + key, String(score)); } catch {}
+      return score;
+    }
+chimera: []
+demos:
+- gilded-lock
+- relay-siege
+- reedwater

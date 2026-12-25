@@ -1,0 +1,350 @@
+- id: footsteps-around-corners
+  name: Footsteps carry around walls
+  microElementIds:
+  - 44
+  - 47
+  aliases:
+  - sound circle
+  - sound ripple
+  - footstep ripple
+  - noise
+  description: 'Composite recipe combining #44, #47.'
+  demos:
+  - reedwater
+  - gilded-lock
+  code:
+  - label: reedwater headless simulation
+    workspacePath: src/games/reedwater/sim.ts
+    entryPoints: []
+  - label: gilded-lock headless simulation
+    workspacePath: src/games/gilded-lock/sim.ts
+    entryPoints: []
+  chimera: []
+- id: hearing-guards
+  name: Sneak past hearing guards
+  microElementIds:
+  - 6
+  - 17
+  - 44
+  - 47
+  - 48
+  - 51
+  aliases:
+  - stealth
+  - patrol
+  - stationary guards
+  - investigate
+  description: 'Composite recipe combining #6, #17, #44, #47, #48, #51.'
+  demos:
+  - gilded-lock
+  - reedwater
+  code:
+  - label: gilded-lock headless simulation
+    workspacePath: src/games/gilded-lock/sim.ts
+    entryPoints: []
+  - label: reedwater headless simulation
+    workspacePath: src/games/reedwater/sim.ts
+    entryPoints: []
+  chimera: []
+- id: ground-pack-defense
+  name: Send a pack around cover toward turrets
+  microElementIds:
+  - 2
+  - 14
+  - 20
+  - 40
+  - 41
+  - 42
+  - 47
+  aliases:
+  - Briarwatch Outpost
+  - ground defense
+  - path around rocks
+  - pack
+  description: 'Composite recipe combining #2, #14, #20, #40, #41, #42, #47.'
+  demos:
+  - briarwatch
+  - relay-siege
+  code:
+  - label: briarwatch headless simulation
+    workspacePath: src/games/briarwatch/sim.ts
+    entryPoints: []
+  - label: relay-siege headless simulation
+    workspacePath: src/games/relay-siege/sim.ts
+    entryPoints: []
+  chimera: []
+- id: telegraphed-combat
+  name: Read the tell and interrupt the attack
+  microElementIds:
+  - 4
+  - 17
+  - 40
+  - 48
+  - 49
+  - 70
+  aliases:
+  - dagger
+  - swing sword
+  - melee
+  - block
+  description: 'Composite recipe combining #4, #17, #40, #48, #49, #70.'
+  demos:
+  - gilded-lock
+  - relay-siege
+  code:
+  - label: gilded-lock headless simulation
+    workspacePath: src/games/gilded-lock/sim.ts
+    entryPoints: []
+  - label: relay-siege headless simulation
+    workspacePath: src/games/relay-siege/sim.ts
+    entryPoints: []
+  chimera: []
+- id: texture-map
+  name: Put gameplay over a PNG map
+  microElementIds:
+  - 6
+  - 7
+  - 43
+  - 44
+  - 48
+  aliases:
+  - base map PNG
+  - PNG map
+  - floor texture
+  - tilemap
+  description: 'Composite recipe combining #6, #7, #43, #44, #48.'
+  demos:
+  - hollow-gate
+  - reedwater
+  code:
+  - label: hollow-gate headless simulation
+    workspacePath: src/games/hollow-gate/sim.ts
+    entryPoints: []
+  - label: reedwater headless simulation
+    workspacePath: src/games/reedwater/sim.ts
+    entryPoints: []
+  chimera: []
+- id: first-person-window
+  name: Walk a scene in first person
+  microElementIds:
+  - 2
+  - 7
+  - 8
+  - 58
+  - 59
+  - 72
+  - 73
+  aliases:
+  - 3D maze
+  - first person
+  - second view
+  - textured corridor
+  description: 'Composite recipe combining #2, #7, #8, #58, #59, #72, #73.'
+  demos:
+  - hollow-gate
+  code:
+  - label: hollow-gate headless simulation
+    workspacePath: src/games/hollow-gate/sim.ts
+    entryPoints: []
+  chimera: []
+- id: wake-and-chase
+  name: Wake a ghost and outrun its leash
+  microElementIds:
+  - 6
+  - 21
+  - 22
+  - 32
+  - 48
+  - 51
+  aliases:
+  - ghost chase
+  - escape chamber
+  - haunt
+  - rotate gate
+  description: 'Composite recipe combining #6, #21, #22, #32, #48, #51.'
+  demos:
+  - hollow-gate
+  code:
+  - label: hollow-gate headless simulation
+    workspacePath: src/games/hollow-gate/sim.ts
+    entryPoints: []
+  chimera: []
+- id: timed-turret-survival
+  name: Hold a turret through a timed wave
+  microElementIds:
+  - 5
+  - 28
+  - 33
+  - 36
+  - 40
+  - 41
+  - 42
+  - 53
+  - 74
+  aliases:
+  - Relay Siege
+  - overdrive
+  - waves
+  - horde
+  description: 'Composite recipe combining #5, #28, #33, #36, #40, #41, #42, #53, #74.'
+  demos:
+  - relay-siege
+  code:
+  - label: relay-siege headless simulation
+    workspacePath: src/games/relay-siege/sim.ts
+    entryPoints: []
+  chimera: []
+- id: inspect-peer-delay
+  name: Test what happens when clients lag
+  microElementIds:
+  - 1
+  - 25
+  - 29
+  - 33
+  aliases:
+  - rollback
+  - lag
+  - network test
+  - checksum
+  description: 'Composite recipe combining #1, #25, #29, #33.'
+  demos:
+  - relay-siege
+  code:
+  - label: relay-siege headless simulation
+    workspacePath: src/games/relay-siege/sim.ts
+    entryPoints: []
+  chimera: []
+- id: rope-crossing
+  name: Grapple across a gap
+  microElementIds:
+  - 13
+  - 45
+  - 60
+  - 70
+  - 71
+  aliases:
+  - swing across
+  - rope practice
+  - grapple
+  - lamp
+  description: 'Composite recipe combining #13, #45, #60, #70, #71.'
+  demos:
+  - signal-runner
+  code:
+  - label: signal-runner headless simulation
+    workspacePath: src/games/signal-runner/sim.ts
+    entryPoints: []
+  chimera: []
+- id: timing-challenge
+  name: Time a button press to a cue
+  microElementIds:
+  - 18
+  - 19
+  - 67
+  - 69
+  - 74
+  aliases:
+  - fishing
+  - catch bar
+  - beat strip
+  - QTE
+  description: 'Composite recipe combining #18, #19, #67, #69, #74.'
+  demos:
+  - signal-runner
+  code:
+  - label: signal-runner headless simulation
+    workspacePath: src/games/signal-runner/sim.ts
+    entryPoints: []
+  chimera: []
+- id: loot-and-extract
+  name: Steal a key and loot, then extract
+  microElementIds:
+  - 6
+  - 7
+  - 17
+  - 23
+  - 48
+  aliases:
+  - collect key
+  - vault
+  - heist
+  - jewelry
+  description: 'Composite recipe combining #6, #7, #17, #23, #48.'
+  demos:
+  - gilded-lock
+  - reedwater
+  code:
+  - label: gilded-lock headless simulation
+    workspacePath: src/games/gilded-lock/sim.ts
+    entryPoints: []
+  - label: reedwater headless simulation
+    workspacePath: src/games/reedwater/sim.ts
+    entryPoints: []
+  chimera: []
+- id: click-first-powerup-belt
+  name: Collect relics into a click-first belt with optional keybinds
+  microElementIds:
+  - 90
+  - 99
+  - 100
+  - 103
+  - 110
+  aliases:
+  - powerup belt
+  - relic slots
+  - consumables
+  - click-first
+  - Foundry-safe keybinds
+  description: 'Composite recipe combining #90, #99, #100, #103, #110.'
+  demos:
+  - gilded-lock
+  code:
+  - label: gilded-lock headless simulation
+    workspacePath: src/games/gilded-lock/sim.ts
+    entryPoints: []
+  chimera: []
+- id: multi-area-single-scene-heist
+  name: Explore multi-room wings inside one fixed-viewport scene
+  microElementIds:
+  - 76
+  - 81
+  - 106
+  - 107
+  - 108
+  - 109
+  - 112
+  aliases:
+  - multi-room
+  - portal swap
+  - fixed viewport
+  - wheel zoom
+  - starting room
+  description: 'Composite recipe combining #76, #81, #106, #107, #108, #109, #112.'
+  demos:
+  - gilded-lock
+  code:
+  - label: gilded-lock headless simulation
+    workspacePath: src/games/gilded-lock/sim.ts
+    entryPoints: []
+  chimera: []
+- id: armed-backstab-takedown
+  name: Arm Backstab, highlight rear targets, and execute with foley
+  microElementIds:
+  - 4
+  - 48
+  - 70
+  - 111
+  - 113
+  aliases:
+  - backstab
+  - action button
+  - stealth takedown
+  - body drop
+  description: 'Composite recipe combining #4, #48, #70, #111, #113.'
+  demos:
+  - gilded-lock
+  code:
+  - label: gilded-lock headless simulation
+    workspacePath: src/games/gilded-lock/sim.ts
+    entryPoints: []
+  chimera: []

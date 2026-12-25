@@ -1,0 +1,63 @@
+id: 52
+name: Let a flock move and react as a group
+technicalName: Boids Flocking, Soft Walls & Herding
+tier: B
+domain: ai-swarms
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/052-boids-flocking-soft-walls-herding.md
+aliases:
+- boids
+- cohesion
+- separation
+- fireflies
+- lure
+description: 'Drives organic insect swarms, cave bats, fish schools, or panicked NPC herding with simple
+  vector rules. Pattern: Separation/alignment/cohesion + scare.'
+howToUse: Approach a flock, then hold F to lure it. Alignment, cohesion, separation and soft boundaries
+  steer the fireflies.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Reedwater firefly toss & flocking
+  workspacePath: src/games/reedwater/sim.ts
+  entryPoints:
+  - tossFireflies
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/052-boids-flocking-soft-walls-herding.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function flockStep(s) {
+      for (const b of flock) {
+        let ax = 0, ay = 0, count = 0, vx = 0, vy = 0;
+        for (const n of flock) {
+          if (n === b) continue;
+          const x = n.x - b.x, y = n.y - b.y, d = Math.hypot(x, y);
+          if (d > 46 || d < .01) continue;
+          count++; vx += n.dx; vy += n.dy;
+          const k = d < 13 ? -3 : .27;
+          ax += x * k; ay += y * k;
+        }
+        if (count) { ax = ax / count + (vx / count - b.dx) * .9; ay = ay / count + (vy / count - b.dy) * .9; }
+        const dx = b.x - p.x, dy = b.y - p.y, d = Math.hypot(dx, dy);
+        if (d < 96) { ax += dx * (squeak ? -2.8 : .9); ay += dy * (squeak ? -2.8 : .9); }
+        if (b.x < 45 || b.x > W - 45) ax += (W / 2 - b.x) * .25;
+        if (b.y < 49 || b.y > H - 49) ay += (H / 2 - b.y) * .25;
+        ax += Math.sin(t + b.y * .018) * 23; ay += Math.cos(t + b.x * .015) * 18;
+        b.dx = clamp(b.dx + ax * s, -70, 70); b.dy = clamp(b.dy + ay * s, -70, 70);
+        if (rock((b.x + b.dx * .24) / TILE | 0, b.y / TILE | 0)) b.dx *= -.8;
+        if (rock(b.x / TILE | 0, (b.y + b.dy * .24) / TILE | 0)) b.dy *= -.8;
+        b.x = clamp(b.x + b.dx * s, 20, W - 20); b.y = clamp(b.y + b.dy * s, 20, H - 20);
+      }
+    // ...
+chimera: []
+demos:
+- reedwater

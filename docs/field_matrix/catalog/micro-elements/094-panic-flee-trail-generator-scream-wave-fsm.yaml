@@ -1,0 +1,33 @@
+id: 94
+name: Send a panicked guard sprinting down a flee trail screaming
+technicalName: Panic Flee-Trail Generator & Scream-Wave FSM Mode (fear)
+tier: A
+domain: powerups
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/094-panic-flee-trail-generator-scream-wave-fsm.md
+overlapsWith:
+- 17
+- 47
+- 95
+- 99
+overlapGuide: 'Adds a panic-flee branch to #17 patrol FSMs. Contrasts with #95 distraction gathering:
+  #94 drives one NPC away along a flee trail, while #95 pulls all NPCs inward to a focal point.'
+description: Computes a multi-waypoint walkable flee route away from the threat (`buildFearTrail` or area-authored
+  fear routes), switches the targeted NPC to a non-attacking sprint state (`mode = "fear"`), emits timed
+  scream-wave pulses (with voiceover audio hook reserved per NPC), and routes the NPC back to post on
+  expiry.
+howToUse: Keep nav path debug lines hidden unless `Guard Routes` debug view is toggled on; emit `guard-scream`
+  audio cue per scream pulse.
+code:
+- label: 2.0 reference (powerups.ts)
+  workspacePath: src/games/gilded-lock/powerups.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

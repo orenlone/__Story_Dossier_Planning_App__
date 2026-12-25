@@ -1,0 +1,34 @@
+id: 33
+name: Move objects from a shared clock
+technicalName: Zero-Bandwidth Pure-Function Motion
+tier: A
+domain: engine-sync
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/033-zero-bandwidth-pure-function-motion.md
+aliases:
+- clock-driven motion
+- drifting core
+- deterministic projectile
+- zero bandwidth
+description: 'Moves drifting powerups, pendulums, and orbiting hazards in lockstep across all browsers
+  with 0 packets. Pattern: pos = f(now - matchStart).'
+howToUse: Watch a power core in Remote view. Both views derive its path from match time. A core pickup
+  sends an event with no position updates.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Relay Siege match-clock spawning/motion
+  workspacePath: src/games/relay-siege/sim.ts
+  entryPoints:
+  - spawnEnemy
+chimera: []
+demos:
+- relay-siege

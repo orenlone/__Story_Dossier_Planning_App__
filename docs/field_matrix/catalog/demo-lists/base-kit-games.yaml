@@ -1,0 +1,105 @@
+id: base-kit-games
+title: Base Kit Games (2.0)
+entries:
+- id: gilded-lock
+  name: The Gilded Lock
+  genre: Top-Down Stealth Heist & Multi-Area Rooms
+  summary: Flagship 51×33 stealth heist with Echo Sentries, carpet acoustics, door portals (Start Room
+    ↔ Vault Wing), 6 drop-in powerups, and armed backstab takedowns.
+  page:
+    workspacePath: src/games/gilded-lock/index.ts
+  dataFiles:
+  - label: Headless simulation
+    workspacePath: src/games/gilded-lock/sim.ts
+  - label: 6 Powerups implementation
+    workspacePath: src/games/gilded-lock/powerups.ts
+  - label: Renderer
+    workspacePath: src/games/gilded-lock/render.ts
+  - label: Assets & audio overrides
+    workspacePath: src/games/gilded-lock/assets.ts
+  - label: Vault Room area manifest
+    workspacePath: src/games/gilded-lock/areas/vault-room/index.ts
+  - label: Start Room area manifest
+    workspacePath: src/games/gilded-lock/areas/start-room/index.ts
+  - label: 4K battlemap
+    workspacePath: public/games/gilded-lock/maps/gilded-lock-4k.png
+- id: briarwatch
+  name: Briarwatch Outpost
+  genre: 6-Seat Pack Defense & Live Cover Editing
+  summary: Six fixed turrets defending a central relay against routed packs using weighted flow fields,
+    line-of-fire checks, and route-preserving live rock placement.
+  page:
+    workspacePath: src/games/briarwatch/index.ts
+  dataFiles:
+  - label: Headless simulation
+    workspacePath: src/games/briarwatch/sim.ts
+  - label: Renderer
+    workspacePath: src/games/briarwatch/render.ts
+  - label: Assets
+    workspacePath: src/games/briarwatch/assets.ts
+  - label: 4K battlemap
+    workspacePath: public/games/briarwatch/maps/briarwatch-4k.png
+- id: hollow-gate
+  name: The Hollow Gate
+  genre: First-Person Maze, Hinged Gate & 4s Rewind
+  summary: Shared maze grid with hinged gate collision/sight geometry, destructible wall shortcut, leashed
+    haunt ghost, 4-second snapshot rewind, and 2.5D raycast view.
+  page:
+    workspacePath: src/games/hollow-gate/index.ts
+  dataFiles:
+  - label: Headless simulation
+    workspacePath: src/games/hollow-gate/sim.ts
+  - label: Renderer
+    workspacePath: src/games/hollow-gate/render.ts
+  - label: Assets
+    workspacePath: src/games/hollow-gate/assets.ts
+  - label: 4K battlemap
+    workspacePath: public/games/hollow-gate/maps/hollow-gate-4k.png
+- id: reedwater
+  name: Reedwater Run
+  genre: Timed Marsh Stealth & Acoustic Comparison
+  summary: Stealth crossing with mud/reed terrain costs, deterministic multi-stance sound-budget comparison,
+    falling sediment, firefly boids, and telegraphed leaper.
+  page:
+    workspacePath: src/games/reedwater/index.ts
+  dataFiles:
+  - label: Headless simulation
+    workspacePath: src/games/reedwater/sim.ts
+  - label: Renderer
+    workspacePath: src/games/reedwater/render.ts
+  - label: Assets
+    workspacePath: src/games/reedwater/assets.ts
+  - label: 4K battlemap
+    workspacePath: public/games/reedwater/maps/reedwater-4k.png
+- id: relay-siege
+  name: Relay Siege
+  genre: Turret Wave Survival & Rollback/Lag Drill
+  summary: Parameterized SpatialHash, swept CCD shots, clock-driven power core, adaptive spawn pressure,
+    and simulated peer latency / rollback checksum drill.
+  page:
+    workspacePath: src/games/relay-siege/index.ts
+  dataFiles:
+  - label: Headless simulation
+    workspacePath: src/games/relay-siege/sim.ts
+  - label: Renderer
+    workspacePath: src/games/relay-siege/render.ts
+  - label: Assets
+    workspacePath: src/games/relay-siege/assets.ts
+  - label: 4K battlemap
+    workspacePath: public/games/relay-siege/maps/relay-siege-4k.png
+- id: signal-runner
+  name: Signal Runner
+  genre: Platformer, Rope Swing, Beat Strip & Catch Bar
+  summary: Jump buffer & coyote time, pendulum grapple swing, editable jump-through ledges, hardware-clock
+    beat strip, and timed catch bar challenge.
+  page:
+    workspacePath: src/games/signal-runner/index.ts
+  dataFiles:
+  - label: Headless simulation
+    workspacePath: src/games/signal-runner/sim.ts
+  - label: Renderer
+    workspacePath: src/games/signal-runner/render.ts
+  - label: Assets
+    workspacePath: src/games/signal-runner/assets.ts
+  - label: 4K battlemap
+    workspacePath: public/games/signal-runner/maps/signal-runner-4k.png

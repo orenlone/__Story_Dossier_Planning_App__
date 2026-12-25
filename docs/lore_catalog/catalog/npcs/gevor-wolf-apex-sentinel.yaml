@@ -1,0 +1,125 @@
+schema_version: 2
+id: npc.severed-valleys.gevor-wolf-apex-sentinel
+record_type: npc
+title: Rauk of the White Breakers
+aliases:
+- Gevor-Wolf Sentinel
+- Gevor-Wolf Apex Sentinel
+status: canon
+visibility: gm-only
+summary: Rauk came from the Drowned Coast with a Lantern caravan and chose Blackwood
+  Basin as his permanent home and watch territory.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Gevor-Wolf Apex Sentinel
+- Gevor-Wolf Sentinel
+- sapient sentinel
+- Rauk of the White Breakers
+- oathbound sentinel and caravan guard
+- Gevor-Wolf
+- Blackwood Basin Volume 1
+- SV_009_Gevor_Wolf_Sentinel.png
+tags:
+- npc
+- group-coastal-ashen-and-antagonists
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-gevor-wolf-apex-sentinel
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Gevor-Wolf Apex Sentinel
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Gevor-Wolf
+  species_id: null
+  occupation: oathbound sentinel and caravan guard
+  narrative_roles:
+  - sapient sentinel
+  - oathbound sentinel and caravan guard
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A towering white-furred wolf-folk warrior with yellow eyes, black runic armor,
+    a cyan etherium ring, and disciplined upright posture.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.blackwood-basin
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids:
+  - faction.severed-valleys.lantern-bearers
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Rauk came from the Drowned Coast with a Lantern caravan and chose
+    Blackwood Basin as his permanent home and watch territory.
+knowledge:
+  public_facts:
+  - Rauk protects the Basin's river-road caravans and translates coastal warning signs
+    for inland crews.
+  gm_only_facts:
+  - 'Rauk came from the Drowned Coast with a Lantern caravan and chose Blackwood Basin
+    as his permanent home and watch territory. Resonant Guard: reduce force or psychic
+    damage to a nearby ally by 1d10+3.'
+  secrets:
+  - The etherium ring records fragments of a coastline that no current Lantern route
+    can reach.
+presentation:
+  personality: Watchful, ceremonious, and amused by people who mistake silence for
+    ignorance.
+  motivations:
+  - Fulfill the obligations of oathbound sentinel and caravan guard without sacrificing
+    Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Deep resonant voice; names obligations and witnesses when making promises.
+  appearance: A towering white-furred wolf-folk warrior with yellow eyes, black runic
+    armor, a cyan etherium ring, and disciplined upright posture.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Gevor-Wolf. Class/archetype: Fighter (Psi Warrior). CR 7; AC 19; HP 127; speed
+    30 ft.; PB +3. STR 19, DEX 14, CON 18, INT 12, WIS 15, CHA 15. Saves: Str +7,
+    Con +7, Wis +5. Skills: Athletics +7, Intimidation +5, Perception +5. Traits:
+    Second Wind; Action Surge; Indomitable; Commanding Presence. Actions: Multiattack
+    (3); martial weapon +7 (1d10+4 plus 1d6); heavy crossbow +5 (1d10+2). Signature
+    feature: Resonant Guard: reduce force or psychic damage to a nearby ally by 1d10+3.
+    Languages: Common, Gevoran, Aquan. Token source: SV_009_Gevor_Wolf_Sentinel.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

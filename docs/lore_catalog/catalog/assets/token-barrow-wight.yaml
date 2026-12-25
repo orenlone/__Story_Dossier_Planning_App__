@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-barrow-wight
+record_type: asset
+title: Token — Barrow Wight
+aliases:
+- SRD_007_Barrow_Wight.png
+status: canon
+visibility: internal
+summary: Graphic token depicting an ancient tomb-wight guardian.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Barrow Wight
+- graphic token
+- universal-bestiary
+tags:
+- asset
+- token
+- universal-bestiary
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.barrow-wight
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SRD_007_Barrow_Wight.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SRD_007_Barrow_Wight.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SRD_007_Barrow_Wight.png
+  media_type: image/jpeg
+  sha256: 7cd1fbf41e4bb3a4a9232b5ea22685a05015abc5114880ec9df57993949d2d67
+  byte_size: 822015
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.barrow-wight
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

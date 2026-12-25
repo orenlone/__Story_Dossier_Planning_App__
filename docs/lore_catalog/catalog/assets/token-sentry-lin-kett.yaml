@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-sentry-lin-kett
+record_type: asset
+title: Token — Sentry Lin Kett
+aliases:
+- SV_176_Sentry_Lin_Kett.png
+status: canon
+visibility: internal
+summary: Accepted canonical NPC token for Sentry Lin Kett (Front sentry and checkpoint challenger.).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Sentry Lin Kett
+- SV_176_Sentry_Lin_Kett.png
+- graphic token
+- Set 1 Vey Fortress
+- Talon Outpost
+- The Vael Chronicles
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.sentry-lin-kett
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_176_Sentry_Lin_Kett.png
+  ingestion_batch_ids:
+  - ingest-20261111-batch-4-vael-chronicles-1
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Ingested into tektos-lite and Lore Catalog token libraries for The Vael Chronicles #1.
+  notes: 'Authoritative runtime filename: SV_176_Sentry_Lin_Kett.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_176_Sentry_Lin_Kett.png
+  media_type: image/png
+  sha256: b0c80298197ad0bb9496abfce33c1fd70644af3aa4ae59a1eecd2027eeb75881
+  byte_size: 6534751
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.sentry-lin-kett
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

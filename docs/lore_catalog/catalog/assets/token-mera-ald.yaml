@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-mera-ald
+record_type: asset
+title: Token — Trần Minh Lan
+aliases:
+- SV_131_Tran_Minh_Lan.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Trần Minh Lan (Blackwood Basin — unrendered NPC). Visual evidence: Middle-aged East Asian-inspired human healer with golden-tan skin, black-and-silver braid, practical layered robes, herb satchel, and an agromantic circle diagram.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Trần Minh Lan
+- SV_131_Tran_Minh_Lan.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.mera-ald
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_131_Tran_Minh_Lan.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_131_Tran_Minh_Lan.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_131_Tran_Minh_Lan.png
+  media_type: image/png
+  sha256: 2888de7605756af6b9639bf8b5d1a27ef827b6696a96804986e71e735acaffa0
+  byte_size: 6683626
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.mera-ald
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

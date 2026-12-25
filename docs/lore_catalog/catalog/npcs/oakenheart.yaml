@@ -1,0 +1,91 @@
+schema_version: 2
+id: npc.severed-valleys.oakenheart
+record_type: npc
+title: "Oakenheart"
+aliases:
+- "Oakenheart the Treant"
+- "Displaced Treant"
+status: canon
+visibility: gm-only
+summary: "An ancient displaced treant residing beside Magister Aurel Vey in the overgrown lower sanctum (1C-v1 Room C05) of Vey's Fortress."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- "Oakenheart"
+- "Vey's Dungeon"
+- "Vey's Fortress"
+tags:
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.veys-dungeon
+- npc.severed-valleys.aurel-vey
+- map.severed-valleys.1c-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1c-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.backstory and map_data.synopsis
+  evidence_kind: direct
+  notes: Owner-approved map information; full wording is retained on the map record.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1c-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator-approved Vey's Fortress lore rulings and map records
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reconciled with operator ruling (2026-11-10) decoupling Idea Group maps 1F-v1 and 1H-v1 from Vey's Fortress.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Resides with Magister Aurel Vey in the fourth subterranean botanical grove (C05) of 1C-v1. Legacy references to decoupled Idea Group maps (1F-v1, 1H-v1) have been removed."
+identity:
+  pronouns: ''
+  ancestry_or_species: "Treant"
+  species_id: null
+  occupation: "Grove guardian"
+  narrative_roles:
+  - "botanical sanctum guardian and displaced companion"
+  distinguishing_features: []
+continuity:
+  current_status: alive
+  home_location_id: null
+  current_location_id: location.severed-valleys.veys-dungeon
+  faction_ids: []
+  relationship_ids:
+  - relationship.severed-valleys.oakenheart-located-in-veys-dungeon
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts:
+  - "Oakenheart stands beside Magister Aurel Vey in the fourth subterranean grove (C05) of 1C-v1, helping sustain the living botanical ward-ecosystem."
+  secrets: []
+presentation:
+  personality: ''
+  motivations:
+  - "Sustain the living botanical sanctum in 1C-v1 alongside Magister Vey."
+  voice_notes: ''
+  appearance: ''
+mechanics:
+  system: None
+  dossier_status: not-started
+  actor_notes: No new statistics or completed play outcomes are inferred.
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

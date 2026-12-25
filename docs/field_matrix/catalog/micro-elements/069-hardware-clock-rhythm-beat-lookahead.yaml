@@ -1,0 +1,33 @@
+id: 69
+name: Judge input against the audio clock
+technicalName: Hardware-Clock Rhythm / Beat Lookahead Scheduler
+tier: B
+domain: audio-input
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/069-hardware-clock-rhythm-beat-lookahead.md
+aliases:
+- beat clock
+- rhythm timing
+- lookahead
+description: 'Locks dungeon moves, turret overcharges, or boss telegraphs to sample-accurate musical beats.
+  Pattern: AudioContext.currentTime lookahead.'
+howToUse: Enable sound in Beat strip. The hardware audio clock judges notes and a 130 ms lookahead schedules
+  the stereo tracker. Silent runs use the simulation clock.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Beat strip timing judge
+  workspacePath: src/games/signal-runner/sim.ts
+  entryPoints:
+  - judgeBeat
+chimera: []
+demos:
+- signal-runner

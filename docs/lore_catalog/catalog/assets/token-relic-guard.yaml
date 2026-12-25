@@ -1,0 +1,65 @@
+schema_version: 2
+id: asset.severed-valleys.token-relic-guard
+record_type: asset
+title: Token — Relic Guard
+aliases:
+- SVB_020_Relic_Guard.png
+status: draft
+visibility: internal
+summary: Graphic token depicting Relic Guard in the Blackwood Basin token set.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- Relic Guard
+- Blackwood Basin token
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.relic-guard
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SVB_020_Relic_Guard.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Agro 5e authoritative Blackwood Basin token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from the Agro 5e authoritative runtime token library; no
+    image transformation performed.
+  notes: 'Authoritative runtime filename: SVB_020_Relic_Guard.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_020_Relic_Guard.png
+  media_type: image/jpeg
+  sha256: 3c4a58f0133f86925a384a6335ee55a8b5171c09e51035302c980276f995a5f0
+  byte_size: 939273
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.relic-guard
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

@@ -1,0 +1,72 @@
+id: 2
+name: Stop at walls and check what is visible
+technicalName: Wall Raycasting & Swept Wall Collision
+tier: A
+domain: foundry-core
+track: native-foundry
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/002-wall-raycasting-swept-wall-collision.md
+overlapsWith:
+- 40
+- 114
+- 121
+overlapGuide: 'Core wall-raycast primitive. Pair with #40 for fast bullet CCD, #114 for turret clear-shot
+  checks, and #121 for LoS-gated item pickups.'
+aliases:
+- wall rays
+- raycast
+- collision
+- line of sight
+- cover
+description: 'Native wall-quadtree raycast for hitscan lasers, guard LOS checks, and bullet wall stops.
+  Pattern: ClockwiseSweepPolygon any/closest/all.'
+howToUse: Walk into walls and turn down a corridor. Grid DDA clips vision to the first wall. Arena also
+  sweeps shots into cover.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Grid DDA raycasting & line of sight
+  workspacePath: src/core/grid.ts
+  entryPoints:
+  - Grid.raycast
+  - Grid.hasLineOfSight
+  language: typescript
+  snippet: |
+    public raycast(wx: number, wy: number, angle: number, maxDistPx: number): RaycastHit {
+      const inv = 1 / this.tileSize;
+      const x = wx * inv;
+      const y = wy * inv;
+      const dx = Math.cos(angle);
+      const dy = Math.sin(angle);
+      const limit = maxDistPx * inv;
+
+      let gx = Math.floor(x);
+      let gy = Math.floor(y);
+      const stepX = dx < 0 ? -1 : 1;
+      const stepY = dy < 0 ? -1 : 1;
+      const jumpX = Math.abs(dx) < 1e-9 ? Infinity : Math.abs(1 / dx);
+      const jumpY = Math.abs(dy) < 1e-9 ? Infinity : Math.abs(1 / dy);
+      let nextX = Math.abs(dx) < 1e-9 ? Infinity : (dx < 0 ? x - gx : gx + 1 - x) * jumpX;
+      let nextY = Math.abs(dy) < 1e-9 ? Infinity : (dy < 0 ? y - gy : gy + 1 - y) * jumpY;
+
+      let d = 0;
+      let side = 0;
+      let hit = this.isSolid(gx, gy);
+
+      while (!hit && d < limit) {
+        side = nextY < nextX ? 1 : 0;
+        if (side) {
+    // ...
+chimera: []
+demos:
+- hollow-gate
+- briarwatch
+- gilded-lock
+- relay-siege

@@ -1,0 +1,80 @@
+schema_version: 2
+id: faction.severed-valleys.oakhaven-council
+record_type: faction
+title: Oakhaven Council
+aliases:
+- Council of Oakhaven
+status: canon
+visibility: gm-only
+summary: Oakhaven's seven-seat civil council, responsible for stores, public works,
+  trade, taxes, route policy, and emergency declarations.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Oakhaven Council
+- Council of Oakhaven
+- government
+tags:
+- faction
+- government
+- oakhaven
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-authorized Blackwood Basin Volume 1 reconciliation
+  created_or_acquired: '2026-09-10'
+  ownership_or_license: operator-authored setting material
+  source_asset_id: null
+  transformations:
+  - Created to complete the approved Blackwood Basin government structure.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  faction_kind: civil government
+  public_description: A seven-seat council whose recorded votes govern Oakhaven's
+    stores, works, trade, route rules, and limited emergency powers.
+  symbols:
+  - seven iron oak leaves around an open ledger
+organization:
+  leader_ids:
+  - npc.severed-valleys.councilor-mara-holt
+  - npc.severed-valleys.councilor-edrin-vale
+  parent_faction_id: null
+  branch_faction_ids:
+  - faction.severed-valleys.oakhaven-militia
+  territory_location_ids:
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.oakhaven
+  goals:
+  - Keep Oakhaven fed, solvent, defended, and governable.
+  - Balance local control against dependence on Lantern routes and DFA expertise.
+  doctrines:
+  - No permanent emergency power without a recorded renewal vote.
+  - Labor levies and winter stores must be publicly accounted.
+  methods:
+  - Recorded votes and public notices
+  - Seasonal labor and store assessments
+  - Negotiated compacts with Watch, Parish, DFA, and Lantern-Bearers
+  organization_notes: Five additional seats are occupied by rotating household, trade,
+    and works delegates who are not yet named Volume 1 NPCs. Clerk Pell Orrow is nonvoting.
+    The Warden, militia captain, High Priestess, and Lantern route captain attend
+    when their jurisdiction is affected.

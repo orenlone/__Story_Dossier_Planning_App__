@@ -1,0 +1,64 @@
+schema_version: 2
+id: relationship.severed-valleys.elara-and-lord-thomas-family
+record_type: relationship
+title: Elara Thorne and Lord Thomas — Family
+aliases: []
+status: canon
+visibility: gm-only
+summary: Lord Thomas is Elara Thorne's father.
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- family
+tags:
+- relationship
+- family
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Lord Thomas (Father)
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Confirmed during Volume 1 reconciliation on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+relationship_type: family
+subject_ids:
+- npc.severed-valleys.elara-thorne
+object_ids:
+- npc.severed-valleys.lord-thomas
+reciprocal: true
+reciprocal_type: family
+start_event_id: null
+end_event_id: null
+point_of_view_id: null
+epistemic_status: objective
+details: The prepared source retains Lord Thomas as Elara's father.

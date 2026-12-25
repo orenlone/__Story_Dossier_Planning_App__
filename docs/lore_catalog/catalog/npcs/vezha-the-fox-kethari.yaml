@@ -1,0 +1,60 @@
+schema_version: 2
+id: npc.severed-valleys.vezha-the-fox-kethari
+record_type: npc
+title: Vezha "The Fox" Kethari
+aliases:
+- Vezha The Fox Kethari
+status: canon
+visibility: internal
+summary: Vezha The Fox Kethari — Syndicate alchemical procurement agent, illegal poison
+  and star-dust broker. in Map 1A-v3, Room 3 (Courtyard Outbuilding / Chemical Staging).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Vezha The Fox Kethari
+- SV_162_Vezha_the_Fox_Kethari.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-vezha-the-fox-kethari
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-vezha-the-fox-kethari
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Vezha The Fox Kethari
+  lineage: Half-Orc Woman (she/her), sharp-featured operative
+  occupation: Syndicate alchemical procurement agent, illegal poison and star-dust
+    broker.
+  location: Map 1A-v3, Room 3 (Courtyard Outbuilding / Chemical Staging)
+  ancestry_or_species: Half-Orc
+  pronouns: she/her
+appearance:
+  visual_description: Syndicate alchemical procurement agent, illegal poison and star-dust
+    broker. (Half-Orc Woman (she/her), sharp-featured operative). Depicted in token
+    SV_162_Vezha_the_Fox_Kethari.png.
+personality:
+  traits: Sly, mocking, smooth-spoken; treats danger like an amusing board game. Smells
+    of cloves, vitriol, and pungent reagent powders.
+background:
+  history: Sent by the Syndicate's regional cell to monitor Sula Vahn's operations.
+    Secretly testing star-iron samples extracted from ancient Elen-Solaar artifacts
+    to see how they react with Shroud residue.
+voice:
+  model_id: a58889c46bf84d93849cab9c7658e5ed
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

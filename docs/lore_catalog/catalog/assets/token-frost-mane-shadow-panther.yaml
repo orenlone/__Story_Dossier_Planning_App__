@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-frost-mane-shadow-panther
+record_type: asset
+title: Token — Frost-Mane Shadow Panther
+aliases:
+- SVB_006_Frost_Mane_Shadow_Panther.png
+status: canon
+visibility: internal
+summary: Graphic token depicting an apex feline stalker of the high ridges.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Frost-Mane Shadow Panther
+- graphic token
+- severed-valleys-beasts
+tags:
+- asset
+- token
+- severed-valleys-beasts
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.frost-mane-shadow-panther
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_006_Frost_Mane_Shadow_Panther.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SVB_006_Frost_Mane_Shadow_Panther.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_006_Frost_Mane_Shadow_Panther.png
+  media_type: image/jpeg
+  sha256: 9a9811c2984656093d1da5ce4d631332e6d85f05dd9500d73a2a8c798b0fb53e
+  byte_size: 756163
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.frost-mane-shadow-panther
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

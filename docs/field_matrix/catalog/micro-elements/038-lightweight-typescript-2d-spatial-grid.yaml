@@ -1,0 +1,37 @@
+id: 38
+name: Find immediate neighbors in a lightweight grid
+technicalName: Lightweight TypeScript 2D Spatial Grid
+tier: C
+domain: physics-spatial
+track: headless-spatial
+coverage: Stand-in
+foundryCompat: superseded
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/038-lightweight-typescript-2d-spatial-grid.md
+foundryNote: 'Compatible with Foundry, but superseded by #36 which provides zero-GC counting-sort buckets
+  for both broad-phase collision and neighbor separation.'
+overlapsWith:
+- 36
+- 37
+- 39
+overlapGuide: 'Lighter proximity-only neighbor grid overlapping #36. Prefer #36 so collision and boid/pack
+  separation share one spatial structure.'
+aliases:
+- proximity
+- separation
+- spatial grid
+description: 'Clean, compact 2D spatial partitioning module for fast broad-phase proximity filtering.
+  Pattern: Minimal TS proximity grid.'''
+howToUse: 'Prefer #36 for new builds. Lighter proximity-only neighbor grid overlapping #36. Prefer #36
+  so collision and boid/pack separation share one spatial structure.'
+portabilityNotes: 'Compatible with Foundry, but superseded by #36 which provides zero-GC counting-sort
+  buckets for both broad-phase collision and neighbor separation.'
+code:
+- label: Catalog spec (038-lightweight-typescript-2d-spatial-grid.md)
+  workspacePath: catalog/elements/038-lightweight-typescript-2d-spatial-grid.md
+  entryPoints: []
+chimera: []
+demos: []

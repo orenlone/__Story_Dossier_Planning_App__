@@ -1,0 +1,99 @@
+schema_version: 2
+id: npc.severed-valleys.mother-ysabet-fen
+record_type: npc
+title: Mother Safiya Belu
+aliases:
+- Mother Ysabet Fen
+status: canon
+visibility: gm-only
+summary: Village witch and caretaker of the ritual site. She practices healing, blessing, herbal magic, household protection, seasonal rites, and ancestral remembrance.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Mother Safiya Belu
+- Mother Ysabet Fen
+- mother
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_132_Mother_Safiya_Belu.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-mother-ysabet-fen
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 2: The Frequency Calibration > NPCs and Factions > Mother Safiya Belu'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 16: The Forbidden Romance > NPCs and Factions > Mother Safiya Belu'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 62: The Calculus of Love > NPCs and Factions > Mother Safiya Belu'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Stout Halfling
+  species_id: null
+  occupation: village witch-healer
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Elder Stout Halfling with dark brown skin, white coiled hair, ritual shawl, herb bundle, blessing bowl, protective chalk, and seasonal charms.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Elder Stout Halfling with dark brown skin, white coiled hair, ritual shawl, herb bundle, blessing bowl, protective chalk, and seasonal charms.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Druid / village witch-healer. Token source: SV_132_Mother_Safiya_Belu.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

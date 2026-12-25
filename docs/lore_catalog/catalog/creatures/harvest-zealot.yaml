@@ -1,0 +1,115 @@
+schema_version: 2
+id: creature.severed-valleys.harvest-zealot
+record_type: creature
+title: Harvest Zealot
+aliases: []
+status: canon
+visibility: gm-only
+summary: A corrupted Blackwood Basin harvest cultist in a bloodied burlap hood who
+  fights in fanatical coordination to defend Elara and the False Harvest rites.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Harvest Zealot
+- cultist
+- False Harvest
+- reaping sickles
+- burlap hood
+- 5N_008_Harvest_Zealot.png
+- Blackwood Basin Volume 1
+- humanoid adversary
+tags:
+- creature
+- cult
+- five-nights-of-horror
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids:
+- faction.severed-valleys.false-harvest-cult
+- npc.severed-valleys.elara-vane
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-harvest-zealot
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Harvest Zealot
+  evidence_kind: direct
+  notes: ''
+- source_path: assets/tokens/beasts/5N_008_Harvest_Zealot.png
+  ingestion_batch_id: ingest-20260910-blackwood-basin-volume-1-reconciliation
+  locator: 5N_008_Harvest_Zealot.png
+  evidence_kind: direct
+  notes: Authoritative Agro 5e Volume 1 token image.
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - assets/tokens/beasts/5N_008_Harvest_Zealot.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Agro 5e Blackwood Basin Volume 1 token and Severed Valleys bestiary compilation
+  created_or_acquired: '2026-09-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: asset.severed-valleys.token-harvest-zealot
+  transformations:
+  - Merged generic cultist adversary record from catalog/npcs/harvest-zealot.yaml into
+    catalog/creatures/harvest-zealot.yaml per operator ruling separating generic mob/cult
+    adversaries from named NPCs.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Generic False Harvest cultist adversary classified under creatures/beasts rather
+  than named NPCs.
+identity:
+  creature_kind: variant
+  parent_creature_id: null
+  classification: humanoid adversary
+  sapience_notes: Fanatically devoted human cultist acting in silent coordination.
+  distinguishing_features:
+  - A lean human man in a bloodied burlap hood and harvest garments, wielding two
+    rusted reaping sickles.
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - settlement
+  - farmland
+  - ritual-site
+  diet: Omnivorous human.
+  behavior: Fights in silent, coordinated packs to harvest victims and shield False
+    Harvest ritualists.
+  society: Cell-based False Harvest parish and rural cult networks in Blackwood Basin.
+  corruption_notes: Mentally and spiritually bound to the False Harvest rites.
+  harvested_material_item_ids: []
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  stat_block_references:
+  - 'Source comparison: cult thug / Berserker-Cult Fanatic hybrid (CR 2; AC 13 studded
+    leather under harvest cloth; HP 45; speed 30 ft.; PB +2; STR 16, DEX 14, CON 14,
+    INT 10, WIS 12, CHA 11; Saves Wis +3, Con +4; Skills Athletics +5, Intimidation
+    +2, Religion +2, Stealth +4; Dark Devotion; Reckless Harvest; Pack Harvest; Multiattack
+    two Reaping Sickle attacks +5 to hit, 1d6+3 slashing plus 1d4 necrotic; Blood-Offering
+    Parry reaction +2 AC. Token source: 5N_008_Harvest_Zealot.png).'
+  tactical_roles:
+  - melee pack skirmisher
+  - ritual bodyguard
+  abilities:
+  - Dark Devotion
+  - Reckless Harvest
+  - Pack Harvest
+  - Multiattack (two Reaping Sickles)
+  - Blood-Offering Parry
+  weaknesses: []

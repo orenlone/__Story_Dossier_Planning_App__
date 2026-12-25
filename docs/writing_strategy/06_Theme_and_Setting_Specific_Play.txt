@@ -1,0 +1,27 @@
+WHITE PAPER 06 — THEME AND SETTING-SPECIFIC PLAY
+Reconstructed working draft | 2026-11-01
+
+ROLE
+Explain the two configurable sections in White Paper 01 without imposing a particular worldview or special system on every setting. This paper governs creative integration, not a separate audit bureaucracy.
+
+TWO DISTINCT FIELDS
+- Setting-Specific Principle: a theme, philosophical question, social tension, or value supplied or naturally relevant to the adventure. Example heading: 'SEP Principle'.
+- Setting-Specific Treatment: a defining setting practice or mode of play that can be experienced or used. Example heading: 'Witchcraft and Occult Treatment'.
+Other assignments may choose other headings. If no special principle or treatment is supplied, do not fabricate one merely to complete a template.
+
+INSTRUCTIONS
+1. When a theme is relevant, express it through a concrete playable situation: stakes, conflicting interests, discoverable consequences, or a decision. Do not use NPC speeches or predetermined moral outcomes as a substitute for player experience.
+2. When a distinctive setting practice is relevant, show what PCs can actually do with it—investigate it, use it, bargain over it, change it, protect it, or confront its consequences. Avoid listing purely decorative motifs as gameplay.
+3. A flavor document may suggest high-level themes or narrative methods, but does not make its worldview, original plot, characters, or lore mandatory. Use the input precedence in White Papers 02 and 05.
+4. Let theme and setting practice support the adventure's existing 5e objectives rather than adding another required subsystem. Preserve player choice; do not make the adventure secretly punish disagreement with the writer's thesis.
+5. Across a collection, avoid mechanical repetition of one moral dilemma or setting practice, but do not manufacture theme quotas or perform a separate per-adventure philosophical audit.
+
+EXAMPLE — NOT AN INSTRUCTION
+Theme: protection versus control.
+Play situation: a ward genuinely protects a settlement but also monitors residents' dreams.
+Possible actions: investigate its function, negotiate consent, alter its operation, preserve it, or remove it.
+Setting treatment: a ritual system PCs can inspect or influence, if that is part of the approved setting.
+This is a situation to play, not a lesson the party must accept.
+
+COMPLETION STANDARD
+The theme or special treatment (when supplied) changes what can happen in play, rather than appearing only as decorative prose or a list of moral instructions.

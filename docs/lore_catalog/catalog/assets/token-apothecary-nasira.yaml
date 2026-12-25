@@ -1,0 +1,85 @@
+schema_version: 2
+id: asset.severed-valleys.token-apothecary-nasira
+record_type: asset
+title: Token — Apothecary Na'sira
+aliases:
+- SV_041_Apothecary_Nasira_The_Old_Herbal_Dispensary.png
+- 36_Apothecary_Na’sira_The_Old_Herbal_Dispensary.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Apothecary Na''sira. Visual
+  evidence: An East Asian-featured human woman with dark hair in a high bun, layered
+  purple work clothes, and a glowing blue-violet potion held in both hands.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Apothecary Na'sira
+- oakhaven-townspeople-artisans-and-farmers
+- graphic token
+- SV_041_Apothecary_Nasira_The_Old_Herbal_Dispensary.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-oakhaven-townspeople-and-trades
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.apothecary-nasira
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/36_Apothecary_Na’sira_The_Old_Herbal_Dispensary.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: cb0002846852377b32c40108546a5d75e8c7a77069c14a3736b7cc99c4c77a1e'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/36_Apothecary_Na’sira_The_Old_Herbal_Dispensary.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 36_Apothecary_Na’sira_The_Old_Herbal_Dispensary.jpg.
+    Original intake SHA-256: cb0002846852377b32c40108546a5d75e8c7a77069c14a3736b7cc99c4c77a1e.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_041_Apothecary_Nasira_The_Old_Herbal_Dispensary.png
+  media_type: image/jpeg
+  sha256: cb0002846852377b32c40108546a5d75e8c7a77069c14a3736b7cc99c4c77a1e
+  byte_size: 886594
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.apothecary-nasira
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

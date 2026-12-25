@@ -1,0 +1,86 @@
+﻿schema_version: 2
+id: npc.severed-valleys.elian-marr
+record_type: npc
+title: Ilyo Namar
+aliases:
+- Elian Marr
+status: canon
+visibility: gm-only
+summary: Child displaced from the inaccessible village.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Ilyo Namar
+- Elian Marr
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_108_Ilyo_Namar.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-elian-marr
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 48: The Forgotten Child > NPCs and Factions > Ilyo Namar'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Halfling
+  species_id: null
+  occupation: displaced child
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Halfling boy with golden-tan skin, unruly dark curls, hazel-green eyes, patched sheepskin vest, and a carved toy stag.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Halfling boy with golden-tan skin, unruly dark curls, hazel-green eyes, patched sheepskin vest, and a carved toy stag.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Commoner / displaced child. Token source: SV_108_Ilyo_Namar.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

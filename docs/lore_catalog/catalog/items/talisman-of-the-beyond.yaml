@@ -1,0 +1,78 @@
+schema_version: 2
+id: item.severed-valleys.talisman-of-the-beyond
+record_type: item
+title: Talisman of the Beyond
+aliases: []
+status: canon
+visibility: gm-only
+summary: A three-charge bone-and-hair relic (`SV_085_Relic_Talisman_Of_The_Beyond.png`) recovered at Thorne's Folly in Blackwood Basin that questions corpses, funerary objects, and supernatural bindings so critical evidence survives the loss of a witness.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.thornes-folly
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Talisman of the Beyond
+- SV_085_Relic_Talisman_Of_The_Beyond.png
+- relic
+tags:
+- item
+- relic
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-talisman-of-the-beyond
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Talisman of the Beyond
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+item:
+  identity:
+    item_kind: relic
+    unique: true
+    rarity_or_significance: Unique current Adventure relic with locked mechanics.
+    creator_ids: []
+  ownership:
+    current_owner_ids: []
+    current_location_ids:
+    - location.severed-valleys.severed-valleys
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: ''
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: Touch a corpse, funerary object, or supernatural binding and
+      ask up to three questions during one minute. A hostile binding resists with
+      DC 14 Wisdom or Charisma. Failure deals 1d10 psychic damage, spends no charge,
+      and prevents another attempt on that target for one hour.
+  adventure_functions:
+  - Confirms that Elias was taken north alive and that the Reliquary altar draws memory
+    as well as blood.

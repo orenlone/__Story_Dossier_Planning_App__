@@ -1,0 +1,107 @@
+schema_version: 2
+id: npc.severed-valleys.joric-nall
+record_type: npc
+title: Jori Nall
+aliases:
+- Jori Nall
+status: canon
+visibility: gm-only
+summary: Jori Nall is an Oakhaven girl who likes animals and cares for pets.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Jori Nall
+- village child and pet carer
+- Human
+- SV_117_Jori_Nall.png
+- Blackwood Basin Volume 1
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-joric-nall
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_117_Jori_Nall.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator ruling based on the accepted Volume 1 token graphic
+  created_or_acquired: '2026-09-10'
+  ownership_or_license: operator-authored setting material
+  source_asset_id: asset.severed-valleys.token-joric-nall
+  transformations:
+  - Visual identity reconciled against accepted Agro 5e token art on 2026-09-10.
+  - Removed the false Snarf identification and separated the conflicting adult DFA-assistant
+    lore into Kaio Nareth.
+  notes: The species of Joric's pet is intentionally not established.
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator ruling. She has no locked adventure role;
+  her child-and-pet concept is available for a future adventure.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: village child and pet carer
+  narrative_roles:
+  - village child
+  - pet carer
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A light-skinned human girl with chin-length chestnut hair, large hazel-gold eyes,
+    freckles, an oversized green cloak, and a small fuzzy-eared pet of unidentified
+    species held carefully in cloth.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Joric is an Oakhaven child who likes animals and cares for pets.
+    No existing adventure owns her.
+knowledge:
+  public_facts:
+  - She likes animals and is patient with frightened pets.
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: Tender, determined, and attentive to animals.
+  motivations:
+  - Care for animals and pets that need help.
+  voice_notes: Simple, direct questions and careful observations about animals.
+  appearance: A light-skinned human girl with chin-length chestnut hair, large hazel-gold
+    eyes, freckles, an oversized green cloak, and a small fuzzy-eared pet of unidentified
+    species held carefully in cloth.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Human. Class/archetype: Commoner. CR 0; AC 10; HP 6; speed 30
+    ft.; PB +2. STR 10, DEX 10, CON 10, INT 10, WIS 11, CHA 10. Saves: —. Skills:
+    one occupation skill +4. Traits: Basin Local: advantage on checks to recall ordinary
+    Blackwood roads, weather, and customs. Actions: Improvised tool +2 (1d4 damage);
+    Help. Signature feature: Gentle Bond: calm one non-hostile beast or frightened
+    child and grant advantage to communicate with it. Languages: Common plus one language
+    appropriate to family or profession. Token source: SV_117_Jori_Nall.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

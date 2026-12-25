@@ -1,0 +1,88 @@
+schema_version: 2
+id: asset.severed-valleys.token-mara-quist
+record_type: asset
+title: Token — Mara Quist
+aliases:
+- SV_065_Mara_Quist_DFA_Forewoman.png
+- 59_Mara_Quist_DFA_Forewoman.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Mara Quist. Visual evidence:
+  A mature dark-skinned dwarf woman with gray-streaked braids, a stern expression,
+  reinforced excavation leathers, a lantern, rolled shoring plans, and a brass plumb
+  bob.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Mara Quist
+- department-of-forbidden-archaeology
+- graphic token
+- SV_065_Mara_Quist_DFA_Forewoman.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-department-of-forbidden-archaeology
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.mara-quist
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/59_Mara_Quist_DFA_Forewoman.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: abc98f3d0a109d08eb8fc57147123dc36b82cb5c89c68ba151d43e7decc34b4b'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/59_Mara_Quist_DFA_Forewoman.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  - Replaced by an operator-rendered graphic matching the established female dwarf
+    excavation forewoman; the superseded mismatched graphic is preserved externally
+    as 101.png.
+  notes: 'Original filename: 59_Mara_Quist_DFA_Forewoman.jpg. Original intake SHA-256:
+    abc98f3d0a109d08eb8fc57147123dc36b82cb5c89c68ba151d43e7decc34b4b.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_065_Mara_Quist_DFA_Forewoman.png
+  media_type: image/png
+  sha256: ef61bcdc491595efb162c834dd6188172668633eb4af2b9085a5ef1c63d1b584
+  byte_size: 5650379
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.mara-quist
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

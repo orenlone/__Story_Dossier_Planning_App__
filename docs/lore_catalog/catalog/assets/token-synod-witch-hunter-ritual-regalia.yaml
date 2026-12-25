@@ -1,0 +1,85 @@
+schema_version: 2
+id: asset.severed-valleys.token-synod-witch-hunter-ritual-regalia
+record_type: asset
+title: Token — Synod Witch-Hunter — Ritual Regalia
+aliases:
+- SV_024_Synod_Witch_Hunter.png
+- SV_012_Hunter.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Sorya Kett — Ritual Regalia.
+  Visual evidence: An East Asian-featured human woman with long black hair, sharp
+  red eye paint, a forehead gem, and two depicted outfits: armored ritual regalia
+  and a simpler red field shirt under a dark cloak.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Synod Witch-Hunter
+- crimson-synod
+- graphic token
+- Sorya Kett, Synod Witch-Hunter
+- SV_024_Synod_Witch_Hunter.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-crimson-synod
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.synod-witch-hunter
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_012_Hunter.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 46bba98e3bced36663283481047ece028eda04ee0b254ea976f28066dd739c4a'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_012_Hunter.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_012_Hunter.png. Original intake SHA-256: 46bba98e3bced36663283481047ece028eda04ee0b254ea976f28066dd739c4a.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_024_Synod_Witch_Hunter.png
+  media_type: image/png
+  sha256: 46bba98e3bced36663283481047ece028eda04ee0b254ea976f28066dd739c4a
+  byte_size: 7746472
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.synod-witch-hunter
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

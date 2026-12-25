@@ -1,0 +1,158 @@
+schema_version: 2
+id: npc.severed-valleys.ghost-captain-alistair
+record_type: npc
+title: Ghost Captain Varkash Alistair
+aliases:
+- Ghost Captain Varkash Alistair
+- Varkash Alistair
+- Captain Varkash Alistair
+status: canon
+visibility: gm-only
+summary: Varkash Alistair commands the dead company at the Chasm of the Silver Stag and is a locked participant in Scourge.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+area_ids: []
+keywords:
+- Ghost Captain Varkash Alistair
+- Varkash Alistair
+- spectral field commander
+- Silver Stag field commander
+- Orc (Reborn spirit)
+- Blackwood Basin Volume 1
+- SV_049_Ghost_Captain_Alistair.png
+tags:
+- npc
+- group-silver-stag-and-spectral-patrols
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-ghost-captain-alistair
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Ghost Captain Varkash Alistair
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 44: The 500-Year Debt > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 46: The Arch-General’s Sword > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 54: The Chasm’s Toll > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 55: The Ghost Woods’ Bloom > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 59: The Sanguine Reliquary’s Heart > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 60: The Bridge of Slate > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 72: The Snarf Pilgrimage > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 86: The Order of the Silver Stag > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 91: The Re-Shattering > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 92: The Snarf Ascension > NPCs and Factions > Ghost Captain Varkash Alistair'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Orc (Reborn spirit)
+  species_id: null
+  occupation: Silver Stag field commander
+  narrative_roles:
+  - spectral field commander
+  - Silver Stag field commander
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A blue spectral Orc man with short horns or tusk ridges, pale burning eyes, ancient armor, and a long spear amid ghost flame.
+continuity:
+  current_status: active spectral existence
+  home_location_id: location.severed-valleys.reliquary-road
+  current_location_id: location.severed-valleys.reliquary-road
+  faction_ids:
+  - faction.severed-valleys.silver-stags
+  relationship_ids:
+  - relationship.severed-valleys.vaelen-and-alistair-command
+  event_ids: []
+  chronology_notes: Varkash Alistair commands the dead company at the Chasm of the Silver Stag and is a locked participant in Scourge.
+knowledge:
+  public_facts:
+  - He can raise the broken crossing briefly for travelers whose oath he accepts.
+  gm_only_facts:
+  - 'Varkash Alistair commands the dead company at the Chasm of the Silver Stag and is a locked participant in Scourge. Bridge Oath: while an ally honors a spoken oath, Alistair can prevent that ally from falling or being forcibly moved.'
+  secrets:
+  - He knows freeing his company may also release the enemy they died containing.
+presentation:
+  personality: Solemn, honorable, and angered by promises made for convenience.
+  motivations:
+  - Fulfill the obligations of Silver Stag field commander without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Grave formality; asks exactly what a traveler is willing to promise.
+  appearance: A blue spectral Orc man with short horns or tusk ridges, pale burning eyes, ancient armor, and a long spear amid ghost flame.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Orc (Reborn spirit). Class/archetype: Fighter (Cavalier). CR 8; AC 18; HP 136; speed 0 ft., fly 40 ft. (hover); PB +3. STR 18, DEX 16, CON 18, INT 15, WIS 18, CHA 19. Saves: Con +7, Wis +7, Cha +7. Skills: History +5, Perception +7, Persuasion +7. Traits: Incorporeal Movement; Magic Resistance; Oathbound Commander; Legendary Resistance (1/day). Actions: Multiattack (3); spectral weapon +7 (2d10+4 force); Command the Crossing (recharge 5–6). Signature feature: Bridge Oath: while an ally honors a spoken oath, Alistair can prevent that ally from falling or being forcibly moved. Languages: Common, Orc. Token source: SV_049_Ghost_Captain_Alistair.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

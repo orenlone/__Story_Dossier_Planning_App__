@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.sergeant-rhazga-holt
+record_type: npc
+title: Sergeant Rhazga Holt
+aliases:
+- Sergeant Rhazga Holt
+status: canon
+visibility: internal
+summary: 'Sergeant Rhazga Holt — Commander of the twelve outpost guards; maintains order and protects the waystation perimeter. in Garrison Barracks & Watch Gatehouse.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Sergeant Rhazga Holt
+- SV_171_Sergeant_Rhazga_Holt.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-sergeant-rhazga-holt
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-sergeant-rhazga-holt
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Sergeant Rhazga Holt
+  lineage: 'Half-Orc Woman (she/her), veteran sentinel'
+  occupation: 'Commander of the twelve outpost guards; maintains order and protects the waystation perimeter.'
+  location: 'Garrison Barracks & Watch Gatehouse'
+appearance:
+  visual_description: 'Commander of the twelve outpost guards; maintains order and protects the waystation perimeter. (Half-Orc Woman (she/her), veteran sentinel). Depicted in token SV_171_Sergeant_Rhazga_Holt.png.'
+personality:
+  traits: 'Gruff, vigilant, no-nonsense veteran who keeps her soldiers disciplined and sober during night watch.'
+background:
+  history: 'Fought boundary incursions along the timberline for twenty years before taking the Talon Outpost post. Despises the Syndicate and refuses to let their agents carry weapons openly in her yard.'
+voice:
+  model_id: '2727e89d949a470fb3c8db8278306d36'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

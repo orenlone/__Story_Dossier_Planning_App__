@@ -1,0 +1,46 @@
+schema_version: 2
+id: npc.severed-valleys.ishara-varkesh
+record_type: npc
+title: "Ishara Varkesh"
+aliases:
+- "Ishara Veyl"
+- "Iria Venn"
+status: canon
+visibility: gm-only
+summary: "Half-Orc antiquarian, historian, and lore-keeper in the Basin; kin to gatehouse factor Rogha Varkesh (SV_158) and scout leader Rhazga Varkesh (SV_110). Advocates for respectful handling of historical remains."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- "Ishara Varkesh"
+- "Ishara Veyl"
+- "Iria Venn"
+- "SV_112_Ishara_Varkesh.png"
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- volume-2-queue
+- token-backed
+identity:
+  ancestry_or_species: "Half-Orc"
+  gender_presentation: "Woman"
+  pronouns: "she/her"
+  distinguishing_features:
+  - "Subtle lower tusks"
+  - "Terracotta-olive skin tone"
+  - "Crimson-brown braided hair"
+  - "Wireframe reading spectacles and scholar's seal"
+presentation:
+  appearance: "A scholarly Half-Orc woman in a charcoal-and-burgundy scholar coat with fitted velvet bodice, holding historical codices."
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.factor-rogha-varkesh
+- npc.severed-valleys.rhazga-varkesh
+- npc.severed-valleys.confessor-ghorak-varkesh
+
+voice:
+  model_id: 'NA'

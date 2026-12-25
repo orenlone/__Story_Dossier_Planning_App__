@@ -1,0 +1,1755 @@
+{
+  "microElements": [
+    {
+      "id": 1,
+      "name": "Send live actions and pick one referee",
+      "technicalName": "Ephemeral Socket Bus & Single-GM Guard",
+      "aliases": [
+        "socket messages",
+        "active GM",
+        "match authority",
+        "live events"
+      ],
+      "href": "micro-elements/001/index.html",
+      "searchText": "#1 send live actions and pick one referee ephemeral socket bus & single-gm guard tier a foundry-core native-foundry compatible foundry owlbear standalone native foundry socket.io bus (`module.<id>`); use broadcastchannel/websocket adapter on owlbear or standalone.   socket messages active gm match authority live events broadcasts 10-20 hz arcade events without leveldb writes; gates authority on game.user.isactivegm. pattern: zero-db socket.io v4 + local echo. relay siege mockfoundrybuscore attachmockfoundrybus foundrybusclient "
+    },
+    {
+      "id": 2,
+      "name": "Stop at walls and check what is visible",
+      "technicalName": "Wall Raycasting & Swept Wall Collision",
+      "aliases": [
+        "wall rays",
+        "raycast",
+        "collision",
+        "line of sight",
+        "cover"
+      ],
+      "href": "micro-elements/002/index.html",
+      "searchText": "#2 stop at walls and check what is visible wall raycasting & swept wall collision tier a foundry-core native-foundry compatible foundry owlbear standalone  core wall-raycast primitive. pair with #40 for fast bullet ccd, #114 for turret clear-shot checks, and #121 for los-gated item pickups. #40 #114 #121 wall rays raycast collision line of sight cover native wall-quadtree raycast for hitscan lasers, guard los checks, and bullet wall stops. pattern: clockwisesweeppolygon any/closest/all. the hollow gate briarwatch outpost the gilded lock relay siege grid.raycast grid.haslineofsight "
+    },
+    {
+      "id": 3,
+      "name": "Reuse sparks and tracers",
+      "technicalName": "Zero-Alloc Pooled GPU Particles",
+      "aliases": [
+        "particle pool",
+        "effects budget",
+        "impact sparks"
+      ],
+      "href": "micro-elements/003/index.html",
+      "searchText": "#3 reuse sparks and tracers zero-alloc pooled gpu particles tier a foundry-core native-foundry compatible foundry owlbear standalone  use #3 pooled cpu/pixi particles on foundry and owlbear; #65 webgl2/webgpu gpu particles is standalone-only. #65 particle pool effects budget impact sparks spawns bullet tracers, sparks, fireflies, and shatter bursts on canvas.primary with zero sprite churn. pattern: native spritemesh object pool. relay siege briarwatch outpost particlepool "
+    },
+    {
+      "id": 4,
+      "name": "Click a creature to target it",
+      "technicalName": "Token Quadtree Broad-Phase & Picking",
+      "aliases": [
+        "token picking",
+        "pointer selection",
+        "nearest click"
+      ],
+      "href": "micro-elements/004/index.html",
+      "searchText": "#4 click a creature to target it token quadtree broad-phase & picking tier a foundry-core native-foundry compatible foundry owlbear standalone    token picking pointer selection nearest click filters overlapping tokens in a hitbox or maps cursor pixels to exact world coordinates. pattern: instant bounding-box candidate query. the gilded lock relay siege trybegindagger strikeguard "
+    },
+    {
+      "id": 5,
+      "name": "Restart recoil or an animation mid-motion",
+      "technicalName": "Interruptible Ticker Tweens",
+      "aliases": [
+        "tweens",
+        "recoil",
+        "interruptible animation"
+      ],
+      "href": "micro-elements/005/index.html",
+      "searchText": "#5 restart recoil or an animation mid-motion interruptible ticker tweens tier a foundry-core native-foundry compatible foundry owlbear standalone    tweens recoil interruptible animation runs snappy attack lunges, turret recoil, and knockback tweens without orphaned timers. pattern: named animations cancel cleanly. relay siege fireturret "
+    },
+    {
+      "id": 6,
+      "name": "Trigger an action when a player enters an area",
+      "technicalName": "Spatial Trigger Regions",
+      "aliases": [
+        "trigger zone",
+        "haunt region",
+        "region enter",
+        "loot radius"
+      ],
+      "href": "micro-elements/006/index.html",
+      "searchText": "#6 trigger an action when a player enters an area spatial trigger regions tier a foundry-core native-foundry compatible foundry owlbear standalone  triggers on entering a region. add #121 when interactions must also verify wall line-of-sight so players cannot trigger pickups through walls. #121 trigger zone haunt region region enter loot radius fires automatic events when tokens enter ghost wake zones, trap pads, finish lines, or reeds. pattern: multi-client enter/exit/move triggers. the gilded lock the hollow gate reedwater run tryinteract "
+    },
+    {
+      "id": 7,
+      "name": "Keep pieces inside walls and draw a game layer",
+      "technicalName": "Wall-Clamped Movement & Custom Layers",
+      "aliases": [
+        "token movement clamp",
+        "canvas layer",
+        "collision",
+        "overlay"
+      ],
+      "href": "micro-elements/007/index.html",
+      "searchText": "#7 keep pieces inside walls and draw a game layer wall-clamped movement & custom layers tier a foundry-core native-foundry compatible foundry owlbear standalone    token movement clamp canvas layer collision overlay blocks wall clipping natively and mounts isolated 60 fps pixi layers into config.canvas.layers. pattern: inject z-ordered canvaslayer. the gilded lock the hollow gate briarwatch outpost reedwater run grid.moveslide "
+    },
+    {
+      "id": 8,
+      "name": "Open a second view or jump through a ledge",
+      "technicalName": "v14 Pop-Outs, One-Way Surfaces & Grid Shapes",
+      "aliases": [
+        "pop-out",
+        "one-way platforms",
+        "region shapes"
+      ],
+      "href": "micro-elements/008/index.html",
+      "searchText": "#8 open a second view or jump through a ledge v14 pop-outs, one-way surfaces & grid shapes tier a foundry-core native-foundry compatible foundry standalone pop-out windows are native in foundry v14 and standalone; owlbear extensions run inside a single popover/modal.   pop-out one-way platforms region shapes adds native pop-out browser windows, one-way jump-through platforms, and arbitrary grid regions. pattern: second-window viewports + drop-throughs. signal runner the hollow gate buildcoursegeometry "
+    },
+    {
+      "id": 9,
+      "name": "Draw scene marks and custom visual passes",
+      "technicalName": "Native Shader Hooks & Bundled PIXI Primitives",
+      "aliases": [
+        "filters",
+        "decals",
+        "render primitives",
+        "shader hooks"
+      ],
+      "href": "micro-elements/009/index.html",
+      "searchText": "#9 draw scene marks and custom visual passes native shader hooks & bundled pixi primitives tier a foundry-core native-foundry compatible foundry standalone uses foundry pixi shader hooks; map to canvas2d/webgl layers in standalone.   filters decals render primitives shader hooks draws persistent footprints/craters, shockwave ripples, flexible ropes, and custom glsl filters natively. pattern: rendertexture + displacement + simplerope.   "
+    },
+    {
+      "id": 10,
+      "name": "Animate glow and distortion on an object",
+      "technicalName": "GPU-Cached Placeable Shaders & Uniform Loops",
+      "aliases": [
+        "cached shader",
+        "warp",
+        "uniform",
+        "token glow"
+      ],
+      "href": "micro-elements/010/index.html",
+      "searchText": "#10 animate glow and distortion on an object gpu-cached placeable shaders & uniform loops tier b foundry-modules foundry-pattern compatible foundry standalone pixi placeable filter loop for foundry/standalone.   cached shader warp uniform token glow applies animated bloom, shockwave, glow, twist, and old-film filters to tokens/tiles without hitching. pattern: pre-compile shaders at world load.   "
+    },
+    {
+      "id": 11,
+      "name": "Play a timed animation and its sound together",
+      "technicalName": "Canvas Layer Animation Pipeline & A/V Sync",
+      "aliases": [
+        "A/V sync",
+        "sequencer",
+        "audio cues"
+      ],
+      "href": "micro-elements/011/index.html",
+      "searchText": "#11 play a timed animation and its sound together canvas layer animation pipeline & a/v sync tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    a/v sync sequencer audio cues manages custom canvas layer lifecycles, chained visual/audio effects, and multi-client playback sync. pattern: chained webm/sprite fx + easing. signal runner arcadeaudioengine "
+    },
+    {
+      "id": 12,
+      "name": "Hide scene particles inside a region",
+      "technicalName": "Scene-Wide Particles & Region/POV-Masked Filters",
+      "aliases": [
+        "fog",
+        "fireflies",
+        "masked weather",
+        "regional filter"
+      ],
+      "href": "micro-elements/012/index.html",
+      "searchText": "#12 hide scene particles inside a region scene-wide particles & region/pov-masked filters tier b foundry-modules foundry-pattern compatible foundry standalone    fog fireflies masked weather regional filter composites scene-level filters and emitters while masking or suppressing effects inside scene regions. pattern: region-scoped weather & pov masks. reedwater run togglecarvetile "
+    },
+    {
+      "id": 13,
+      "name": "Build and edit a side-scrolling level",
+      "technicalName": "Networked Platformer Physics & Level Editor",
+      "aliases": [
+        "platformer editor",
+        "checkpoints",
+        "movable platforms"
+      ],
+      "href": "micro-elements/013/index.html",
+      "searchText": "#13 build and edit a side-scrolling level networked platformer physics & level editor tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    platformer editor checkpoints movable platforms turns foundry scenes into real-time multiplayer side-scrollers with spikes, portals, hearts, and checkpoints. pattern: gravity, wall-jump & triggers on scene. signal runner buildcoursegeometry switchmode "
+    },
+    {
+      "id": 14,
+      "name": "Lock a piece in place during an encounter",
+      "technicalName": "Dual-Layer Movement Lock & ActiveGM Guard",
+      "aliases": [
+        "seat lock",
+        "drag lock",
+        "fixed turret",
+        "referee"
+      ],
+      "href": "micro-elements/014/index.html",
+      "searchText": "#14 lock a piece in place during an encounter dual-layer movement lock & activegm guard tier a foundry-modules foundry-pattern compatible foundry owlbear standalone locks foundry token movement via activegm guard; map to host lock state in owlbear/standalone.   seat lock drag lock fixed turret referee locks player token dragging for fixed turret seats or cutscenes while cleanly guarding gm loops. pattern: token._candrag + premovetoken lock. briarwatch outpost relay siege pickseat "
+    },
+    {
+      "id": 15,
+      "name": "Click a destination and follow a route",
+      "technicalName": "Right-Click RTS Token Movement",
+      "aliases": [
+        "right click",
+        "RTS",
+        "pathing",
+        "move to point"
+      ],
+      "href": "micro-elements/015/index.html",
+      "searchText": "#15 click a destination and follow a route right-click rts token movement tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    right click rts pathing move to point replaces drag-and-drop movement with fluid real-time rts right-click steering. pattern: real-time click-to-steer tokens. the hollow gate grid.followfield grid.lowestneighbor "
+    },
+    {
+      "id": 16,
+      "name": "Rotate a map while keeping directions intuitive",
+      "technicalName": "45° Camera Rotation & Remapped 8-Way WASD",
+      "aliases": [
+        "45 degree camera",
+        "screen-aligned controls"
+      ],
+      "href": "micro-elements/016/index.html",
+      "searchText": "#16 rotate a map while keeping directions intuitive 45° camera rotation & remapped 8-way wasd tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    45 degree camera screen-aligned controls rotates the camera smoothly in 45° increments, auto-remaps wasd directions, and refreshes vision. pattern: canvas.stage.rotation + vision sync. the hollow gate  "
+    },
+    {
+      "id": 17,
+      "name": "Patrol and react to what the guard sees",
+      "technicalName": "Automated Enemy Patrol & Vision Triggers",
+      "aliases": [
+        "patrol routes",
+        "vision triggers",
+        "stationary guard"
+      ],
+      "href": "micro-elements/017/index.html",
+      "searchText": "#17 patrol and react to what the guard sees automated enemy patrol & vision triggers tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    patrol routes vision triggers stationary guard runs automated guard patrol paths with sight-triggered alerts and trailing ambient sound. pattern: core vision checks + trailing audio. the gilded lock reedwater run relay siege setguardmode stepgildedlock "
+    },
+    {
+      "id": 18,
+      "name": "Let others watch a timed input challenge",
+      "technicalName": "Socket-Synced Timed Reflex HUD + Spectating",
+      "aliases": [
+        "spectator",
+        "reflex HUD",
+        "QTE"
+      ],
+      "href": "micro-elements/018/index.html",
+      "searchText": "#18 let others watch a timed input challenge socket-synced timed reflex hud + spectating tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    spectator reflex hud qte runs real-time timed directional key-sequence challenges in a ui window watched live by the table. pattern: live spectator key-sequence hud. signal runner judgebeat buildbeatnotes "
+    },
+    {
+      "id": 19,
+      "name": "Run a catch bar or button sequence",
+      "technicalName": "Canvas-to-HUD Fishing, QTEs, Hacking & Highscores",
+      "aliases": [
+        "fishing",
+        "hacking",
+        "high scores",
+        "timing minigame"
+      ],
+      "href": "micro-elements/019/index.html",
+      "searchText": "#19 run a catch bar or button sequence canvas-to-hud fishing, qtes, hacking & highscores tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    fishing hacking high scores timing minigame pairs board interaction with timed catch bars, competitive qtes, gm-vs-player hacking, and leaderboards. pattern: canvas click launches reflex hud. signal runner triggercatch "
+    },
+    {
+      "id": 20,
+      "name": "Give players different cockpit jobs",
+      "technicalName": "Asymmetric 3–6 Player Station Cockpits",
+      "aliases": [
+        "gunner",
+        "radar",
+        "engineer",
+        "seats",
+        "stations"
+      ],
+      "href": "micro-elements/020/index.html",
+      "searchText": "#20 give players different cockpit jobs asymmetric 3–6 player station cockpits tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    gunner radar engineer seats stations splits 3–6 players into distinct real-time roles (gunners, radar, shields, engineering) with asymmetric info. pattern: parallel role minigames, zero waiting. relay siege briarwatch outpost triggerradar triggershield starthack "
+    },
+    {
+      "id": 21,
+      "name": "Rotate a chamber or gate",
+      "technicalName": "Rotating Maze Chambers (Live Shadows)",
+      "aliases": [
+        "hinged door",
+        "moving wall",
+        "live shadow",
+        "gate angle"
+      ],
+      "href": "micro-elements/021/index.html",
+      "searchText": "#21 rotate a chamber or gate rotating maze chambers (live shadows) tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    hinged door moving wall live shadow gate angle links walls, tiles, lights, and sounds to a pivot token so levers rotate whole rooms with live shadows. pattern: token attacher + matt 90°-360° spin. the hollow gate getgatetip raycastwithgate "
+    },
+    {
+      "id": 22,
+      "name": "Break a wall and open a shortcut",
+      "technicalName": "Destructible Maze Walls (Single Target Proxy)",
+      "aliases": [
+        "cracked wall",
+        "destructible cover",
+        "shortcut"
+      ],
+      "href": "micro-elements/022/index.html",
+      "searchText": "#22 break a wall and open a shortcut destructible maze walls (single target proxy) tier b foundry-modules foundry-pattern compatible foundry owlbear standalone    cracked wall destructible cover shortcut breaks walls mid-fight using one reusable invisible attackable token + mass edit prefab swap. pattern: 1 invisible token swaps wall prefab. the hollow gate tryinteractorbreak "
+    },
+    {
+      "id": 23,
+      "name": "Record the result when a run ends",
+      "technicalName": "Programmatic Ruleset Rollout Hook",
+      "aliases": [
+        "save score",
+        "world state",
+        "system hook",
+        "milestone"
+      ],
+      "href": "micro-elements/023/index.html",
+      "searchText": "#23 record the result when a run ends programmatic ruleset rollout hook tier b foundry-modules foundry-pattern compatible foundry owlbear standalone writes run milestones to foundry actor/journal flags; map to localstorage/save-file in standalone.   save score world state system hook milestone separates fast simulation loops from authoritative foundry system rollouts and character stats (*mage-hand*). pattern: commit outcomes to native system docs. the gilded lock relay siege reedwater run savescore "
+    },
+    {
+      "id": 24,
+      "name": "Store many creatures in compact tables",
+      "technicalName": "Zero-GC TypedArray SoA ECS",
+      "aliases": [
+        "typed arrays",
+        "ECS",
+        "structure of arrays"
+      ],
+      "href": "micro-elements/024/index.html",
+      "searchText": "#24 store many creatures in compact tables zero-gc typedarray soa ecs tier a engine-sync headless-sim-sync compatible foundry owlbear standalone  single-threaded typedarray soa ecs works everywhere (foundry, owlbear, standalone). #26 adds sharedarraybuffer multithreading which requires coop/coep headers. #26 typed arrays ecs structure of arrays eliminates v8 gc pauses and boosts cache locality 1.58×–24.9× using contiguous typedarray tables. pattern: flat float32/uint32 column stores.   "
+    },
+    {
+      "id": 25,
+      "name": "Send only changed positions",
+      "technicalName": "Binary State Serialization & Snapshot Diffing",
+      "aliases": [
+        "binary diffs",
+        "snapshots",
+        "bandwidth",
+        "removals"
+      ],
+      "href": "micro-elements/025/index.html",
+      "searchText": "#25 send only changed positions binary state serialization & snapshot diffing tier a engine-sync headless-sim-sync compatible foundry owlbear standalone    binary diffs snapshots bandwidth removals packs entity state diffs directly into preallocated binary buffers for compact 10-20 hz network sync. pattern: zero-alloc arraybuffer delta packets. relay siege snapshotrelaysiege "
+    },
+    {
+      "id": 26,
+      "name": "Share creature positions with a worker",
+      "technicalName": "Multithreaded SharedArrayBuffer ECS Stores",
+      "aliases": [
+        "SharedArrayBuffer",
+        "shared ECS",
+        "shared memory"
+      ],
+      "href": "micro-elements/026/index.html",
+      "searchText": "#26 share creature positions with a worker multithreaded sharedarraybuffer ecs stores tier c engine-sync standalone-worker not-compatible-with-foundry standalone requires coop/coep cross-origin isolation headers for sharedarraybuffer, which standard foundry vtt servers and third-party vtt iframes do not send. extends #24 typedarray soa ecs across web workers via sharedarraybuffer. use #24 on foundry/owlbear; only use #26 in standalone builds where you control http headers. #24 sharedarraybuffer shared ecs shared memory shares flat typedarray component buffers across web workers when coop/coep isolation is enabled. pattern: parallel web worker soa tables.'   "
+    },
+    {
+      "id": 27,
+      "name": "Queue hits and apply them in order",
+      "technicalName": "Staged Mutation Barriers & Declarative DAG Rules",
+      "aliases": [
+        "damage batching",
+        "staged mutation",
+        "rule graph",
+        "DAG"
+      ],
+      "href": "micro-elements/027/index.html",
+      "searchText": "#27 queue hits and apply them in order staged mutation barriers & declarative dag rules tier b engine-sync headless-sim-sync compatible foundry owlbear standalone    damage batching staged mutation rule graph dag prevents double-hit bullet bugs and race conditions via staged queues, sync barriers, and json rule dags. pattern: deferred vs immediate lifecycle sync. relay siege steprelaysiege "
+    },
+    {
+      "id": 28,
+      "name": "Update game rules at a steady rate",
+      "technicalName": "Accumulator Fixed-Timestep Loop",
+      "aliases": [
+        "fixed step",
+        "accumulator",
+        "60 Hz"
+      ],
+      "href": "micro-elements/028/index.html",
+      "searchText": "#28 update game rules at a steady rate accumulator fixed-timestep loop tier a engine-sync headless-sim-sync compatible foundry owlbear standalone    fixed step accumulator 60 hz keeps physics identical on 60/120/144 hz displays while clamping spiral-of-death lag spikes. pattern: fixed dt + render lerp + panic clamp. the gilded lock briarwatch outpost the hollow gate reedwater run relay siege signal runner fixedstepper "
+    },
+    {
+      "id": 29,
+      "name": "Show your action immediately and smooth the remote view",
+      "technicalName": "Client-Side Prediction & Entity Interpolation",
+      "aliases": [
+        "prediction",
+        "interpolation",
+        "reconciliation",
+        "latency"
+      ],
+      "href": "micro-elements/029/index.html",
+      "searchText": "#29 show your action immediately and smooth the remote view client-side prediction & entity interpolation tier a engine-sync headless-sim-sync compatible foundry owlbear standalone  use #29 client prediction + interpolation over foundry socket.io. #30/#31 webrtc p2p rollback is standalone-only. #30 #31 prediction interpolation reconciliation latency applies local inputs immediately, reconciles against gm snapshots, and smoothly interpolates remote actors. pattern: zero-lag local feel under 250 ms rtt. relay siege foundrybusclient.setlatency "
+    },
+    {
+      "id": 30,
+      "name": "Roll back when delayed input arrives",
+      "technicalName": "P2P Rollback & Lockstep Netcode (WebRTC)",
+      "aliases": [
+        "rollback",
+        "lockstep",
+        "peer delay",
+        "WebRTC"
+      ],
+      "href": "micro-elements/030/index.html",
+      "searchText": "#30 roll back when delayed input arrives p2p rollback & lockstep netcode (webrtc) tier c engine-sync standalone-netcode not-compatible-with-foundry standalone webrtc peer-to-peer fighting-game rollback clashes with foundry vtt's server-relayed socket.io + single active gm authority model. shares netcode goals with #1 (socket bus) and #29 (prediction/interpolation). use #1 + #29 in foundry; reserve #30/#31 for standalone p2p multiplayer action games. #1 #29 #31 rollback lockstep peer delay webrtc runs fighting-game optimistic simulation with direct peer-to-peer input exchange and state resimulation. pattern: rollbackwrapper over webrtc datachannel.' relay siege steprollbackdrill "
+    },
+    {
+      "id": 31,
+      "name": "Check that multiple views agree after replay",
+      "technicalName": "N-Player Rollback Engine & Desync Hash",
+      "aliases": [
+        "desync checksum",
+        "resimulation",
+        "deterministic peers"
+      ],
+      "href": "micro-elements/031/index.html",
+      "searchText": "#31 check that multiple views agree after replay n-player rollback engine & desync hash tier c engine-sync standalone-netcode not-compatible-with-foundry standalone multi-peer rollback + full state re-simulation assumes p2p lockstep transport rather than foundry's gm-authoritative socket.io bus. pairs with #30 for n-player standalone p2p rollback. for foundry rewind/replay without p2p netcode, use #32 (deterministic input replay & time-rewind buffer) instead. #25 #29 #30 #32 desync checksum resimulation deterministic peers adds ring-buffered snapshots, deterministic desync hashing, and compressed transport segmentation. pattern: inputbuffer + game.hash() desync check.' relay siege steprollbackdrill "
+    },
+    {
+      "id": 32,
+      "name": "Rewind a few seconds and replay the old path",
+      "technicalName": "Deterministic Input Replay & Time-Rewind Buffer",
+      "aliases": [
+        "rewind",
+        "time travel",
+        "replay echo"
+      ],
+      "href": "micro-elements/032/index.html",
+      "searchText": "#32 rewind a few seconds and replay the old path deterministic input replay & time-rewind buffer tier b engine-sync headless-sim-sync compatible foundry owlbear standalone    rewind time travel replay echo records compact tick-stamped inputs for ghost races, kill-cams, or past-self co-op switch puzzles. pattern: seeded xorshift32 + typedarray ring. the hollow gate recordframe triggerrewind "
+    },
+    {
+      "id": 33,
+      "name": "Move objects from a shared clock",
+      "technicalName": "Zero-Bandwidth Pure-Function Motion",
+      "aliases": [
+        "clock-driven motion",
+        "drifting core",
+        "deterministic projectile",
+        "zero bandwidth"
+      ],
+      "href": "micro-elements/033/index.html",
+      "searchText": "#33 move objects from a shared clock zero-bandwidth pure-function motion tier a engine-sync headless-sim-sync compatible foundry owlbear standalone    clock-driven motion drifting core deterministic projectile zero bandwidth moves drifting powerups, pendulums, and orbiting hazards in lockstep across all browsers with 0 packets. pattern: pos = f(now - matchstart). relay siege spawnenemy "
+    },
+    {
+      "id": 34,
+      "name": "Pass frames between threads through a ring",
+      "technicalName": "Wait-Free SPSC Ring Buffer (Atomics)",
+      "aliases": [
+        "SPSC",
+        "Atomics",
+        "wait-free queue"
+      ],
+      "href": "micro-elements/034/index.html",
+      "searchText": "#34 pass frames between threads through a ring wait-free spsc ring buffer (atomics) tier c engine-sync standalone-worker not-compatible-with-foundry standalone uses sharedarraybuffer + atomics wait-free ring buffers requiring coop/coep headers unavailable in default foundry vtt hosting. high-throughput inter-thread transport for #26/#35/#68 in standalone apps. on foundry/owlbear, stay single-threaded or pass small structured-clone messages. #26 #35 #68 spsc atomics wait-free queue streams real-time audio or simulation frames across threads with zero postmessage serialization overhead. pattern: lock-free worker-to-audioworklet stream.'   "
+    },
+    {
+      "id": 35,
+      "name": "Draw radar in a background worker",
+      "technicalName": "Off-Main-Thread Worker + OffscreenCanvas",
+      "aliases": [
+        "OffscreenCanvas",
+        "worker render",
+        "radar inset"
+      ],
+      "href": "micro-elements/035/index.html",
+      "searchText": "#35 draw radar in a background worker off-main-thread worker + offscreencanvas tier c engine-sync standalone-worker not-compatible-with-foundry standalone offscreencanvas background worker rendering cannot share foundry's main-thread pixi.application stage and requires isolation headers for zero-copy paths. useful in standalone games with heavy secondary canvas/radar views. on foundry, render overlays on foundry pixi layers (#7) or the dom hud (#74). #26 #34 #74 offscreencanvas worker render radar inset isolates heavy rendering from dom/hud; checks crossoriginisolated and falls back to transferable buffers. pattern: 3×–9× render lift; auto-degrades cleanly.'   "
+    },
+    {
+      "id": 36,
+      "name": "Find nearby targets using bucket counts",
+      "technicalName": "3-Pass Counting-Sort Spatial Hash",
+      "aliases": [
+        "counting sort",
+        "broad phase",
+        "spatial hash"
+      ],
+      "href": "micro-elements/036/index.html",
+      "searchText": "#36 find nearby targets using bucket counts 3-pass counting-sort spatial hash tier a physics-spatial headless-spatial compatible foundry owlbear standalone  canonical parameterized spatial hash for all platforms (51×33+ safe). supersedes #37 and #38; optionally pair with #39 visual bucket overlay during debugging. #37 #38 #39 counting sort broad phase spatial hash rebuilds a flat typedarray hash every tick with prefix sums over occupied buckets only. pattern: 600 enemies + 900 bullets, 0 allocs. relay siege spatialhash "
+    },
+    {
+      "id": 37,
+      "name": "Put moving objects in power-of-two cells",
+      "technicalName": "Bit-Shifted Power-of-Two Spatial Hash",
+      "aliases": [
+        "bit shift",
+        "broad phase",
+        "64 pixel cells"
+      ],
+      "href": "micro-elements/037/index.html",
+      "searchText": "#37 put moving objects in power-of-two cells bit-shifted power-of-two spatial hash tier c physics-spatial headless-spatial superseded foundry owlbear standalone compatible with foundry, but superseded by #36 which parameterizes arbitrary cell sizes and world dimensions (51×33+ safe) without fixed bit-shift ceilings. shares 2d spatial hashing with #36 and #38. always default to #36 in new games; only consult #37 if hand-tuning power-of-two (64px) bit-shift hot paths. #36 #38 #39 bit shift broad phase 64 pixel cells fast o(1) 2d spatial lookup using power-of-two bit shifts and non-discarded bucket pools. pattern: bit-shift cell math + pooled buckets.'   "
+    },
+    {
+      "id": 38,
+      "name": "Find immediate neighbors in a lightweight grid",
+      "technicalName": "Lightweight TypeScript 2D Spatial Grid",
+      "aliases": [
+        "proximity",
+        "separation",
+        "spatial grid"
+      ],
+      "href": "micro-elements/038/index.html",
+      "searchText": "#38 find immediate neighbors in a lightweight grid lightweight typescript 2d spatial grid tier c physics-spatial headless-spatial superseded foundry owlbear standalone compatible with foundry, but superseded by #36 which provides zero-gc counting-sort buckets for both broad-phase collision and neighbor separation. lighter proximity-only neighbor grid overlapping #36. prefer #36 so collision and boid/pack separation share one spatial structure. #36 #37 #39 proximity separation spatial grid clean, compact 2d spatial partitioning module for fast broad-phase proximity filtering. pattern: minimal ts proximity grid.'   "
+    },
+    {
+      "id": 39,
+      "name": "Draw the collision buckets on screen",
+      "technicalName": "Visual-Debug Spatial Hash Grid",
+      "aliases": [
+        "spatial hash overlay",
+        "occupied buckets"
+      ],
+      "href": "micro-elements/039/index.html",
+      "searchText": "#39 draw the collision buckets on screen visual-debug spatial hash grid tier c physics-spatial headless-spatial superseded foundry owlbear standalone compatible with foundry, superseded as a standalone hash by #36 — keep its bucket-visualization pattern as an optional debug overlay for #36. overlaps #36 by bundling a spatial hash with debug drawing. use #36 for simulation storage and borrow #39's occupied-bucket overlay only in dev/debug view. #36 #37 #38 spatial hash overlay occupied buckets spatial hash implementation bundled with visual cell debugging helpers for tuning cell sizes. pattern: built-in grid debug overlays.'   "
+    },
+    {
+      "id": 40,
+      "name": "Stop fast shots on the first thing crossed",
+      "technicalName": "Swept CCD & 32-Bit Collision Bitmasks",
+      "aliases": [
+        "swept collision",
+        "projectile hits",
+        "cover",
+        "collision mask"
+      ],
+      "href": "micro-elements/040/index.html",
+      "searchText": "#40 stop fast shots on the first thing crossed swept ccd & 32-bit collision bitmasks tier a physics-spatial headless-spatial compatible foundry owlbear standalone  use #40 for fast projectiles/swept segment checks with 32-bit bitmasks; use #2 for sight/wall raycasts. #2 swept collision projectile hits cover collision mask sweeps fast shots across ticks so bullets never skip thin targets, filtered via 1-op bitwise layer masks. pattern: linear_cast stops bullet tunneling. briarwatch outpost relay siege the gilded lock firegun stepbriarwatch "
+    },
+    {
+      "id": 41,
+      "name": "Aim a turret and reuse its shots",
+      "technicalName": "Turret Aiming & Fixed Bullet Pool",
+      "aliases": [
+        "turret aiming",
+        "tracking",
+        "bullet pool"
+      ],
+      "href": "micro-elements/041/index.html",
+      "searchText": "#41 aim a turret and reuse its shots turret aiming & fixed bullet pool tier a physics-spatial headless-spatial compatible foundry owlbear standalone    turret aiming tracking bullet pool rotates barrels smoothly toward cursors and recycles dead projectiles with zero allocation churn. pattern: math.atan2 + recycled sprite pool. briarwatch outpost relay siege firegun "
+    },
+    {
+      "id": 42,
+      "name": "Spawn waves and grant power from pickups",
+      "technicalName": "Horde Survival Loop & Auto-Weapon Pool",
+      "aliases": [
+        "horde mode",
+        "XP",
+        "auto-fire",
+        "survival"
+      ],
+      "href": "micro-elements/042/index.html",
+      "searchText": "#42 spawn waves and grant power from pickups horde survival loop & auto-weapon pool tier b physics-spatial headless-spatial compatible foundry owlbear standalone    horde mode xp auto-fire survival inspectable vampire-survivors style enemy waves, xp pickups, and pooled projectile firing. pattern: complete browser survivor loop. briarwatch outpost relay siege stepbriarwatch "
+    },
+    {
+      "id": 43,
+      "name": "Load level layout from a packed PNG",
+      "technicalName": "PNG-Packed Tilemaps & Static Vertex Buffer Reset",
+      "aliases": [
+        "palette PNG",
+        "tilemap decode",
+        "static layer"
+      ],
+      "href": "micro-elements/043/index.html",
+      "searchText": "#43 load level layout from a packed png png-packed tilemaps & static vertex buffer reset tier b physics-spatial headless-spatial compatible foundry owlbear standalone  use #43 when loading full tilemaps from packed pngs, #44 for runtime-carved rgba terrain/concealment masks, and #116 for simple obstacle footprints layered over a painted battlemap png. #44 #116 palette png tilemap decode static layer decodes whole 64×64 tilemaps via native browser png decoding and resets only dynamic vertices per frame. pattern: 300-byte png maps + o(n²) fast loop. the hollow gate signal runner reedwater run createhollowgatestate "
+    },
+    {
+      "id": 44,
+      "name": "Paint mud and concealment onto a map",
+      "technicalName": "Offscreen RGBA Terrain Mask & Destination-Out Carving",
+      "aliases": [
+        "quiet ground",
+        "terrain mask",
+        "reeds",
+        "carve",
+        "RGBA"
+      ],
+      "href": "micro-elements/044/index.html",
+      "searchText": "#44 paint mud and concealment onto a map offscreen rgba terrain mask & destination-out carving tier a physics-spatial headless-spatial compatible foundry owlbear standalone  use #44 for dynamic terrain masks or sound-cost zones (carpet/reeds); use #116 for static impassable wall/rock grids over png art. #43 #116 quiet ground terrain mask reeds carve rgba reads cached pixel buffers for organic swamp drag/stealth and carves holes with destination-out erasing. pattern: r=mud, g=stealth, b=splash in o(1). reedwater run the gilded lock the hollow gate togglecarvetile emitsoundpulse "
+    },
+    {
+      "id": 45,
+      "name": "Grab a rope and carry your swing",
+      "technicalName": "2D Verlet Rope, Chain, Grappling & Tether Physics",
+      "aliases": [
+        "grapple",
+        "momentum",
+        "Verlet",
+        "release"
+      ],
+      "href": "micro-elements/045/index.html",
+      "searchText": "#45 grab a rope and carry your swing 2d verlet rope, chain, grappling & tether physics tier b physics-spatial headless-spatial compatible foundry owlbear standalone    grapple momentum verlet release simulates grappling hooks, swamp vines, lassos, swinging chains, and boss tentacles rendered on pixi.simplerope. pattern: 100-line constraint chain + simplerope. signal runner togglerope "
+    },
+    {
+      "id": 46,
+      "name": "Let grains fall and pile up",
+      "technicalName": "2D Falling-Sand / Cellular Automata Hazard Grid",
+      "aliases": [
+        "sediment",
+        "falling sand",
+        "cellular automata"
+      ],
+      "href": "micro-elements/046/index.html",
+      "searchText": "#46 let grains fall and pile up 2d falling-sand / cellular automata hazard grid tier b physics-spatial headless-spatial compatible foundry owlbear standalone    sediment falling sand cellular automata simulates spreading swamp gas, burning oil, flooding water, and acid pools directly in a 32-bit pixel grid. pattern: uint32array fire/water/acid pixels. reedwater run stepreedwater "
+    },
+    {
+      "id": 47,
+      "name": "Carry footsteps around walls or route a crowd",
+      "technicalName": "Flow Fields & Wall-Wrapping Sound Dijkstra Map",
+      "aliases": [
+        "sound circle",
+        "footstep ripple",
+        "sound ripple",
+        "hear footsteps around corners",
+        "sound around walls",
+        "dampen sound",
+        "acoustic field",
+        "route around rocks",
+        "Dijkstra",
+        "navigation"
+      ],
+      "href": "micro-elements/047/index.html",
+      "searchText": "#47 carry footsteps around walls or route a crowd flow fields & wall-wrapping sound dijkstra map tier a ai-swarms headless-ai compatible foundry owlbear standalone  core dijkstra flow-field & sound-cost engine. pair with #118 to reject wall edits that break routes, #119 for smooth corner steering, and #122 to inspect multi-stance sound budgets. #118 #119 #122 sound circle footstep ripple sound ripple hear footsteps around corners sound around walls dampen sound acoustic field route around rocks dijkstra navigation propagate a footstep through open tiles using terrain costs and walls. the visible ripple only marks the pulse origin for the player. the weighted dijkstra sound grid (`propagatesound` in reedwater run and `grid.field` in the field demos) supplies the routed cost around walls that determines whether a guard hears the noise. the same weighted grid can also route a crowd around cover. reedwater run the gilded lock briarwatch outpost relay siege grid.computefield grid.followfield grid.lowestneighbor emitsoundpulse runfootstepcomparison stepreedwater emitsound raisealarm stepgildedlock "
+    },
+    {
+      "id": 48,
+      "name": "Clip a guard's vision cone against walls",
+      "technicalName": "2D Visibility Sweep & Guard Vision Cones",
+      "aliases": [
+        "flashlight",
+        "field of view",
+        "sight ray",
+        "stealth"
+      ],
+      "href": "micro-elements/048/index.html",
+      "searchText": "#48 clip a guard's vision cone against walls 2d visibility sweep & guard vision cones tier a ai-swarms headless-ai compatible foundry owlbear standalone  core guard vision-cone raycast. pair with #84 for click-to-inspect sightlines and #93 for temporary vision-range halving. #84 #93 flashlight field of view sight ray stealth sweeps wall endpoints to build crisp guard flashlights, searchlights, and turret radar cones. pattern: directional wedge + stealth attenuation. the gilded lock reedwater run the hollow gate relay siege stepgildedlock inspectgildedlock "
+    },
+    {
+      "id": 49,
+      "name": "Warn the player before an attack lands",
+      "technicalName": "1-Second Lock-On Ranged Attack Telegraph",
+      "aliases": [
+        "telegraph",
+        "lock-on",
+        "warning line",
+        "dodge window"
+      ],
+      "href": "micro-elements/049/index.html",
+      "searchText": "#49 warn the player before an attack lands 1-second lock-on ranged attack telegraph tier a ai-swarms headless-ai compatible foundry owlbear standalone    telegraph lock-on warning line dodge window turns simple straight-line enemy shots into readable, high-tension dodge choreography. pattern: lock spot → 1s telegraph → fire. the gilded lock relay siege strikeguard trybegindagger "
+    },
+    {
+      "id": 50,
+      "name": "Give hostiles a charge, leap, or cloaked trail",
+      "technicalName": "Chargers, Shadow-Jumpers & Trail-Leaving Cloakers",
+      "aliases": [
+        "charger",
+        "toad",
+        "landing shadow",
+        "cloaker"
+      ],
+      "href": "micro-elements/050/index.html",
+      "searchText": "#50 give hostiles a charge, leap, or cloaked trail chargers, shadow-jumpers & trail-leaving cloakers tier a ai-swarms headless-ai compatible foundry owlbear standalone    charger toad landing shadow cloaker adds prop-smashing chargers, mud-skipping jumpers telegraphed by shadows, and invisible foes leaving trails. pattern: bounce back fair-telegraph enemies. reedwater run relay siege damagescout stepreedwater "
+    },
+    {
+      "id": 51,
+      "name": "Wake, chase, and return a leashed ghost",
+      "technicalName": "Leashed Ghost FSM, Chunked A* & Battle Circle",
+      "aliases": [
+        "ghost AI",
+        "guard investigation",
+        "pursuit",
+        "battle circle",
+        "finite state machine"
+      ],
+      "href": "micro-elements/051/index.html",
+      "searchText": "#51 wake, chase, and return a leashed ghost leashed ghost fsm, chunked a* & battle circle tier a ai-swarms headless-ai compatible foundry owlbear standalone    ghost ai guard investigation pursuit battle circle finite state machine 4-state ghost wake/leash fsm, 500 ms chunked a* in corridors, and battle circle rings so melee mobs never dogpile. pattern: inverted clyde tether + melee slots. the hollow gate the gilded lock reedwater run stephollowgate hashollowlos setguardmode stepgildedlock "
+    },
+    {
+      "id": 52,
+      "name": "Let a flock move and react as a group",
+      "technicalName": "Boids Flocking, Soft Walls & Herding",
+      "aliases": [
+        "boids",
+        "cohesion",
+        "separation",
+        "fireflies",
+        "lure"
+      ],
+      "href": "micro-elements/052/index.html",
+      "searchText": "#52 let a flock move and react as a group boids flocking, soft walls & herding tier b ai-swarms headless-ai compatible foundry owlbear standalone    boids cohesion separation fireflies lure drives organic insect swarms, cave bats, fish schools, or panicked npc herding with simple vector rules. pattern: separation/alignment/cohesion + scare. reedwater run tossfireflies "
+    },
+    {
+      "id": 53,
+      "name": "Adjust wave pressure as the encounter changes",
+      "technicalName": "Self-Adaptive Pacing Director (MAPE-K)",
+      "aliases": [
+        "adaptive pacing",
+        "director",
+        "spawn rate",
+        "MAPE-K"
+      ],
+      "href": "micro-elements/053/index.html",
+      "searchText": "#53 adjust wave pressure as the encounter changes self-adaptive pacing director (mape-k) tier b ai-swarms headless-ai compatible foundry owlbear standalone    adaptive pacing director spawn rate mape-k auto-tunes wave pressure, hazard speed, or spawn spacing when runtime utility detects overload or boredom. pattern: monitor-analyze-plan-execute in loop. relay siege steprelaysiege "
+    },
+    {
+      "id": 54,
+      "name": "Apply glow, warp, or a retro screen filter",
+      "technicalName": "PixiJS Production WebGL Filter Suite",
+      "aliases": [
+        "post processing",
+        "WebGL filters",
+        "bloom"
+      ],
+      "href": "micro-elements/054/index.html",
+      "searchText": "#54 apply glow, warp, or a retro screen filter pixijs production webgl filter suite tier b shaders-visuals pixi-renderer compatible foundry owlbear standalone  use #54/#56 lightweight pixi filters in foundry; #55 multi-pass crt-royale is standalone-only. #55 #56 post processing webgl filters bloom drop-in pixijs glsl fragment filters for impact shockwaves, neon bloom, motion blur, and retro crt modes. pattern: crt, bloom, shockwave, blur, twist.   "
+    },
+    {
+      "id": 55,
+      "name": "Draw scanlines and a curved CRT screen",
+      "technicalName": "Multi-Pass CRT-Royale & Kurozumi Emulation",
+      "aliases": [
+        "multi-pass CRT",
+        "analog screen",
+        "chromatic offset"
+      ],
+      "href": "micro-elements/055/index.html",
+      "searchText": "#55 draw scanlines and a curved crt screen multi-pass crt-royale & kurozumi emulation tier c shaders-visuals standalone-shader not-compatible-with-foundry standalone heavy multi-pass lut/curvature crt post-processing distorts foundry vtt battlemaps, text, and pixi ui layers. heavy retro full-screen shader for standalone arcade builds. on foundry, use lightweight selective filters from #54 or #56 instead. #54 #56 multi-pass crt analog screen chromatic offset reference multi-pass glsl crt pipeline using lut mipmapping and compile-time specialization to avoid moiré. pattern: aperture grille + halation + #define.'   "
+    },
+    {
+      "id": 56,
+      "name": "Switch between programmable screen filters",
+      "technicalName": "Modular PixiJS v8+ GLSL Pixel Shaders",
+      "aliases": [
+        "GLSL",
+        "Pixi v8",
+        "composable shader",
+        "color steps"
+      ],
+      "href": "micro-elements/056/index.html",
+      "searchText": "#56 switch between programmable screen filters modular pixijs v8+ glsl pixel shaders tier b shaders-visuals pixi-renderer compatible foundry owlbear standalone    glsl pixi v8 composable shader color steps composable glsl pixel shaders targeted cleanly at modern pixijs filter pipelines. pattern: single-purpose modern pixijs shaders.   "
+    },
+    {
+      "id": 57,
+      "name": "Make a ghost's eyes glow in darkness",
+      "technicalName": "Fog-Bypass Glowing Monster Eyes Shader",
+      "aliases": [
+        "emissive eyes",
+        "fog bypass",
+        "monster visibility"
+      ],
+      "href": "micro-elements/057/index.html",
+      "searchText": "#57 make a ghost's eyes glow in darkness fog-bypass glowing monster eyes shader tier b shaders-visuals pixi-renderer compatible foundry owlbear standalone    emissive eyes fog bypass monster visibility fragment shader shortcut that makes monster eyes glow ominously through pitch darkness and swamp fog. pattern: pure-red pixels ignore fog/lighting.   "
+    },
+    {
+      "id": 58,
+      "name": "Walk a first-person view of an overhead maze",
+      "technicalName": "265-Line 2.5D First-Person Grid Raycaster",
+      "aliases": [
+        "2.5D",
+        "corridor renderer",
+        "raycaster",
+        "maze walk"
+      ],
+      "href": "micro-elements/058/index.html",
+      "searchText": "#58 walk a first-person view of an overhead maze 265-line 2.5d first-person grid raycaster tier b shaders-visuals pixi-renderer compatible foundry owlbear standalone    2.5d corridor renderer raycaster maze walk compact grid raycaster projecting a claustrophobic 2.5d corridor synced to a top-down foundry token. pattern: first-person corridor in pop-out window. the hollow gate  "
+    },
+    {
+      "id": 59,
+      "name": "Draw first-person wall columns on the GPU",
+      "technicalName": "PIXI.js WebGL 2.5D Raycaster Port",
+      "aliases": [
+        "WebGL rays",
+        "Pixi raycaster",
+        "GPU wall columns"
+      ],
+      "href": "micro-elements/059/index.html",
+      "searchText": "#59 draw first-person wall columns on the gpu pixi.js webgl 2.5d raycaster port tier b shaders-visuals pixi-renderer compatible foundry owlbear standalone    webgl rays pixi raycaster gpu wall columns renders 2.5d raycasted vertical wall columns through pixi/webgl sprites for smooth 60 fps performance. pattern: gpu-accelerated corridor columns. the hollow gate  "
+    },
+    {
+      "id": 60,
+      "name": "Stack sprite layers to suggest depth",
+      "technicalName": "Fake-3D Sprite Stacking & Procedural Leg IK",
+      "aliases": [
+        "sprite stacking",
+        "leg IK",
+        "faux 3D"
+      ],
+      "href": "micro-elements/060/index.html",
+      "searchText": "#60 stack sprite layers to suggest depth fake-3d sprite stacking & procedural leg ik tier b shaders-visuals pixi-renderer compatible foundry owlbear standalone    sprite stacking leg ik faux 3d renders rotating 3d turrets, vehicles, and towers from png slice strips with zero 3d engine overhead. pattern: stacked 2d slices = rotating 3d. signal runner  "
+    },
+    {
+      "id": 61,
+      "name": "Draw a receding floor from scanlines",
+      "technicalName": "Mode 7 Affine Floor Projection",
+      "aliases": [
+        "Mode 7",
+        "affine projection",
+        "racing floor"
+      ],
+      "href": "micro-elements/061/index.html",
+      "searchText": "#61 draw a receding floor from scanlines mode 7 affine floor projection tier c shaders-visuals standalone-renderer not-compatible-with-foundry standalone owlbear snes mode 7 horizon scanline floor projection breaks top-down foundry grid alignment, token coordinates, and foundry lighting. pseudo-3d horizon floor for standalone racing/flying minigames (or isolated owlbear popover minigames). for top-down depth inside foundry, use #60 sprite stacking or #58 pop-out raycaster. #58 #60 mode 7 affine projection racing floor projects a flat texture into a rotating perspective-correct racing or flying floor via scanline transforms. pattern: snes-style scanline horizon plane.'   "
+    },
+    {
+      "id": 62,
+      "name": "Merge slime blobs into one hazard",
+      "technicalName": "2D Metaballs / Marching Squares",
+      "aliases": [
+        "metaballs",
+        "iso-field",
+        "merging goo"
+      ],
+      "href": "micro-elements/062/index.html",
+      "searchText": "#62 merge slime blobs into one hazard 2d metaballs / marching squares tier b shaders-visuals pixi-renderer compatible foundry owlbear standalone    metaballs iso-field merging goo draws organic merging fluid blobs, slime bosses, or toxic swamp puddles via marching squares. pattern: merging liquid slimes & creeping fog.   "
+    },
+    {
+      "id": 63,
+      "name": "Measure clearance from the nearest obstacle",
+      "technicalName": "Jump Flood Algorithm (JFA) 2D Distance Fields",
+      "aliases": [
+        "JFA",
+        "jump flood",
+        "distance field",
+        "soft shadows"
+      ],
+      "href": "micro-elements/063/index.html",
+      "searchText": "#63 measure clearance from the nearest obstacle jump flood algorithm (jfa) 2d distance fields tier c shaders-visuals standalone-shader not-compatible-with-foundry standalone multi-pass gpu jump flood distance fields duplicate foundry's built-in wall geometry & lighting passes and add heavy per-frame framebuffer overhead. screen-space sdf solver powering #64 bounce light in standalone webgl builds. on foundry/owlbear, use #2 wall raycasts and #48 visibility sweeps. #2 #48 #64 jfa jump flood distance field soft shadows computes screen-space voronoi/distance fields in logarithmic gpu passes for soft shadows, glows, and sonar. pattern: log-pass gpu sdf, outlines & sonar.'   "
+    },
+    {
+      "id": 64,
+      "name": "Approximate bounce light around obstacles",
+      "technicalName": "2D Radiance Cascades Global Illumination",
+      "aliases": [
+        "radiance cascades",
+        "global illumination",
+        "light bands"
+      ],
+      "href": "micro-elements/064/index.html",
+      "searchText": "#64 approximate bounce light around obstacles 2d radiance cascades global illumination tier c shaders-visuals standalone-shader not-compatible-with-foundry standalone custom 2d radiance cascades global illumination conflicts with and duplicates foundry vtt's native pixi lighting & fog-of-war pipeline. depends on #63 jfa distance fields for standalone 2d gi. on foundry, lean on foundry native lights + #48 guard vision cones. #48 #63 radiance cascades global illumination light bands real-time 2d global illumination with soft colored bounce light and penumbras in glsl/webgl. pattern: multi-resolution probe 2d gi.'   "
+    },
+    {
+      "id": 65,
+      "name": "Move thousands of particles on the GPU",
+      "technicalName": "Massive GPU Particle Pipelines (WebGPU / WebGL2)",
+      "aliases": [
+        "WebGL2",
+        "transform feedback",
+        "GPU compute"
+      ],
+      "href": "micro-elements/065/index.html",
+      "searchText": "#65 move thousands of particles on the gpu massive gpu particle pipelines (webgpu / webgl2) tier c shaders-visuals standalone-shader not-compatible-with-foundry standalone webgl2 transform feedback / webgpu compute particle pipelines bypass foundry's pixi renderer and have inconsistent browser/gpu support in vtt tables. for 100k+ gpu-simulated particles in standalone builds. on foundry and owlbear, use #3 pooled particles and #12 region-masked scene particles. #3 #12 webgl2 transform feedback gpu compute updates particles purely on gpu via webgl2 transform feedback / ping-pong float textures or webgpu compute. pattern: 1m+ colliding particles, 0 cpu readback.'   "
+    },
+    {
+      "id": 66,
+      "name": "Synthesize a short impact or jump sound",
+      "technicalName": "Sub-1 KB Procedural Web Audio SFX (ZzFX)",
+      "aliases": [
+        "procedural SFX",
+        "ZzFX",
+        "chime"
+      ],
+      "href": "micro-elements/066/index.html",
+      "searchText": "#66 synthesize a short impact or jump sound sub-1 kb procedural web audio sfx (zzfx) tier a audio-input client-av-hud compatible foundry owlbear standalone    procedural sfx zzfx chime synthesizes crisp retro sound effects instantly via compact number arrays with 0 ms asset download delay. pattern: zero-byte laser, hit & chime arrays. the gilded lock reedwater run signal runner arcadeaudioengine.playsfx "
+    },
+    {
+      "id": 67,
+      "name": "Play a tiny stereo music loop",
+      "technicalName": "Sub-500 B Procedural Stereo Tracker Music (ZzFXM)",
+      "aliases": [
+        "procedural music",
+        "ZzFXM",
+        "tracker"
+      ],
+      "href": "micro-elements/067/index.html",
+      "searchText": "#67 play a tiny stereo music loop sub-500 b procedural stereo tracker music (zzfxm) tier b audio-input client-av-hud compatible foundry owlbear standalone    procedural music zzfxm tracker plays full stereo procedural tracker music in under 500 bytes gzipped over the web audio api. pattern: zero-asset arcade chiptune bgm. the gilded lock signal runner arcadeaudioengine.setambienceenabled "
+    },
+    {
+      "id": 68,
+      "name": "Synthesize sound on the audio thread",
+      "technicalName": "AudioWorklet Dedicated-Thread DSP Suite",
+      "aliases": [
+        "AudioWorklet",
+        "real-time DSP"
+      ],
+      "href": "micro-elements/068/index.html",
+      "searchText": "#68 synthesize sound on the audio thread audioworklet dedicated-thread dsp suite tier b audio-input client-av-hud compatible foundry owlbear standalone    audioworklet real-time dsp runs glitch-free custom js/wasm audio synthesis on chromium's isolated real-time audio thread. pattern: bitcrusher, noise, supersaw, freequeue. signal runner arcadeaudioengine "
+    },
+    {
+      "id": 69,
+      "name": "Judge input against the audio clock",
+      "technicalName": "Hardware-Clock Rhythm / Beat Lookahead Scheduler",
+      "aliases": [
+        "beat clock",
+        "rhythm timing",
+        "lookahead"
+      ],
+      "href": "micro-elements/069/index.html",
+      "searchText": "#69 judge input against the audio clock hardware-clock rhythm / beat lookahead scheduler tier b audio-input client-av-hud compatible foundry owlbear standalone    beat clock rhythm timing lookahead locks dungeon moves, turret overcharges, or boss telegraphs to sample-accurate musical beats. pattern: audiocontext.currenttime lookahead. signal runner judgebeat "
+    },
+    {
+      "id": 70,
+      "name": "Give jumps some grace and hits some weight",
+      "technicalName": "Game Feel Pack: Hit Stop, Shake, Buffers & Coyote Time",
+      "aliases": [
+        "coyote time",
+        "input buffer",
+        "hit stop",
+        "screen shake"
+      ],
+      "href": "micro-elements/070/index.html",
+      "searchText": "#70 give jumps some grace and hits some weight game feel pack: hit stop, shake, buffers & coyote time tier a audio-input client-av-hud compatible foundry owlbear standalone  core hitstop/shake/coyote/buffer pack. pair with #113 for layered takedown foley audio. #113 coyote time input buffer hit stop screen shake empirically proven arcade weight: targeted entity hit-stop, directional stage shake, and tight input windows. pattern: 100ms buffer + 90-200ms coyote + hit stop. signal runner the gilded lock relay siege inputbuffer feelstate "
+    },
+    {
+      "id": 71,
+      "name": "Use a controller for arcade movement",
+      "technicalName": "Gamepad API Controller Input",
+      "aliases": [
+        "Gamepad API",
+        "analog stick",
+        "jump button"
+      ],
+      "href": "micro-elements/071/index.html",
+      "searchText": "#71 use a controller for arcade movement gamepad api controller input tier b audio-input client-av-hud compatible foundry owlbear standalone    gamepad api analog stick jump button polls connected hardware controllers inside the render tick for authentic twin-stick or platformer feel. pattern: native xbox/ps twin-stick in chromium. signal runner  "
+    },
+    {
+      "id": 72,
+      "name": "Turn a first-person camera with captured mouse movement",
+      "technicalName": "Pointer Lock API (Raw-Mouse FPS Aiming)",
+      "aliases": [
+        "pointer lock",
+        "mouse look",
+        "raw mouse"
+      ],
+      "href": "micro-elements/072/index.html",
+      "searchText": "#72 turn a first-person camera with captured mouse movement pointer lock api (raw-mouse fps aiming) tier b audio-input client-av-hud compatible foundry owlbear standalone    pointer lock mouse look raw mouse captures raw mouse deltas for 360° first-person mouselook inside foundry v14 pop-out viewports. pattern: unbounded movementx/movementy. the hollow gate  "
+    },
+    {
+      "id": 73,
+      "name": "Keep a second window on the same scene state",
+      "technicalName": "BroadcastChannel Cross-Window Local Sync",
+      "aliases": [
+        "BroadcastChannel",
+        "pop-out sync",
+        "spectator window"
+      ],
+      "href": "micro-elements/073/index.html",
+      "searchText": "#73 keep a second window on the same scene state broadcastchannel cross-window local sync tier b audio-input client-av-hud compatible foundry owlbear standalone    broadcastchannel pop-out sync spectator window streams 60 hz state between the main foundry board and a pop-out 2.5d viewport or cockpit hud locally. pattern: zero-server sync to v14 pop-outs. the hollow gate  "
+    },
+    {
+      "id": 74,
+      "name": "Keep the score readable over visual filters",
+      "technicalName": "GPU-Composited Hybrid DOM/CSS HUD",
+      "aliases": [
+        "DOM HUD",
+        "CSS overlay",
+        "timers",
+        "score panel"
+      ],
+      "href": "micro-elements/074/index.html",
+      "searchText": "#74 keep the score readable over visual filters gpu-composited hybrid dom/css hud tier a audio-input client-av-hud compatible foundry owlbear standalone  base principle of gpu-composited dom hud over canvas. implemented concretely via #76 layout zones, #77 telemetry rail, and #106 fixed viewport bounds. #76 #77 #106 dom hud css overlay timers score panel renders razor-sharp scores, timers, and stealth meters on chromium's compositor thread immune to canvas shaders. pattern: transform/opacity only + stoppropagation. the gilded lock briarwatch outpost the hollow gate reedwater run relay siege signal runner  "
+    },
+    {
+      "id": 75,
+      "name": "Keep upright portraits while rotating facing chevrons",
+      "technicalName": "Upright VTT Token & Rim Facing Chevron",
+      "aliases": [],
+      "href": "micro-elements/075/index.html",
+      "searchText": "#75 keep upright portraits while rotating facing chevrons upright vtt token & rim facing chevron tier a vtt-presentation foundry-pattern compatible foundry owlbear standalone  builds on #7 custom canvas layers and #4 token picking; specifically governs portrait orientation and diegetic token status indicators. consolidates the part 2 upright-portrait note. #4 #7  clips circular ringed character portraits upright (`lockrotation: true`) while orbiting a crisp directional facing chevron around the outer rim, plus optional hp bar, alert badge (`!` / `?`), and selection ring (`drawvtttoken`), scaling strokes cleanly from 32px to 100px tiles. the gilded lock briarwatch outpost the hollow gate reedwater run relay siege signal runner  "
+    },
+    {
+      "id": 76,
+      "name": "Partition the screen into safe non-overlapping zones",
+      "technicalName": "Partitioned Safe-Zone Layout & Reserved Foundry Corners",
+      "aliases": [],
+      "href": "micro-elements/076/index.html",
+      "searchText": "#76 partition the screen into safe non-overlapping zones partitioned safe-zone layout & reserved foundry corners tier a ui-hud client-av-hud compatible foundry owlbear standalone  macro region contract for the whole screen. pair with #106 for the exact viewport padding/bottom-lock math (`10px` pad / `100px` bottom reserve) and #102 for upper-right toast placement. #74 #102 #106  organizes the screen into non-overlapping fixed regions: top arcade bezel, left telemetry/controls dock (`260px`), fixed borderless viewport, and reserved corner clearance for foundry vtt / tektos ui chrome. the gilded lock  "
+    },
+    {
+      "id": 77,
+      "name": "Drive off-map HUD widgets from pure simulation telemetry",
+      "technicalName": "Diegetic Telemetry & Anticipation Rail",
+      "aliases": [],
+      "href": "micro-elements/077/index.html",
+      "searchText": "#77 drive off-map hud widgets from pure simulation telemetry diegetic telemetry & anticipation rail tier a ui-hud client-av-hud compatible foundry owlbear standalone  master data-driven hud pattern. #85 specializes the rank ladder & bonus rows, while #103 specializes the top-bar powerup belt. #74 #85 #103  declarative hud widgets driven purely from headless `hudstate`: recovered item checklist, progress bar / speed clock, personal hp & score-threshold level ladder, active bonuses, actions, and powerup slots. the gilded lock  "
+    },
+    {
+      "id": 78,
+      "name": "Open non-blocking Controls & How To Play popups on demand",
+      "technicalName": "Non-Blocking Stacked Info Popups (Controls & How To Play)",
+      "aliases": [],
+      "href": "micro-elements/078/index.html",
+      "searchText": "#78 open non-blocking controls & how to play popups on demand non-blocking stacked info popups (controls & how to play) tier a ui-hud client-av-hud compatible foundry owlbear standalone  canonical non-blocking floating popup pattern (consolidates former #101). reuse the same non-blocking floating shell for #110 settings popup and #105 dev inspector drawer. #105 #110  moves keybind/legend tables and a concise 30-second plain-english goal/threat/tool guide behind two vertically stacked header buttons (`controls` and `how to play`) opening compact non-blocking floating panels that never pause the simulation or steal wasd/canvas input. the gilded lock  "
+    },
+    {
+      "id": 79,
+      "name": "Track heist stages and fire non-blocking milestone toasts",
+      "technicalName": "Stage Timeline & Non-Blocking Milestone Progression",
+      "aliases": [],
+      "href": "micro-elements/079/index.html",
+      "searchText": "#79 track heist stages and fire non-blocking milestone toasts stage timeline & non-blocking milestone progression tier a game-flow headless-sim-sync compatible foundry owlbear standalone  drives in-run stage transitions. pair with #80 for cross-level definitions, #102 for visual toast cards, and #23 for end-of-run persistence. #23 #80 #102  headless pacing state machine (`src/core/timeline.ts`: `archive → vault → extract → summary`) tracking live heist stages and dispatching 3-second upper-right event toast cards without freezing the simulation loop. the gilded lock  "
+    },
+    {
+      "id": 80,
+      "name": "Define multi-level progressions with a unified LevelSpec schema",
+      "technicalName": "Unified LevelSpec Schema",
+      "aliases": [],
+      "href": "micro-elements/080/index.html",
+      "searchText": "#80 define multi-level progressions with a unified levelspec schema unified levelspec schema tier b game-flow headless-sim-sync compatible foundry owlbear standalone  #80 defines multi-level progression parameters, whereas #108 defines per-room spatial manifests (map, walls, guards, portals) inside a multi-room level. #79 #108  consistent, extensible schema shared across games (`id`, `title`, `goaltype`, `targetcount`, `scorethreshold`, `doomseconds`, `pauseleadtext`, `modifiers[]`) so agents define multi-level progressions without custom boilerplate per game. the gilded lock briarwatch outpost the hollow gate reedwater run relay siege signal runner  "
+    },
+    {
+      "id": 81,
+      "name": "Follow the player smoothly and toggle close-up vs fit view (V)",
+      "technicalName": "Tactical Follow Cam, Starting-Area Framing & Zoom Toggle (V)",
+      "aliases": [],
+      "href": "micro-elements/081/index.html",
+      "searchText": "#81 follow the player smoothly and toggle close-up vs fit view (v) tactical follow cam, starting-area framing & zoom toggle (v) tier a vtt-presentation client-av-hud compatible foundry owlbear standalone  core camera controller. pair with #107 for initial starting-room coordinate framing, #112 for continuous mouse-wheel zoom, and #106 for the fixed viewport container. #106 #107 #112  smooth exponentially damped follow camera (`src/core/camera.ts`) that opens framed on the active area's starting region, tracks the player cleanly inside the fixed viewport, and toggles between close-up (`follow`) and shrink-to-fit (`fit`) via `v` with unified `screentoworld` / `worldtoscreen` projection. the gilded lock  "
+    },
+    {
+      "id": 82,
+      "name": "Show a proximity- and sightline-aware action prompt bar",
+      "technicalName": "Contextual Live Action Prompt Bar",
+      "aliases": [],
+      "href": "micro-elements/082/index.html",
+      "searchText": "#82 show a proximity- and sightline-aware action prompt bar contextual live action prompt bar tier a ui-hud client-av-hud compatible foundry owlbear standalone  consolidates the part 2 bottom-prompt note. uses #121 los checks to stay honest about reachable items, and pairs with #102 for transient confirmation toasts. #102 #121  proximity- and line-of-sight-aware bottom-center prompt that dynamically shifts between strategic guidance (\"locate the archive key...\") and immediate one-key action prompts (`[e] take archive key`, `[e] unlock vault gate`, `[e] extract`), paired with upper-right event toasts. the gilded lock  "
+    },
+    {
+      "id": 83,
+      "name": "Stamp high-contrast room and wing labels onto the battlemap",
+      "technicalName": "Diegetic On-Map Room & Wing Labels",
+      "aliases": [],
+      "href": "micro-elements/083/index.html",
+      "searchText": "#83 stamp high-contrast room and wing labels onto the battlemap diegetic on-map room & wing labels tier b vtt-presentation foundry-pattern compatible foundry owlbear standalone  data-driven world typography stored inside #108 area manifests and drawn on #7 map layers. #7 #108  high-contrast stenciled world-space room labels (`west gallery`, `archive`, `vault`, `service passage`, `staging room`) driven by each area's manifest and scaled proportionally to `tilesize`, anchoring spatial orientation in both follow cam and zoomed-out views. the gilded lock  "
+    },
+    {
+      "id": 84,
+      "name": "Click a guard to inspect their exact sightline, range, and bearing",
+      "technicalName": "Guard Sight-Inspection Ray & Bearing Readout",
+      "aliases": [],
+      "href": "micro-elements/084/index.html",
+      "searchText": "#84 click a guard to inspect their exact sightline, range, and bearing guard sight-inspection ray & bearing readout tier b ai-swarms headless-ai compatible foundry owlbear standalone  consolidates the part 2 sightline-inspection note. uses #4 clicking and #2/#48 raycasting to expose tactical guard sightlines visually and inside #105 inspector. #2 #4 #48 #105  clicking any sentry focuses them with a dashed selection ring, casts a live wall-clipped line-of-sight inspection ray toward the player, and reports real-time distance in feet, bearing angle, and clear/blocked status in the dev inspector. the gilded lock  "
+    },
+    {
+      "id": 85,
+      "name": "Display live score rank breakpoints and active bonus status",
+      "technicalName": "Live Rank Threshold Ladder & Active Bonus Tracker",
+      "aliases": [],
+      "href": "micro-elements/085/index.html",
+      "searchText": "#85 display live score rank breakpoints and active bonus status live rank threshold ladder & active bonus tracker tier b ui-hud client-av-hud compatible foundry owlbear standalone  specialized telemetry module inside #77; tracks optional bonus points earned from #88 flanking objectives and stealth multipliers. #77 #88  visual off-map score bar displaying exact rank breakpoints (`c 650 → b 900 → a 1150 → s 1400`), decaying speed-bonus clock, and live active bonus rows (`ghost bonus +450`, `backstabs`, `alarms`). the gilded lock  "
+    },
+    {
+      "id": 86,
+      "name": "Isolate prototype controls and switch approved CSS themes",
+      "technicalName": "Minimal Edge Prototype Controls & Approved Theme Switcher",
+      "aliases": [],
+      "href": "micro-elements/086/index.html",
+      "searchText": "#86 isolate prototype controls and switch approved css themes minimal edge prototype controls & approved theme switcher tier b ui-hud client-av-hud compatible foundry owlbear standalone  #86 covers the approved company css theme switcher and minimal prototype dock; #104 formalizes the hard boundary between gm-only foundry controls and disposable dev controls. #104  isolates prototype navigation (`game list`, `catalog & recipes`, `dev`) in a temporary dock and places the per-game 3-theme company css style `<select>` (`public/vendor/themes/` + `docs/themes/`) inside gm controls. the gilded lock  "
+    },
+    {
+      "id": 87,
+      "name": "Expose live stealth posture, floor surface, and noise budget telemetry",
+      "technicalName": "Dev Live-Sim Posture, Surface & Acoustics Telemetry",
+      "aliases": [],
+      "href": "micro-elements/087/index.html",
+      "searchText": "#87 expose live stealth posture, floor surface, and noise budget telemetry dev live-sim posture, surface & acoustics telemetry tier b ai-swarms headless-ai compatible foundry owlbear standalone  passive telemetry readout of #47 acoustics inside #105 inspector. for active side-by-side tile-count comparison of sneak/walk/sprint budgets, use #122. #47 #105 #122  headless stealth readout tracking current movement stance (`standing / sneaking / walking / dashing`), underfoot acoustic terrain (`carpet` vs `stone`), remaining lure pebbles, and the exact sound-cost budget of the last emitted noise—surfaced in the dev `live sim` tab so the player header stays clean. the gilded lock  "
+    },
+    {
+      "id": 88,
+      "name": "Add an optional high-risk flanking bonus objective",
+      "technicalName": "Optional Flanking Bonus Objective",
+      "aliases": [],
+      "href": "micro-elements/088/index.html",
+      "searchText": "#88 add an optional high-risk flanking bonus objective optional flanking bonus objective tier b game-flow headless-sim-sync compatible foundry owlbear standalone  feeds bonus score into #85 rank thresholds without gating main win conditions. #85  secondary high-risk collectible (`guild signet +350` in the south `service passage`) tracked separately in the recovered-items checklist so it rewards exploration and s-rank chasing without blocking main extraction win conditions. the gilded lock  "
+    },
+    {
+      "id": 89,
+      "name": "Reveal a hidden secret door party-wide on 1-square proximity",
+      "technicalName": "Proximity-Revealed Secret Door (Party-Wide)",
+      "aliases": [],
+      "href": "micro-elements/089/index.html",
+      "searchText": "#89 reveal a hidden secret door party-wide on 1-square proximity proximity-revealed secret door (party-wide) tier b physics-spatial foundry-pattern compatible foundry owlbear standalone  combines #6 spatial proximity triggers with #120 dynamic gate overlay cells, adding one-way party-wide discovery state. #6 #120  hidden door tile that stays disguised as solid wall until any player moves within one square (`≤ 1.5` tiles), at which point it reveals permanently to the entire party (synced across clients via shared room state in multiplayer). the gilded lock  "
+    },
+    {
+      "id": 90,
+      "name": "Collect floor relics into a click-first consumable slot state machine",
+      "technicalName": "Pickup-to-Slot Consumable Relic (Headless Sim Contract)",
+      "aliases": [],
+      "href": "micro-elements/090/index.html",
+      "searchText": "#90 collect floor relics into a click-first consumable slot state machine pickup-to-slot consumable relic (headless sim contract) tier a powerups headless-sim-sync compatible foundry owlbear standalone  #90 is the pure headless simulation contract; #103 is the top-bar hud belt widget that displays it, #99 handles active-duration countdowns, and #110 adds optional custom keybinds. #99 #103 #110  headless consumable pickup contract: floor collectible (`taken: boolean`) loads into its ordered slot (`empty → ready`) on walk-over contact and triggers on demand via slot click (or optional custom keybind via #110), cleanly decoupling floor collection from execution. the gilded lock  "
+    },
+    {
+      "id": 91,
+      "name": "Launch a wall-clamped escape dash with fading ghost afterimages",
+      "technicalName": "Raycast-Clamped Escape Dash & Ghost Afterimages",
+      "aliases": [],
+      "href": "micro-elements/091/index.html",
+      "searchText": "#91 launch a wall-clamped escape dash with fading ghost afterimages raycast-clamped escape dash & ghost afterimages tier a powerups headless-spatial compatible foundry owlbear standalone  uses #2 wall raycast and #7 wall-clamped movement inside a #90 consumable slot. #2 #7 #90  projects a forward movement burst (`up to 4 tiles`) along the active movement or facing vector, clamps safely short of solid walls via `grid.raycast`, advances in collision-checked `moveslide` increments, and spawns fading translucent ghost silhouettes (`dashghosts[]`). the gilded lock  "
+    },
+    {
+      "id": 92,
+      "name": "Silence player footsteps with a tight non-expanding step pulse",
+      "technicalName": "Footstep Silence Override & Non-Expanding Pulse Ring",
+      "aliases": [],
+      "href": "micro-elements/092/index.html",
+      "searchText": "#92 silence player footsteps with a tight non-expanding step pulse footstep silence override & non-expanding pulse ring tier a powerups headless-ai compatible foundry owlbear standalone  both #92 (silent step) and #98 (thunder masking) zero out #47 footstep noise. #92 is a dedicated self-stealth buff with tight foot rings; #98 is a secondary ambient side-effect of #97 lightning with wide thunder ripples. #47 #98 #99  clamps emitted player footstep sound budgets to `0` during a timed window (`silentsteptimer > 0`) while pulsing a tight, fixed-radius illuminated acoustic ring around the actor's feet on each step so stealth feels responsive without visual ripple expansion. the gilded lock  "
+    },
+    {
+      "id": 93,
+      "name": "Shatter a darkness anchor that halves all guard vision cones",
+      "technicalName": "Shattered Light-Drain Anchor & Vision-Cone Halving",
+      "aliases": [],
+      "href": "micro-elements/093/index.html",
+      "searchText": "#93 shatter a darkness anchor that halves all guard vision cones shattered light-drain anchor & vision-cone halving tier a powerups headless-ai compatible foundry owlbear standalone  modifies #48 vision cones temporarily via #99 active timer state. #48 #99  anchors a temporary darkness emitter at the break point (scattered glass shards, inward-pulling light rays, dimmed torch halos, twilight room veil) and applies a live `0.5×` sight-range multiplier to every active sentry's vision raycast. the gilded lock  "
+    },
+    {
+      "id": 94,
+      "name": "Send a panicked guard sprinting down a flee trail screaming",
+      "technicalName": "Panic Flee-Trail Generator & Scream-Wave FSM Mode (fear)",
+      "aliases": [],
+      "href": "micro-elements/094/index.html",
+      "searchText": "#94 send a panicked guard sprinting down a flee trail screaming panic flee-trail generator & scream-wave fsm mode (fear) tier a powerups headless-ai compatible foundry owlbear standalone  adds a panic-flee branch to #17 patrol fsms. contrasts with #95 distraction gathering: #94 drives one npc away along a flee trail, while #95 pulls all npcs inward to a focal point. #17 #47 #95 #99  computes a multi-waypoint walkable flee route away from the threat (`buildfeartrail` or area-authored fear routes), switches the targeted npc to a non-attacking sprint state (`mode = \"fear\"`), emits timed scream-wave pulses (with voiceover audio hook reserved per npc), and routes the npc back to post on expiry. the gilded lock  "
+    },
+    {
+      "id": 95,
+      "name": "Gather multiple guards into perimeter seats around a distraction",
+      "technicalName": "Distraction Action: Multi-NPC Perimeter Seat Gathering (demon)",
+      "aliases": [],
+      "href": "micro-elements/095/index.html",
+      "searchText": "#95 gather multiple guards into perimeter seats around a distraction distraction action: multi-npc perimeter seat gathering (demon) tier a powerups headless-ai compatible foundry owlbear standalone  group-pull counterpart to #94 single-target panic. pair with #96 to render a tokenless illusion focal point. #17 #47 #94 #96  classified as a distraction action (`actionclass: \"distraction\"`). computes `n` distinct walkable floor seats encircling the active area's focal point (`builddemonseats`), builds fresh navigation fields with `ignoregates = true`, seats all living npcs facing the focal point while entranced, and restores posts on expiry. the gilded lock  "
+    },
+    {
+      "id": 96,
+      "name": "Render an illusion portal and ghostly creature with no VTT token ring",
+      "technicalName": "Tokenless Swirling Portal & Ghostly Top-Down Silhouette",
+      "aliases": [],
+      "href": "micro-elements/096/index.html",
+      "searchText": "#96 render an illusion portal and ghostly creature with no vtt token ring tokenless swirling portal & ghostly top-down silhouette tier b vtt-presentation foundry-pattern compatible foundry owlbear standalone  deliberate visual opposite of #75 upright ringed tokens; pairs with #95 distraction logic. #75 #95  renders a counter-rotating multi-ring arcane portal and animated translucent top-down creature silhouette directly on the battlemap layer with no circular vtt token frame, visually distinguishing an illusion from real actors. the gilded lock  "
+    },
+    {
+      "id": 97,
+      "name": "Strike the nearest enemy with a procedural lightning bolt for heavy damage",
+      "technicalName": "Nearest-Enemy Procedural Lightning Strike & Heavy HP Chunk",
+      "aliases": [],
+      "href": "micro-elements/097/index.html",
+      "searchText": "#97 strike the nearest enemy with a procedural lightning bolt for heavy damage nearest-enemy procedural lightning strike & heavy hp chunk tier a powerups headless-spatial compatible foundry owlbear standalone  triggers #70 feel effects and chains into #98 thunder masking; uses nearest-target selection like #115 without requiring line-of-sight. #70 #98 #115  locates the nearest living guard, constructs a procedurally jittered multi-segment bolt from above (`buildlightningsegments`) with impact ring, electric flash, hitstop, camera shake, stun, and heavy flat hp damage (`3 hp` against `5 hp` guards). the gilded lock  "
+    },
+    {
+      "id": 98,
+      "name": "Mask player footsteps under rolling ambient thunder after a strike",
+      "technicalName": "Ambient Thunder Footstep Masking Window",
+      "aliases": [],
+      "href": "micro-elements/098/index.html",
+      "searchText": "#98 mask player footsteps under rolling ambient thunder after a strike ambient thunder footstep masking window tier b powerups headless-ai compatible foundry owlbear standalone  shares noise-suppression hook with #92 silent step, but triggered as a room-wide acoustic cover side-effect of #97 lightning. #47 #92 #97  secondary timed aura (`thundertimer = 10.0s`) triggered by a lightning strike that suppresses all player footstep sound budgets to `0` (`masked by thunder · 0 cost`) while rendering subtle expanding acoustic thunder ripples. the gilded lock  "
+    },
+    {
+      "id": 99,
+      "name": "Track one-time consumables across Empty, Ready, Active, and Spent",
+      "technicalName": "Single-Use Active-Duration Timer State Machine",
+      "aliases": [],
+      "href": "micro-elements/099/index.html",
+      "searchText": "#99 track one-time consumables across empty, ready, active, and spent single-use active-duration timer state machine tier a powerups headless-sim-sync compatible foundry owlbear standalone  timer lifecycle companion to #90 (collection/trigger) and #103 (hud display + `activepoweruptimers.tsx`). #90 #103  tracks one-time consumables across `empty → ready → active (remaining / max) → spent` with zero recharge cooldowns, exposing live tabular timer snapshots for hud bars or upper-right timer pills. the gilded lock  "
+    },
+    {
+      "id": 100,
+      "name": "Author 4K ink-and-color vector icons readable on dark or light surfaces",
+      "technicalName": "4K Ink-and-Color Vector Icon Asset Standard",
+      "aliases": [],
+      "href": "micro-elements/100/index.html",
+      "searchText": "#100 author 4k ink-and-color vector icons readable on dark or light surfaces 4k ink-and-color vector icon asset standard tier b vtt-presentation client-av-hud compatible foundry owlbear standalone  visual asset standard consumed by #103 powerup slots and floor pickups. #103  `128 × 128` svg emblems pairing dark ink outlines (`#141210`) with luminous interior fills and halos (`public/games/<id>/icons/powerups/*.svg`) so icons stay sharp at 4k and readable over pure black, dark dungeon stone, or light parchment without needing a background circle. the gilded lock  "
+    },
+    {
+      "id": 102,
+      "name": "Display up to 3 auto-dismissing event toasts in the upper-right viewport",
+      "technicalName": "Upper-Right Auto-Dismissing Event Toast Stack",
+      "aliases": [],
+      "href": "micro-elements/102/index.html",
+      "searchText": "#102 display up to 3 auto-dismissing event toasts in the upper-right viewport upper-right auto-dismissing event toast stack tier a ui-hud client-av-hud compatible foundry owlbear standalone  handles transient 3-second confirmations without blocking play; complements #82 persistent contextual bottom prompt and #76 safe-zone clearances. #76 #79 #82  dedicated upper-right viewport notification zone (`maptoastzone.tsx`) showing up to 3 transient event cards (key pickup, powerup collected, portal entry) for `3.0s` before auto-dismissing, keeping bottom-left and bottom-right corners clear for foundry vtt system chrome. the gilded lock  "
+    },
+    {
+      "id": 103,
+      "name": "Render an ordered click-first 6-slot powerup belt with active timer pills",
+      "technicalName": "6-Slot Click-First Consumable Powerup Relic Belt",
+      "aliases": [],
+      "href": "micro-elements/103/index.html",
+      "searchText": "#103 render an ordered click-first 6-slot powerup belt with active timer pills 6-slot click-first consumable powerup relic belt tier a ui-hud client-av-hud compatible foundry owlbear standalone  ui belt half of #90 headless pickups. sits immediately to the right of #111 actions tray and reads optional custom key labels from #110. #90 #99 #100 #110 #111  ordered top-right hud tray (`#powerups-tray`) rendering each powerup with icon, count (`0`/`1`), visual state (`empty` / `ready` / `active` / `spent`), click activation without default `1`–`6` key labels, and paired upper-right active duration pills (`activepoweruptimers.tsx`). the gilded lock  "
+    },
+    {
+      "id": 104,
+      "name": "Separate Foundry GM controls from disposable prototype harness controls",
+      "technicalName": "GM-Only vs. Temporary Prototype Control Isolation",
+      "aliases": [],
+      "href": "micro-elements/104/index.html",
+      "searchText": "#104 separate foundry gm controls from disposable prototype harness controls gm-only vs. temporary prototype control isolation tier a ui-hud foundry-pattern compatible foundry owlbear standalone  structural boundary isolating #86 theme/prototype controls and #105 dev drawer so export to foundry requires zero ui surgery. #86 #105  separates foundry gm-permissioned tools (`#gm-controls-box`: theme switcher, guard routes, stage pauses, sfx/amb/pause/reset) from disposable development harness controls (`#temp-throwaway-box`: game list, catalog & recipes, dev drawer) for clean foundry export. the gilded lock  "
+    },
+    {
+      "id": 105,
+      "name": "Inspect Live Sim, Foundry Bus, and Event Journal without pausing play",
+      "technicalName": "3-Tab Non-Blocking Dev Inspector Drawer",
+      "aliases": [],
+      "href": "micro-elements/105/index.html",
+      "searchText": "#105 inspect live sim, foundry bus, and event journal without pausing play 3-tab non-blocking dev inspector drawer tier b ui-hud client-av-hud compatible foundry owlbear standalone  developer diagnostics drawer consuming #84 sightlines and #87 stealth telemetry, housed under #104 temporary prototype isolation. #78 #84 #87 #104  floating developer drawer (`inspectordrawer.tsx`) split into live sim (scene dimensions, active area, stealth posture, floor surface, last noise, guard states, sight check), foundry bus (peer role, latency/test milestone emitter), and event journal without pausing gameplay. the gilded lock  "
+    },
+    {
+      "id": 106,
+      "name": "Lock a borderless viewport 10px from menus and 100px above monitor bottom",
+      "technicalName": "Fixed Viewport Frame & Monitor-Bottom Lock (10px Pad / 100px Reserve)",
+      "aliases": [],
+      "href": "micro-elements/106/index.html",
+      "searchText": "#106 lock a borderless viewport 10px from menus and 100px above monitor bottom fixed viewport frame & monitor-bottom lock (10px pad / 100px reserve) tier a vtt-presentation client-av-hud compatible foundry owlbear standalone  exact viewport box geometry inside #76 safe-zone layout. decouples monitor viewport size from map dimensions so #81 follow cam, #107 initial framing, and #112 wheel zoom always stay inside zero-scroll bounds. #76 #81 #107 #112  pins the borderless viewport top and left edges `10px` away from the fixed top and left menus and locks its bottom edge `100px` above the bottom of the monitor (`h-screen overflow-hidden pb-[100px]`), eliminating full-page scrollbars regardless of active map dimensions or zoom level. the gilded lock  "
+    },
+    {
+      "id": 107,
+      "name": "Frame the viewport on a room's starting coordinates on load",
+      "technicalName": "Per-Area initialViewportTopLeft Coordinate Anchor",
+      "aliases": [],
+      "href": "micro-elements/107/index.html",
+      "searchText": "#107 frame the viewport on a room's starting coordinates on load per-area initialviewporttopleft coordinate anchor tier a vtt-presentation client-av-hud compatible foundry owlbear standalone  starting-frame companion to #81 follow cam inside a #106 fixed viewport, authored per room inside #108 area manifests. #81 #106 #108  lets each room/area manifest specify the exact grid/world coordinate mapped to viewport `(0, 0)` on load (including on the title screen) so large maps open framed on the player's starting area rather than forcing a zoomed-out whole-map fit, then smoothly hand off to follow cam when the player moves. the gilded lock  "
+    },
+    {
+      "id": 108,
+      "name": "Package each room's map, guards, loot, and portals into a swap-in folder",
+      "technicalName": "Multi-Area Room Folder Manifest & Single-Scene Portal Swap",
+      "aliases": [],
+      "href": "micro-elements/108/index.html",
+      "searchText": "#108 package each room's map, guards, loot, and portals into a swap-in folder multi-area room folder manifest & single-scene portal swap tier a game-flow headless-sim-sync compatible foundry owlbear standalone  room-level spatial module container. uses #107 for initial framing and #109 for randomized per-room powerup placement; #80 handles higher-level campaign progression. #80 #107 #109  encapsulates every map-local system—battlemap png, wall/dampening grid, npcs & patrol paths, loot, candidate powerup spawns, player/entry spawns, interactables, fear/distraction routes, torches, room labels, ambience, scoring, and door portals—inside `areas/<room-id>/index.ts`, enabling in-place room switching (`switchgildedlockarea`) inside one foundry scene while carrying over player hp, score, and powerup inventory. the gilded lock  "
+    },
+    {
+      "id": 109,
+      "name": "Pick deterministic or randomized powerup spawns from a room's candidate pool",
+      "technicalName": "Candidate Powerup Spawn Pool & Randomized Room Distribution",
+      "aliases": [],
+      "href": "micro-elements/109/index.html",
+      "searchText": "#109 pick deterministic or randomized powerup spawns from a room's candidate pool candidate powerup spawn pool & randomized room distribution tier b powerups headless-sim-sync compatible foundry owlbear standalone  supplies floor coordinates for #90 powerup pickups inside #108 multi-area room manifests. #90 #108  stores a per-room pool of valid floor spawn spots (`candidatespots[]`, e.g., 7 spots in `vault-room`) and supports deterministic default placement or seeded random assignment (`randomizeplacement`) for that room's designated powerups. the gilded lock  "
+    },
+    {
+      "id": 110,
+      "name": "Let players optionally bind powerup keys while blocking Foundry 1–6 hotbar keys",
+      "technicalName": "Optional Powerup Keybind Mapping (Foundry-Safe Click-First Settings)",
+      "aliases": [],
+      "href": "micro-elements/110/index.html",
+      "searchText": "#110 let players optionally bind powerup keys while blocking foundry 1–6 hotbar keys optional powerup keybind mapping (foundry-safe click-first settings) tier a audio-input client-av-hud compatible foundry owlbear standalone  optional keyboard layer for #90/#103 click-first powerups, rendered in a #78-style non-blocking floating popup so foundry's 1–6 macro hotbar is never hijacked. #78 #90 #103  decoupled key-binding helper (`src/core/powerupkeybinds.ts`) and non-blocking gear-icon settings popup (`settingspopup.tsx`, right of `controls`). leaves all powerups click-only by default, blocks foundry-reserved keys `1`–`6` and core movement controls, deduplicates custom bindings, persists optional choices locally, and only shows a corner key badge on slots the player explicitly binds. the gilded lock  "
+    },
+    {
+      "id": 111,
+      "name": "Arm tactical actions (like Backstab) with live rear-target highlight before click",
+      "technicalName": "Action Buttons Tray & Armed-Intent Backstab Target Highlight",
+      "aliases": [],
+      "href": "micro-elements/111/index.html",
+      "searchText": "#111 arm tactical actions (like backstab) with live rear-target highlight before click action buttons tray & armed-intent backstab target highlight tier a ui-hud client-av-hud compatible foundry owlbear standalone  action-intent counterpart to #103 consumable powerups (sits directly left of `#powerups-tray`). pairs with #4 target picking and #113 `body-drop` takedown foley. #4 #103 #113  dedicated top-bar actions group (`#actions-tray`, immediately left of `powerups`) driven by `hudactionbutton[]`. pressing backstab holds/arms backstab intent, illuminates any unalerted guard the player is standing behind (`isguardbackstabbable` + pulsing crimson-gold aura, rear arc, and `click · backstab` cue), and lets clicking execute the 1-hit backstab without removing direct click/space melee controls. the gilded lock  "
+    },
+    {
+      "id": 112,
+      "name": "Zoom the fixed viewport smoothly in and out with the mouse wheel",
+      "technicalName": "Continuous Mouse-Wheel Viewport Zoom (TacticalCamera.zoomByWheel)",
+      "aliases": [],
+      "href": "micro-elements/112/index.html",
+      "searchText": "#112 zoom the fixed viewport smoothly in and out with the mouse wheel continuous mouse-wheel viewport zoom (tacticalcamera.zoombywheel) tier a vtt-presentation client-av-hud compatible foundry owlbear standalone  continuous zoom extension of #81 follow cam inside a #106 zero-scroll fixed viewport; `v` still snaps between close-up and fit at any time. #81 #106  non-passive viewport wheel handler smoothly zooming in (`minvisibletiles = 10`) and out (auto-transitioning seamlessly into and out of shrink-to-fit) inside the fixed viewport without scrolling the page, paired cleanly with the `v` close-vs-fit toggle. the gilded lock  "
+    },
+    {
+      "id": 113,
+      "name": "Play a layered body-drop foley cue on silent takedowns with MP3 override support",
+      "technicalName": "Layered Kill-Foley Audio Hook (body-drop)",
+      "aliases": [],
+      "href": "micro-elements/113/index.html",
+      "searchText": "#113 play a layered body-drop foley cue on silent takedowns with mp3 override support layered kill-foley audio hook (body-drop) tier b audio-input client-av-hud compatible foundry owlbear standalone  applies #66 procedural web audio synthesis to #111 backstab takedowns, timed ~100ms after blade hitstop (#70), while staying drop-in overridable by recorded audio. #66 #70 #111  dedicated foley sfx cue emitted on silent takedowns (`body-drop`), backed by a multi-stage low-end torso thump + settle bounce + cloth/leather floor slump web audio synthesizer with automatic override support when a recorded `.mp3` is added via `extrasfx` or global sfx. the gilded lock  "
+    },
+    {
+      "id": 114,
+      "name": "Check whether a turret or actor has an unobstructed clear shot",
+      "technicalName": "Clear-Shot Line-of-Sight Eligibility Predicate",
+      "aliases": [],
+      "href": "micro-elements/114/index.html",
+      "searchText": "#114 check whether a turret or actor has an unobstructed clear shot clear-shot line-of-sight eligibility predicate tier a physics-spatial headless-spatial compatible foundry owlbear standalone  specializes #2 raw wall raycasting into a ranged-combat targeting gate. answers \"can i shoot it?\" — pair with #115 (\"which valid target do i shoot?\") and #41 turret firing. #2 #41 #115  checks the line segment from a turret or ranged unit to a candidate target against the board's solid obstacles; a blocked line disqualifies that enemy from automatic targeting. briarwatch outpost  "
+    },
+    {
+      "id": 115,
+      "name": "Pick the closest enemy that passes a clear-shot check",
+      "technicalName": "Closest Clear-Shot Target Selector",
+      "aliases": [],
+      "href": "micro-elements/115/index.html",
+      "searchText": "#115 pick the closest enemy that passes a clear-shot check closest clear-shot target selector tier a physics-spatial headless-spatial compatible foundry owlbear standalone  direct partner to #114: #114 filters eligibility, #115 ranks eligible targets. unlike #97 lightning (which hits nearest regardless of walls), #115 respects line-of-sight cover. #41 #97 #114  selects the nearest enemy that passes #114 clear-shot verification. if the closest enemy is tucked behind cover, a farther visible enemy is targeted instead. briarwatch outpost  "
+    },
+    {
+      "id": 116,
+      "name": "Store solid wall and rock footprints separately from battlemap PNG art",
+      "technicalName": "Decoupled Impassable Footprint Grid Over Battlemap PNG",
+      "aliases": [],
+      "href": "micro-elements/116/index.html",
+      "searchText": "#116 store solid wall and rock footprints separately from battlemap png art decoupled impassable footprint grid over battlemap png tier a physics-spatial headless-spatial compatible foundry owlbear standalone  simpler, battlemap-first alternative to #43 (png-packed tilemaps) and #44 (carvable rgba masks). use #116 whenever a hand-painted vtt png sits beneath tactical grid cells; add #120 for toggleable gates. #43 #44 #120  stores which grid cells are impassable walls/rocks or acoustic terrain separately from the painted 4k background png so corridors, line-of-sight, and navigation stay exact regardless of map artwork. briarwatch outpost  "
+    },
+    {
+      "id": 117,
+      "name": "Reject live cover placement too close to spawns, actors, or objectives",
+      "technicalName": "Placement Clearance Guard for Live Cover Editing",
+      "aliases": [],
+      "href": "micro-elements/117/index.html",
+      "searchText": "#117 reject live cover placement too close to spawns, actors, or objectives placement clearance guard for live cover editing tier b physics-spatial headless-spatial compatible foundry owlbear standalone  local spatial safety check during live map editing; pair with #118 global path-connectivity validation so cover edits neither crush actors nor wall off objectives. #116 #118  protects board edges and spawn cells and enforces radial/cell clearance around relays, turrets, and living enemies before accepting a player-placed rock or cover edit. briarwatch outpost  "
+    },
+    {
+      "id": 118,
+      "name": "Reject any wall edit that cuts off a required enemy or player route",
+      "technicalName": "Speculative Route-Preserving Wall Edit Validator",
+      "aliases": [],
+      "href": "micro-elements/118/index.html",
+      "searchText": "#118 reject any wall edit that cuts off a required enemy or player route speculative route-preserving wall edit validator tier a ai-swarms headless-ai compatible foundry owlbear standalone  global reachability guard built directly atop #47 flow fields. pair with #117 clearance checks for complete anti-cheese live maze building. #47 #117  tentatively applies a wall/rock edit, rebuilds the dijkstra routing field, and checks every spawn entrance and living enemy against the objective; if any loses its route, restores the original tile immediately. briarwatch outpost  "
+    },
+    {
+      "id": 119,
+      "name": "Steer path-following actors smoothly around tight corners",
+      "technicalName": "Tight-Corner Cell-Center Steering & Collision Slide",
+      "aliases": [],
+      "href": "micro-elements/119/index.html",
+      "searchText": "#119 steer path-following actors smoothly around tight corners tight-corner cell-center steering & collision slide tier a ai-swarms headless-ai compatible foundry owlbear standalone  execution partner to #47: #47 computes the optimal next tile, while #119 steers physical circle/box actors through tight doorways without corner-snagging (using #7 wall-clamped sliding). #7 #47  steers path-following actors toward the active cell center before executing 90° turns and applies collision-aware sliding so actors never snag on corridor corners that the route field reports as open. briarwatch outpost the gilded lock reedwater run  "
+    },
+    {
+      "id": 120,
+      "name": "Open locked gates without mutating the underlying floor terrain",
+      "technicalName": "Dynamic Gate Overlay Cells (Separate from Base Floor)",
+      "aliases": [],
+      "href": "micro-elements/120/index.html",
+      "searchText": "#120 open locked gates without mutating the underlying floor terrain dynamic gate overlay cells (separate from base floor) tier a physics-spatial headless-spatial compatible foundry owlbear standalone  dynamic barrier layer atop #116 base footprints; #89 secret doors extend this pattern with 1-square proximity discovery. #89 #116  stores closed gate cells in a separate overlay state from the permanent floor/wall grid. unlocking clears the gate overlay so movement, pathfinding, and sight raycasts immediately see an open passage while preserving underlying floor acoustics. the gilded lock  "
+    },
+    {
+      "id": 121,
+      "name": "Prevent picking up loot or triggering interactables through solid walls",
+      "technicalName": "Line-of-Sight Gated Item Pickup & Interaction",
+      "aliases": [],
+      "href": "micro-elements/121/index.html",
+      "searchText": "#121 prevent picking up loot or triggering interactables through solid walls line-of-sight gated item pickup & interaction tier a physics-spatial headless-spatial compatible foundry owlbear standalone  combines #6 spatial proximity with #2 wall raycast; feeds honest reachability into #82 contextual bottom prompts. #2 #6 #82  requires both proximity (`≤ 1.5` tiles) and an unobstructed line-of-sight raycast (`grid.raycast`) before granting an item pickup or showing an `[e]` prompt, preventing players from grabbing keys or jewels through thin walls. the gilded lock  "
+    },
+    {
+      "id": 122,
+      "name": "Compare Sneak, Walk, and Sprint footstep reach without alerting guards",
+      "technicalName": "Deterministic Multi-Stance Sound-Budget Comparison",
+      "aliases": [],
+      "href": "micro-elements/122/index.html",
+      "searchText": "#122 compare sneak, walk, and sprint footstep reach without alerting guards deterministic multi-stance sound-budget comparison tier b ai-swarms headless-ai compatible foundry owlbear standalone  interactive tactical preview built on #47 sound dijkstra maps; complements #87 passive telemetry by letting players compare stance footprints proactively. #47 #87  simultaneously evaluates sneak (`6`), walk (`12`), and sprint (`20`) sound-cost budgets from the player's exact tile over the acoustic terrain map, counting reachable tiles and highlighting guard ear exposure without triggering alerts. reedwater run  "
+    }
+  ],
+  "components": [
+    {
+      "id": "footsteps-around-corners",
+      "name": "Footsteps carry around walls",
+      "technicalName": "Recipe · 2 micro-elements",
+      "aliases": [
+        "sound circle",
+        "sound ripple",
+        "footstep ripple",
+        "noise"
+      ],
+      "microElementIds": [
+        44,
+        47
+      ],
+      "href": "components/index.html#footsteps-around-corners",
+      "searchText": "footsteps-around-corners footsteps carry around walls sound circle sound ripple footstep ripple noise reedwater run the gilded lock #44 #47"
+    },
+    {
+      "id": "hearing-guards",
+      "name": "Sneak past hearing guards",
+      "technicalName": "Recipe · 6 micro-elements",
+      "aliases": [
+        "stealth",
+        "patrol",
+        "stationary guards",
+        "investigate"
+      ],
+      "microElementIds": [
+        6,
+        17,
+        44,
+        47,
+        48,
+        51
+      ],
+      "href": "components/index.html#hearing-guards",
+      "searchText": "hearing-guards sneak past hearing guards stealth patrol stationary guards investigate the gilded lock reedwater run #6 #17 #44 #47 #48 #51"
+    },
+    {
+      "id": "ground-pack-defense",
+      "name": "Send a pack around cover toward turrets",
+      "technicalName": "Recipe · 7 micro-elements",
+      "aliases": [
+        "Briarwatch Outpost",
+        "ground defense",
+        "path around rocks",
+        "pack"
+      ],
+      "microElementIds": [
+        2,
+        14,
+        20,
+        40,
+        41,
+        42,
+        47
+      ],
+      "href": "components/index.html#ground-pack-defense",
+      "searchText": "ground-pack-defense send a pack around cover toward turrets briarwatch outpost ground defense path around rocks pack briarwatch outpost relay siege #2 #14 #20 #40 #41 #42 #47"
+    },
+    {
+      "id": "telegraphed-combat",
+      "name": "Read the tell and interrupt the attack",
+      "technicalName": "Recipe · 6 micro-elements",
+      "aliases": [
+        "dagger",
+        "swing sword",
+        "melee",
+        "block"
+      ],
+      "microElementIds": [
+        4,
+        17,
+        40,
+        48,
+        49,
+        70
+      ],
+      "href": "components/index.html#telegraphed-combat",
+      "searchText": "telegraphed-combat read the tell and interrupt the attack dagger swing sword melee block the gilded lock relay siege #4 #17 #40 #48 #49 #70"
+    },
+    {
+      "id": "texture-map",
+      "name": "Put gameplay over a PNG map",
+      "technicalName": "Recipe · 5 micro-elements",
+      "aliases": [
+        "base map PNG",
+        "PNG map",
+        "floor texture",
+        "tilemap"
+      ],
+      "microElementIds": [
+        6,
+        7,
+        43,
+        44,
+        48
+      ],
+      "href": "components/index.html#texture-map",
+      "searchText": "texture-map put gameplay over a png map base map png png map floor texture tilemap the hollow gate reedwater run #6 #7 #43 #44 #48"
+    },
+    {
+      "id": "first-person-window",
+      "name": "Walk a scene in first person",
+      "technicalName": "Recipe · 7 micro-elements",
+      "aliases": [
+        "3D maze",
+        "first person",
+        "second view",
+        "textured corridor"
+      ],
+      "microElementIds": [
+        2,
+        7,
+        8,
+        58,
+        59,
+        72,
+        73
+      ],
+      "href": "components/index.html#first-person-window",
+      "searchText": "first-person-window walk a scene in first person 3d maze first person second view textured corridor the hollow gate #2 #7 #8 #58 #59 #72 #73"
+    },
+    {
+      "id": "wake-and-chase",
+      "name": "Wake a ghost and outrun its leash",
+      "technicalName": "Recipe · 6 micro-elements",
+      "aliases": [
+        "ghost chase",
+        "escape chamber",
+        "haunt",
+        "rotate gate"
+      ],
+      "microElementIds": [
+        6,
+        21,
+        22,
+        32,
+        48,
+        51
+      ],
+      "href": "components/index.html#wake-and-chase",
+      "searchText": "wake-and-chase wake a ghost and outrun its leash ghost chase escape chamber haunt rotate gate the hollow gate #6 #21 #22 #32 #48 #51"
+    },
+    {
+      "id": "timed-turret-survival",
+      "name": "Hold a turret through a timed wave",
+      "technicalName": "Recipe · 9 micro-elements",
+      "aliases": [
+        "Relay Siege",
+        "overdrive",
+        "waves",
+        "horde"
+      ],
+      "microElementIds": [
+        5,
+        28,
+        33,
+        36,
+        40,
+        41,
+        42,
+        53,
+        74
+      ],
+      "href": "components/index.html#timed-turret-survival",
+      "searchText": "timed-turret-survival hold a turret through a timed wave relay siege overdrive waves horde relay siege #5 #28 #33 #36 #40 #41 #42 #53 #74"
+    },
+    {
+      "id": "inspect-peer-delay",
+      "name": "Test what happens when clients lag",
+      "technicalName": "Recipe · 4 micro-elements",
+      "aliases": [
+        "rollback",
+        "lag",
+        "network test",
+        "checksum"
+      ],
+      "microElementIds": [
+        1,
+        25,
+        29,
+        33
+      ],
+      "href": "components/index.html#inspect-peer-delay",
+      "searchText": "inspect-peer-delay test what happens when clients lag rollback lag network test checksum relay siege #1 #25 #29 #33"
+    },
+    {
+      "id": "rope-crossing",
+      "name": "Grapple across a gap",
+      "technicalName": "Recipe · 5 micro-elements",
+      "aliases": [
+        "swing across",
+        "rope practice",
+        "grapple",
+        "lamp"
+      ],
+      "microElementIds": [
+        13,
+        45,
+        60,
+        70,
+        71
+      ],
+      "href": "components/index.html#rope-crossing",
+      "searchText": "rope-crossing grapple across a gap swing across rope practice grapple lamp signal runner #13 #45 #60 #70 #71"
+    },
+    {
+      "id": "timing-challenge",
+      "name": "Time a button press to a cue",
+      "technicalName": "Recipe · 5 micro-elements",
+      "aliases": [
+        "fishing",
+        "catch bar",
+        "beat strip",
+        "QTE"
+      ],
+      "microElementIds": [
+        18,
+        19,
+        67,
+        69,
+        74
+      ],
+      "href": "components/index.html#timing-challenge",
+      "searchText": "timing-challenge time a button press to a cue fishing catch bar beat strip qte signal runner #18 #19 #67 #69 #74"
+    },
+    {
+      "id": "loot-and-extract",
+      "name": "Steal a key and loot, then extract",
+      "technicalName": "Recipe · 5 micro-elements",
+      "aliases": [
+        "collect key",
+        "vault",
+        "heist",
+        "jewelry"
+      ],
+      "microElementIds": [
+        6,
+        7,
+        17,
+        23,
+        48
+      ],
+      "href": "components/index.html#loot-and-extract",
+      "searchText": "loot-and-extract steal a key and loot, then extract collect key vault heist jewelry the gilded lock reedwater run #6 #7 #17 #23 #48"
+    },
+    {
+      "id": "click-first-powerup-belt",
+      "name": "Collect relics into a click-first belt with optional keybinds",
+      "technicalName": "Recipe · 5 micro-elements",
+      "aliases": [
+        "powerup belt",
+        "relic slots",
+        "consumables",
+        "click-first",
+        "Foundry-safe keybinds"
+      ],
+      "microElementIds": [
+        90,
+        99,
+        100,
+        103,
+        110
+      ],
+      "href": "components/index.html#click-first-powerup-belt",
+      "searchText": "click-first-powerup-belt collect relics into a click-first belt with optional keybinds powerup belt relic slots consumables click-first foundry-safe keybinds the gilded lock #90 #99 #100 #103 #110"
+    },
+    {
+      "id": "multi-area-single-scene-heist",
+      "name": "Explore multi-room wings inside one fixed-viewport scene",
+      "technicalName": "Recipe · 7 micro-elements",
+      "aliases": [
+        "multi-room",
+        "portal swap",
+        "fixed viewport",
+        "wheel zoom",
+        "starting room"
+      ],
+      "microElementIds": [
+        76,
+        81,
+        106,
+        107,
+        108,
+        109,
+        112
+      ],
+      "href": "components/index.html#multi-area-single-scene-heist",
+      "searchText": "multi-area-single-scene-heist explore multi-room wings inside one fixed-viewport scene multi-room portal swap fixed viewport wheel zoom starting room the gilded lock #76 #81 #106 #107 #108 #109 #112"
+    },
+    {
+      "id": "armed-backstab-takedown",
+      "name": "Arm Backstab, highlight rear targets, and execute with foley",
+      "technicalName": "Recipe · 5 micro-elements",
+      "aliases": [
+        "backstab",
+        "action button",
+        "stealth takedown",
+        "body drop"
+      ],
+      "microElementIds": [
+        4,
+        48,
+        70,
+        111,
+        113
+      ],
+      "href": "components/index.html#armed-backstab-takedown",
+      "searchText": "armed-backstab-takedown arm backstab, highlight rear targets, and execute with foley backstab action button stealth takedown body drop the gilded lock #4 #48 #70 #111 #113"
+    }
+  ],
+  "powerups": [
+    {
+      "id": "pu-fear-scroll",
+      "name": "Fear Scroll",
+      "technicalName": "Powerup · Nearest living guard",
+      "microElementIds": [
+        90,
+        94,
+        99,
+        100
+      ],
+      "href": "powerups/index.html#pu-fear-scroll",
+      "searchText": "pu-fear-scroll fear scroll nearest living guard generates a hidden flee trail away from the player and puts the guard into panicked fear sprint for 14.0s with scream rings. powerup #90 #94 #99 #100"
+    },
+    {
+      "id": "pu-light-suck",
+      "name": "Light Suck",
+      "technicalName": "Powerup · Smash point + all guards",
+      "microElementIds": [
+        90,
+        93,
+        99,
+        100
+      ],
+      "href": "powerups/index.html#pu-light-suck",
+      "searchText": "pu-light-suck light suck smash point + all guards shatters a light-draining glass cube, dimming room torches under a twilight veil and cutting all guard vision ranges by 50% for 16.0s. powerup #90 #93 #99 #100"
+    },
+    {
+      "id": "pu-amagaba-demon",
+      "name": "Fake Amagaba Demon",
+      "technicalName": "Powerup · Area focal point + all living guards",
+      "microElementIds": [
+        90,
+        95,
+        96,
+        99,
+        100
+      ],
+      "href": "powerups/index.html#pu-amagaba-demon",
+      "searchText": "pu-amagaba-demon fake amagaba demon area focal point + all living guards opens a tokenless crimson-gold illusion portal for 30.0s, pulling all living guards (even across locked gates) into perimeter seats facing it. powerup #90 #95 #96 #99 #100"
+    },
+    {
+      "id": "pu-dash",
+      "name": "Dash",
+      "technicalName": "Powerup · Player",
+      "microElementIds": [
+        90,
+        91,
+        100
+      ],
+      "href": "powerups/index.html#pu-dash",
+      "searchText": "pu-dash dash player instant one-time wall-clamped escape burst up to 4 tiles forward along movement/facing vector with fading ghost afterimages. powerup #90 #91 #100"
+    },
+    {
+      "id": "pu-silent-step",
+      "name": "Silent Step",
+      "technicalName": "Powerup · Player",
+      "microElementIds": [
+        90,
+        92,
+        99,
+        100
+      ],
+      "href": "powerups/index.html#pu-silent-step",
+      "searchText": "pu-silent-step silent step player sets player footstep sound budgets to 0 for 20.0s with a tight non-expanding acoustic foot ring on each step. powerup #90 #92 #99 #100"
+    },
+    {
+      "id": "pu-summon-lightning",
+      "name": "Summon Lightning Scroll",
+      "technicalName": "Powerup · Nearest living guard + player footsteps",
+      "microElementIds": [
+        90,
+        97,
+        98,
+        99,
+        100
+      ],
+      "href": "powerups/index.html#pu-summon-lightning",
+      "searchText": "pu-summon-lightning summon lightning scroll nearest living guard + player footsteps strikes nearest living guard with a procedural lightning bolt for 3 hp + stun/hitstop, then rolls 10.0s of thunder masking all footsteps (0 cost). powerup #90 #97 #98 #99 #100"
+    }
+  ],
+  "demos": [
+    {
+      "id": "gilded-lock",
+      "name": "The Gilded Lock",
+      "listTitle": "Base Kit 2.0",
+      "subtitle": "Top-Down Stealth Heist & Multi-Area Rooms",
+      "href": "demos/base-kit-games/index.html#gilded-lock",
+      "searchText": "the gilded lock gilded-lock top-down stealth heist & multi-area rooms flagship 51×33 stealth heist with echo sentries, carpet acoustics, door portals (start room ↔ vault wing), 6 drop-in powerups, and armed backstab takedowns."
+    },
+    {
+      "id": "briarwatch",
+      "name": "Briarwatch Outpost",
+      "listTitle": "Base Kit 2.0",
+      "subtitle": "6-Seat Pack Defense & Live Cover Editing",
+      "href": "demos/base-kit-games/index.html#briarwatch",
+      "searchText": "briarwatch outpost briarwatch 6-seat pack defense & live cover editing six fixed turrets defending a central relay against routed packs using weighted flow fields, line-of-fire checks, and route-preserving live rock placement."
+    },
+    {
+      "id": "hollow-gate",
+      "name": "The Hollow Gate",
+      "listTitle": "Base Kit 2.0",
+      "subtitle": "First-Person Maze, Hinged Gate & 4s Rewind",
+      "href": "demos/base-kit-games/index.html#hollow-gate",
+      "searchText": "the hollow gate hollow-gate first-person maze, hinged gate & 4s rewind shared maze grid with hinged gate collision/sight geometry, destructible wall shortcut, leashed haunt ghost, 4-second snapshot rewind, and 2.5d raycast view."
+    },
+    {
+      "id": "reedwater",
+      "name": "Reedwater Run",
+      "listTitle": "Base Kit 2.0",
+      "subtitle": "Timed Marsh Stealth & Acoustic Comparison",
+      "href": "demos/base-kit-games/index.html#reedwater",
+      "searchText": "reedwater run reedwater timed marsh stealth & acoustic comparison stealth crossing with mud/reed terrain costs, deterministic multi-stance sound-budget comparison, falling sediment, firefly boids, and telegraphed leaper."
+    },
+    {
+      "id": "relay-siege",
+      "name": "Relay Siege",
+      "listTitle": "Base Kit 2.0",
+      "subtitle": "Turret Wave Survival & Rollback/Lag Drill",
+      "href": "demos/base-kit-games/index.html#relay-siege",
+      "searchText": "relay siege relay-siege turret wave survival & rollback/lag drill parameterized spatialhash, swept ccd shots, clock-driven power core, adaptive spawn pressure, and simulated peer latency / rollback checksum drill."
+    },
+    {
+      "id": "signal-runner",
+      "name": "Signal Runner",
+      "listTitle": "Base Kit 2.0",
+      "subtitle": "Platformer, Rope Swing, Beat Strip & Catch Bar",
+      "href": "demos/base-kit-games/index.html#signal-runner",
+      "searchText": "signal runner signal-runner platformer, rope swing, beat strip & catch bar jump buffer & coyote time, pendulum grapple swing, editable jump-through ledges, hardware-clock beat strip, and timed catch bar challenge."
+    }
+  ],
+  "chimeraCalls": []
+}

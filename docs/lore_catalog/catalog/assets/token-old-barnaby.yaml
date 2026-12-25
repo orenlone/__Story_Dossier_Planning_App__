@@ -1,0 +1,76 @@
+schema_version: 2
+id: asset.severed-valleys.token-old-barnaby
+record_type: asset
+title: Token — Old Barnaby
+aliases:
+- 5N_005_Old_Barnaby.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Old Barnaby. Visual evidence:
+  A dark-skinned elderly dwarf man with a heavy braided gray beard, leather cap, reinforced
+  road coat, reins, whip, and a guarded expression.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Old Barnaby
+- graphic token
+- five-nights-of-horror
+- Old Barnaby
+- 5N_005_Old_Barnaby.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- five-nights-of-horror
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.old-barnaby
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/5N_005_Old_Barnaby.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  - Confirmed by operator ruling as the sole Old Barnaby token; image bytes were not
+    altered.
+  notes: 'Original filename: 5N_005_Old_Barnaby.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Old Barnaby is a dwarf and the Scourge coachman. He is not Azhara Khel and
+  does not use a tiefling disguise.
+file:
+  path: assets/tokens/npcs/5N_005_Old_Barnaby.png
+  media_type: image/jpeg
+  sha256: 90af41f68a98ce87d74c552fa9b000d86f42b95126605b1cc27ec4df14ac3c14
+  byte_size: 832716
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.old-barnaby
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

@@ -1,0 +1,94 @@
+schema_version: 2
+id: npc.severed-valleys.tomas-vell
+record_type: npc
+title: Tovik Nivrix
+aliases:
+- Tomas Vell
+- Tovik Nivrix — the Traveler
+status: canon
+visibility: gm-only
+summary: Oakhaven resident with a documented local history.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Tovik Nivrix
+- Tomas Vell
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_150_Tovik_Nivrix.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-tomas-vell
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 41: The Duplicate > NPCs and Factions > Tovik Nivrix'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 41: The Duplicate > NPCs and Factions > Tovik Nivrix — the Traveler'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Deep Gnome (Svirfneblin)
+  species_id: null
+  occupation: local historian and witness
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Deep Gnome man with slate-gray skin, neatly cropped pale hair, modest civic clothes, old Oakhaven documents, ledger, and a careful observant expression.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Deep Gnome man with slate-gray skin, neatly cropped pale hair, modest civic clothes, old Oakhaven documents, ledger, and a careful observant expression.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Expert / local historian and witness. Token source: SV_150_Tovik_Nivrix.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

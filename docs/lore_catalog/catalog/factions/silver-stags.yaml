@@ -1,0 +1,91 @@
+schema_version: 2
+id: faction.severed-valleys.silver-stags
+record_type: faction
+title: The Silver Stags
+aliases:
+- Silver Stag Rangers
+- Silver Stag Hunters
+status: canon
+visibility: gm-only
+summary: An ancient independent ranger order whose living pathfinders and oath-bound
+  dead protect Blackwood's forests and mountain crossings.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+area_ids: []
+keywords:
+- The Silver Stags
+- Silver Stag Rangers
+- Silver Stag Hunters
+tags:
+- faction
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+- manuscript.severed-valleys.hemingway-severed-valleys
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Silver Stags
+  evidence_kind: direct
+  notes: This higher-authority source separates the order from the Agromancers.
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: THE FACTIONS
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  - manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Organization completed for Blackwood Basin Volume 1 on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  faction_kind: ranger order
+  public_description: An ancient independent ranger order whose living pathfinders
+    and oath-bound dead protect Blackwood's forests and mountain crossings.
+  symbols: []
+organization:
+  leader_ids:
+  - npc.severed-valleys.captain-vaelen
+  - npc.severed-valleys.ghost-captain-alistair
+  parent_faction_id: null
+  branch_faction_ids: []
+  territory_location_ids:
+  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.chasm-of-the-silver-stag
+  goals:
+  - Protect forests and settlements from corrupted creatures.
+  doctrines: []
+  methods: []
+  organization_notes: ''

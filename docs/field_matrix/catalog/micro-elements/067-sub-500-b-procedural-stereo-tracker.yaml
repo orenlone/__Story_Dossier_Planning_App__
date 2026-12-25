@@ -1,0 +1,53 @@
+id: 67
+name: Play a tiny stereo music loop
+technicalName: Sub-500 B Procedural Stereo Tracker Music (ZzFXM)
+tier: B
+domain: audio-input
+track: client-av-hud
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/067-sub-500-b-procedural-stereo-tracker.md
+aliases:
+- procedural music
+- ZzFXM
+- tracker
+description: 'Plays full stereo procedural tracker music in under 500 bytes gzipped over the Web Audio
+  API. Pattern: Zero-asset arcade chiptune BGM.'
+howToUse: Enable sound in Beat strip to hear a compact two-track procedural tune with stereo panning,
+  using an original note pattern and synthesizer.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Two-tier audio engine & ambience
+  workspacePath: src/shell/audio.ts
+  entryPoints:
+  - ArcadeAudioEngine.setAmbienceEnabled
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/067-sub-500-b-procedural-stereo-tracker.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    tracker(step, time, beat) {
+      if (!this.enabled) return;
+      const melody = [64, 67, 71, 67, 62, 66, 69, 66], bass = [40, 40, 47, 47, 38, 38, 45, 45];
+      for (const [notes, pan, shape, volume] of [[melody, -.45, "triangle", .19], [bass, .4, "sine", .26]]) {
+        const osc = this.ac.createOscillator(), gain = this.ac.createGain(), stereo = this.ac.createStereoPanner();
+        osc.type = shape; osc.frequency.value = 440 * 2 ** ((notes[step % notes.length] - 69) / 12);
+        stereo.pan.value = pan;
+        gain.gain.setValueAtTime(.0001, time);
+        gain.gain.exponentialRampToValueAtTime(volume, time + .009);
+        gain.gain.exponentialRampToValueAtTime(.0001, time + beat * .85);
+        osc.connect(gain).connect(stereo).connect(this.master);
+        osc.start(time); osc.stop(time + beat);
+      }
+    }
+chimera: []
+demos:
+- gilded-lock
+- signal-runner

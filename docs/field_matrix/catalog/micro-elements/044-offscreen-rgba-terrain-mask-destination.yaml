@@ -1,0 +1,57 @@
+id: 44
+name: Paint mud and concealment onto a map
+technicalName: Offscreen RGBA Terrain Mask & Destination-Out Carving
+tier: A
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/044-offscreen-rgba-terrain-mask-destination.md
+overlapsWith:
+- 43
+- 116
+overlapGuide: 'Use #44 for dynamic terrain masks or sound-cost zones (carpet/reeds); use #116 for static
+  impassable wall/rock grids over PNG art.'
+aliases:
+- quiet ground
+- terrain mask
+- reeds
+- carve
+- RGBA
+description: 'Reads cached pixel buffers for organic swamp drag/stealth and carves holes with destination-out
+  erasing. Pattern: R=mud, G=stealth, B=splash in O(1).'
+howToUse: Enable RGBA mask. Click close to the player or press Space to erase terrain via destination-out.
+  The game resamples the cached RGBA values after each edit.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Reedwater terrain carving & dampening
+  workspacePath: src/games/reedwater/sim.ts
+  entryPoints:
+  - toggleCarveTile
+  - emitSoundPulse
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/044-offscreen-rgba-terrain-mask-destination.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function carved() {
+      const [x,y] = aim && Math.hypot(aim[0] - p.x, aim[1] - p.y) < 104 ? aim : [p.x,p.y];
+      mc.save(); mc.globalCompositeOperation = "destination-out";
+      circle(mc, x / TILE, y / TILE, 2.05, "white"); mc.restore();
+      const at = tile(x, y);
+      for (const i of [at, at - 1, at + 1, at - C, at + C]) sand[i] = 0;
+      bake(); ink.burst(x, y, 30, "#86d5b4"); api.sound.effect("water");
+      events?.add(t,"Carved reeds and mud. The terrain channels were sampled again.");
+    }
+chimera: []
+demos:
+- reedwater
+- gilded-lock
+- hollow-gate

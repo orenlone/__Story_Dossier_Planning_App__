@@ -1,0 +1,31 @@
+id: 121
+name: Prevent picking up loot or triggering interactables through solid walls
+technicalName: Line-of-Sight Gated Item Pickup & Interaction
+tier: A
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/121-line-of-sight-gated-item-pickup-interaction.md
+overlapsWith:
+- 2
+- 6
+- 82
+overlapGuide: 'Combines #6 spatial proximity with #2 wall raycast; feeds honest reachability into #82
+  contextual bottom prompts.'
+description: Requires both proximity (`≤ 1.5` tiles) AND an unobstructed line-of-sight raycast (`grid.raycast`)
+  before granting an item pickup or showing an `[E]` prompt, preventing players from grabbing keys or
+  jewels through thin walls.
+howToUse: Gate every proximity pickup or `[E]` interaction with `dist <= range && grid.hasLineOfSight(player,
+  item)`.
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

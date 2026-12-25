@@ -1,0 +1,91 @@
+﻿schema_version: 2
+id: npc.severed-valleys.thessa-vale
+record_type: npc
+title: Adesewa Aderin
+aliases:
+- Thessa Vale
+status: canon
+visibility: gm-only
+summary: Caravan master trapped inside the anomaly.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Adesewa Aderin
+- Thessa Vale
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_148_Adesewa_Aderin.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-thessa-vale
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 9: The Chrono-Draft > NPCs and Factions > Adesewa Aderin'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 45: The Time-Skip Caravan > NPCs and Factions > Adesewa Aderin'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: caravan master
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Mature Black human woman with deep mahogany skin, silver-threaded locs, weatherproof caravan coat, route book, brass keys, and a steady command presence.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Mature Black human woman with deep mahogany skin, silver-threaded locs, weatherproof caravan coat, route book, brass keys, and a steady command presence.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Ranger / caravan master. Token source: SV_148_Adesewa_Aderin.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

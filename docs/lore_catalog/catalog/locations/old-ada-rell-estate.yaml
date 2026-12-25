@@ -1,0 +1,77 @@
+schema_version: 2
+id: location.severed-valleys.old-ada-rell-estate
+record_type: location
+title: Old Ada-Rell Estate
+aliases: []
+status: canon
+visibility: gm-only
+summary: Ruined stone estate and manor of the fallen Ada-Rell family in the northeastern
+  woods.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Old Ada-Rell Estate
+- Lower Blackwood Basin
+tags:
+- location
+- point-of-interest
+- blackwood-basin
+canon_dependencies:
+- location.severed-valleys.blackwood-basin
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Regional Map of Lower Blackwood Basin
+  created_or_acquired: '2026-10-11'
+  ownership_or_license: operator-owned
+  source_asset_id: null
+  transformations:
+  - Structured from authoritative regional map.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+geography:
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes:
+  - name: rain-soaked black-pine forest
+    role: primary
+    notes: ''
+  access_notes: Connected by lower basin logging roads and trails. Airships visiting Blackwood Basin stop near Old Ada-Rell Estate (as well as at Miller's Watermill near Oakhaven), though the estate's mystery items and household wards remain separate from and do not interfere with the airship routes.
+  spatial_notes: ''
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: Ruined stone estate and manor of the fallen Ada-Rell family in the northeastern
+    woods.
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

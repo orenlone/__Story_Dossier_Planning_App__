@@ -1,0 +1,91 @@
+﻿schema_version: 2
+id: npc.severed-valleys.rusk-pell
+record_type: npc
+title: Rajan Vekar
+aliases:
+- Rusk Pell
+status: canon
+visibility: gm-only
+summary: Smuggler or mercenary attempting to acquire the artifact for a private patron.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Rajan Vekar
+- Rusk Pell
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_142_Rajan_Vekar.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-rusk-pell
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 29: The Snarf-King’s Crown > NPCs and Factions > Rajan Vekar'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 53: The Mud-Market Monopoly > NPCs and Factions > Rajan Vekar'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: smuggler-mercenary
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - South Asian-inspired human man with deep brown skin, trimmed beard, narrow scar, layered traveling leathers, concealed lockpicks, and a private patron’s sealed letter.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: South Asian-inspired human man with deep brown skin, trimmed beard, narrow scar, layered traveling leathers, concealed lockpicks, and a private patron’s sealed letter.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Rogue / smuggler-mercenary. Token source: SV_142_Rajan_Vekar.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

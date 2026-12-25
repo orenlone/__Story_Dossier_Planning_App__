@@ -1,0 +1,124 @@
+schema_version: 2
+id: npc.severed-valleys.valley-village-militia-captain
+record_type: npc
+title: Captain Orsa Keln
+aliases:
+- Militia Captain
+- Valley Village Militia Captain
+status: canon
+visibility: gm-only
+summary: Orsa organizes Oakhaven's part-time militia, fire watches, flood response,
+  and muster drills.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Valley Village Militia Captain
+- Militia Captain
+- Captain Orsa Keln
+- Oakhaven militia captain
+- Orc
+- Blackwood Basin Volume 1
+- SV_035_Valley_Village_Militia_Captain.png
+tags:
+- npc
+- group-oakhaven-governance-and-parish
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-valley-village-militia-captain
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Valley Village Militia Captain
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Orc
+  species_id: null
+  occupation: Oakhaven militia captain
+  narrative_roles:
+  - militia captain
+  - Oakhaven militia captain
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A green-skinned Orc woman with dark braids, facial tattoos, layered village leathers
+    and mail, and a practical spear.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.oakhaven-militia
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Orsa organizes Oakhaven's part-time militia, fire watches, flood
+    response, and muster drills.
+knowledge:
+  public_facts:
+  - She rotates militia duties so no lineage, family, or trade bears the town's danger
+    alone.
+  gm_only_facts:
+  - 'Orsa organizes Oakhaven''s part-time militia, fire watches, flood response, and
+    muster drills. Muster Line: up to four commoners gain +2 AC and advantage against
+    fear for 1 minute.'
+  secrets:
+  - She knows the palisade cannot survive the next major Shroud surge and has not
+    told the Council.
+presentation:
+  personality: Loud, fair, and protective of civilians who never asked to be soldiers.
+  motivations:
+  - Fulfill the obligations of Oakhaven militia captain without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Booming encouragement; uses everyone's correct name even in a rout.
+  appearance: A green-skinned Orc woman with dark braids, facial tattoos, layered
+    village leathers and mail, and a practical spear.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Orc. Class/archetype: Fighter (Battle Master). CR 4; AC 18;
+    HP 76; speed 30 ft.; PB +2. STR 18, DEX 12, CON 16, INT 11, WIS 14, CHA 12. Saves:
+    Str +6, Con +5. Skills: Athletics +6, Intimidation +3, Perception +4. Traits:
+    Second Wind; Action Surge (1/rest); Formation Fighter. Actions: Multiattack (2);
+    martial weapon +6 (1d8+4); heavy crossbow +4 (1d10+2). Signature feature: Muster
+    Line: up to four commoners gain +2 AC and advantage against fear for 1 minute.
+    Languages: Common, Orc. Token source: SV_035_Valley_Village_Militia_Captain.png (assets/tokens/npcs/SV_035_Valley_Village_Militia_Captain.png).'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

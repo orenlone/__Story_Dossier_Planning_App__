@@ -1,0 +1,29 @@
+id: 93
+name: Shatter a darkness anchor that halves all guard vision cones
+technicalName: Shattered Light-Drain Anchor & Vision-Cone Halving
+tier: A
+domain: powerups
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/093-shattered-light-drain-anchor-vision-cone-halving.md
+overlapsWith:
+- 48
+- 99
+overlapGuide: 'Modifies #48 vision cones temporarily via #99 active timer state.'
+description: Anchors a temporary darkness emitter at the break point (scattered glass shards, inward-pulling
+  light rays, dimmed torch halos, twilight room veil) and applies a live `0.5×` sight-range multiplier
+  to every active sentry's vision raycast.
+howToUse: 'Multiply sentry sight radius by `lightSuckTimer > 0 ? 0.5 : 1` inside headless detection and
+  render the twilight veil + shard anchor from `lightSuckOrigin`.'
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

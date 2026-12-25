@@ -1,0 +1,61 @@
+id: 74
+name: Keep the score readable over visual filters
+technicalName: GPU-Composited Hybrid DOM/CSS HUD
+tier: A
+domain: audio-input
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/074-gpu-composited-hybrid-dom-css-hud.md
+overlapsWith:
+- 76
+- 77
+- 106
+overlapGuide: 'Base principle of GPU-composited DOM HUD over canvas. Implemented concretely via #76 layout
+  zones, #77 telemetry rail, and #106 fixed viewport bounds.'
+aliases:
+- DOM HUD
+- CSS overlay
+- timers
+- score panel
+description: 'Renders razor-sharp scores, timers, and stealth meters on Chromium''s compositor thread
+  immune to canvas shaders. Pattern: transform/opacity only + stopPropagation.'
+howToUse: Watch score and timer during impacts. They stay crisp in the separate DOM HUD. Signal Runner's
+  CRT pass leaves its HUD outside the filter.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: ArcadeShell HUD overlay
+  workspacePath: src/shell/ArcadeShell.tsx
+  entryPoints: []
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/074-gpu-composited-hybrid-dom-css-hud.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function updateStatus(now) {
+      const values=game.read(), stamp=JSON.stringify(values);
+      if(stamp!==hudStamp) {
+        hudStamp=stamp;
+        for(let i=0;i<2;i++)hud[i].replaceChildren(...(i?values.slice(2):values.slice(0,2)).map(([k,v])=>{
+          const item=node("span",k+" ");item.append(node("b",v));return item;
+        }));
+      }
+      if(now>=noteUntil)$("telemetry").textContent=game.telemetry();
+      if(game.inspect)A.fieldGuide?.update(game.inspect());
+      nextHud=now+95;
+    }
+chimera: []
+demos:
+- gilded-lock
+- briarwatch
+- hollow-gate
+- reedwater
+- relay-siege
+- signal-runner

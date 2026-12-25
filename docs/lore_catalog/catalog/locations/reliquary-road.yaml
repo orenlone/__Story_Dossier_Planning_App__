@@ -1,0 +1,97 @@
+schema_version: 2
+id: location.severed-valleys.reliquary-road
+record_type: location
+title: Reliquary Road
+aliases: []
+status: canon
+visibility: gm-only
+summary: Steep mountain ascent through the Northern Alpine Heights leading to the
+  False Cathedral.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- Reliquary Road
+- Northern Alpine Heights
+tags:
+- location
+- region
+- reliquary-road
+- northern-alpine-heights
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Regional Map of the Reliquary Road
+  created_or_acquired: '2026-10-11'
+  ownership_or_license: operator-owned
+  source_asset_id: null
+  transformations:
+  - Structured from authoritative alpine map.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+geography:
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.dead-mans-curve
+  - location.severed-valleys.ironwood-canopy-outpost
+  - location.severed-valleys.shrouded-switchbacks
+  - location.severed-valleys.abandoned-toll-house
+  - location.severed-valleys.chasm-of-the-silver-stag
+  - location.severed-valleys.reliquary-grounds
+  - location.severed-valleys.ghost-woods
+  - location.severed-valleys.false-cathedral
+  - location.severed-valleys.sealed-outbuilding
+  - location.severed-valleys.abyssal-peak
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes:
+  - name: slate mountain
+    role: primary
+    notes: Alpine slate cliffs and high plateaus.
+  access_notes: Reachable via the steep mountain switchbacks.
+  spatial_notes: ''
+population:
+  resident_ids:
+  - npc.severed-valleys.ghost-captain-alistair
+  - npc.severed-valleys.silver-stag-ranger
+  - npc.severed-valleys.echo-knight-leader
+  - npc.severed-valleys.echo-knight-soldier
+  - npc.severed-valleys.spectral-archer
+  - npc.severed-valleys.spectral-elf-captain
+  - npc.severed-valleys.spectral-ghost-ranger
+  - npc.severed-valleys.spectral-knight-sentinel
+  - npc.severed-valleys.spectral-soldier
+  - npc.severed-valleys.spectral-tracker
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: Steep mountain ascent through the Northern Alpine Heights leading to the
+    False Cathedral.
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

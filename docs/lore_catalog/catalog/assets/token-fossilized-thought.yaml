@@ -1,0 +1,76 @@
+schema_version: 2
+id: asset.severed-valleys.token-fossilized-thought
+record_type: asset
+title: Token — Fossilized Thought
+aliases:
+- SV_083_Relic_Fossilized_Thought.png
+- SV_061_SV_061_Relic_Fossilized_Thought.png
+status: canon
+visibility: internal
+summary: Graphic token depicting Fossilized Thought (`SV_083_Relic_Fossilized_Thought.png`).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Fossilized Thought
+- SV_083_Relic_Fossilized_Thought.png
+- relic-artifacts
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+- relic-artifacts
+canon_dependencies: []
+related_ids:
+- item.severed-valleys.fossilized-thought
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_061_SV_061_Relic_Fossilized_Thought.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 5b88840b111a11bf9cc87abcd47fccbabd1cdaeab794832e4dcdf85a0006c0c0'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/items/SV_083_Relic_Fossilized_Thought.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  notes: 'Original filename: SV_061_SV_061_Relic_Fossilized_Thought.png. Original
+    intake SHA-256: 5b88840b111a11bf9cc87abcd47fccbabd1cdaeab794832e4dcdf85a0006c0c0.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/items/SV_083_Relic_Fossilized_Thought.png
+  media_type: image/jpeg
+  sha256: 5b88840b111a11bf9cc87abcd47fccbabd1cdaeab794832e4dcdf85a0006c0c0
+  byte_size: 756712
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - item.severed-valleys.fossilized-thought
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

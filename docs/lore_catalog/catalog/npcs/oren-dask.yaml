@@ -1,0 +1,104 @@
+schema_version: 2
+id: npc.severed-valleys.oren-dask
+record_type: npc
+title: Oren Dask
+aliases:
+- Caravan Master Oren Dask
+- The Caravan Fence
+status: canon
+visibility: gm-only
+summary: Frontier fence and salvage broker operating out of the burned waystation in Blackthorne Hollow, buying and reselling contraband hijacked from Eagle's Nest supply convoys.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Oren Dask
+- Caravan Fence
+- Eagle's Nest
+- Blackthorne Hollow
+- Waystation Hearth Merchant
+- Spy
+- SV_064_Caravan_Master_Oren_Dask.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.brannic-cole
+- npc.severed-valleys.sergeant-vane
+- npc.severed-valleys.night-courier-nix
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-oren-dask
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Oren Dask, The Caravan Fence (WT-02)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest regional reassignment
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reassigned from legacy draft to canonical Eagle's Nest frontier standing as hearth fence in Blackthorne Hollow.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Token SV_064_Caravan_Master_Oren_Dask.png registered. Voiceover audio suite fully generated in C:/Work/DungeonDraft/Maps/2/witch-tree/audio/Oren_Dask.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Caravan fence, black-market quartermaster, salvage merchant
+  narrative_roles:
+  - merchant
+  - fence
+  - information broker
+  distinguishing_features:
+  - A light-skinned human man with thick gray hair and beard, heavy road clothes, leather harness, and coiled hemp rope over his shoulder.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Established an illicit clearinghouse for stolen mountain trade goods in the cellar and hearth of the Old High Scarp Coach House in Blackthorne Hollow.
+knowledge:
+  public_facts:
+  - Sells torches, rope, antitoxin, healing draughts, and pure alpine spring water beside the waystation hearth.
+  - Knows the layout of the hollow, the dangerous peat mire, and the three carved stone offering bowls around the Witching Tree.
+  gm_only_facts:
+  - Conceals stolen High Scarp quarry wedge crates, blasting oil, and Night Courier Nix's brass dispatch cylinder in his ironbound cellar chest.
+  - Will accept a 100 gp bribe to leave the cellar bulkhead unlatched while he "tends the mules."
+  secrets:
+  - Knows that pouring pure spring water and silver into the three stone bowls will calm the groaning barrow spirit.
+presentation:
+  personality: Jovial, sly, cowardly in open combat, quick to turn a profit on anyone's misfortune.
+  motivations:
+  - Profit from hijacked high-pass trade without catching an arrow or incurring municipal law.
+  voice_notes: Shrewd, conversational merchant cadence with a rasping, conspiratorial chuckle.
+  appearance: Portly older traveler in thick woolen tunic, grease-stained leather apron, and heavy rings.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Spy (CR 1, AC 12, HP 27, Cunning Action, Sneak Attack 2d6, Shortsword, Hand Crossbow).
+  stat_block_ids: []
+voice:
+  model_id: '1c7bafb6d179477c8fe71c85cb8e06e0'

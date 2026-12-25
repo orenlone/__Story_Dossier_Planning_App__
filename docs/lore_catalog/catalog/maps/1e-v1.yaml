@@ -1,0 +1,171 @@
+schema_version: 2
+id: map.severed-valleys.1e-v1
+record_type: map
+title: 1E-v1
+aliases: []
+status: draft
+visibility: gm-only
+summary: "Standalone conceptual idea map of flooded dwarven reservoirs, drainage channels, and geothermal steam works, linked only to concept map 1H-v1."
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- 1E-v1
+- "dwarven waterworks"
+- "geothermal flumes"
+tags:
+- map
+- maps
+- idea
+- idea-group-1
+- unassigned-location
+canon_dependencies: []
+related_ids:
+- map.severed-valleys.1h-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/1/E/v1/1E-v1.synopsis
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Entire synopsis
+  evidence_kind: direct
+  notes: Stripped of all legacy references to Vey and Vey's Dungeon per operator ruling (2026-11-10) and retained as a standalone dwarven dungeon idea.
+- source_path: docs/logs/canon-decisions/decision-20261102-decouple-1e-1f-1h-idea-group.md
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Decoupling and stripping of Idea Group
+  evidence_kind: operator-ruling
+  notes: Completely removes all legacy references to Vey and Vey's Fortress.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/1/E/v1/1E-v1.synopsis
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Unassigned Idea Group map concept (1E-v1)
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Completely stripped of all legacy references to Magister Vey and Vey's Fortress per operator ruling (2026-11-10); retained as a standalone dwarven geothermal dungeon concept for potential future use.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Retained as an unassigned conceptual idea map (proposed dwarven geothermal and waterworks dungeon) for potential future use. Completely stripped of any connection or reference to Magister Vey or Vey's Fortress."
+map_data:
+  backstory: "Ancient dwarven delvers built these subterranean reservoirs, drainage channels, and geothermal steam machinery deep within a volcanic peak. Long neglect has left floodgates jammed, maintenance passages flooded, and scavengers nesting around the waste sumps. The machinery still governs water levels and safe passage. Exploring here means understanding enough of the old dwarven works to reach sealed stores or open a route downstream."
+  synopsis: |
+    # STORY AND MAP SYNOPSIS: 1E-v1
+    ================================================================================
+    Map Identifier: 1E-v1
+    Working Title:  The Sunken Dwarf Foundations & Geothermal Flumes
+    Project:        Unassigned Idea Group — Standalone Dwarven Geothermal Concept
+    Canvas Scale:   51 tiles wide × 33 tiles high (255 × 165 ft)
+    Pixel Scale:    5100 × 3300 px (100 ppi reference) / 13056 × 8448 woxels
+    Palette:        Cyclopean Basalt Masonry, Flooded Aquifer Sumps, Hissing Steam Pipes,
+                    Magma Glow (#f72585 / #ffb703), Bioluminescent Frost-Moss
+    Status:         Unassigned Concept / Idea Group Baseline
+
+    --------------------------------------------------------------------------------
+    1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
+    --------------------------------------------------------------------------------
+    An ancient clan of dwarven Delvers constructed the massive cyclopean foundations
+    of this subterranean mountain complex. Tapping directly into the volcanic roots
+    of the peak, they engineered a monumental geothermal heating, steam-power, and
+    water-distribution network.
+
+    Long abandoned and partially flooded by rising subterranean aquifers, the halls
+    are now a dark, dripping labyrinth of monumental basalt columns, hissing steam
+    conduits, and forgotten dwarven engineering marvels.
+
+    Adventurers can navigate into these sunken depths by following the subterranean
+    river skiff southward from concept Map 1H-v1 (H05) or wading through the drainage
+    sluice from H04, uncovering the ancient dwarven thermodynamic machinery and the
+    predators lurking in the dark water.
+
+    Core Objectives & Motivations:
+    1. **The Geothermal Mystery:** Explore the ancient dwarven thermodynamic works:
+       the basalt conduit networks and **The Vulcan Monolith** that channeled the
+       mountain's magma heat.
+    2. **Navigating the Aquatic Labyrinth:** Guide the wooden skiff or wade across
+       flooded cisterns, maneuvering across submerged stepping stones while avoiding
+       lurking aquatic hazards.
+    3. **The Sump Menace (Monster Encounter):** Slay the bloated **Carrion Crawler**
+       nesting in the ancient waste sump (E05) before clearing the drainage siphon.
+    4. **The Outflow to the Basin:** Clear the jammed water-gates in E08 to open the
+       roaring subterranean flume, shooting downstream into a lower valley basin.
+
+    --------------------------------------------------------------------------------
+    2. SPATIAL ARCHITECTURE & KEYED CHAMBER BREAKDOWN
+    --------------------------------------------------------------------------------
+    Scale: 1 tile = 5 ft = 100 pixels (woxels: 256 per tile).
+    Canvas Bounds: 51 × 33 tiles (13056 × 8448 woxels).
+
+    Spatial Topology:
+      [From 1H-v1 River (x=6, y=0)]            [From 1H-v1 Sluice (x=24, y=0)]
+                   │                                         │
+                   ▼                                         ▼
+      [E01: Sunken Mooring Quay] <──────────> [E03: Stonecutters' Bivouac]
+                   │                                         │
+                   ├───────> [E02: Flooded Cistern] <────────┤
+                   │                                         │
+                   ▼                                         ▼
+      [E04: Geothermal Conduit Hall]           [E05: Waste Sump & Carrion Pit]
+                   │                                         │
+                   └───────────────┬─────────────────────────┘
+                                   │
+                                   ▼
+                   [E06: Siphon Gallery & Narrow Walk]
+                                   │
+                   ┌───────────────┴─────────────────────────┐
+                   ▼                                         ▼
+      [E07: Vault of the Vulcan Core]          [E08: Outflow Grotto & Flume]
+      (Vulcan Monolith, Obsidian Amulet)                     │
+                                                             ▼
+                                                   [To Lower Valley Basin]
+
+    Keyed Chambers (8 Functional Areas):
+    - E01 — The Sunken Mooring Quay (x: 2..12, y: 0..7)
+      Monumental dwarven ashlar pillars emerge from mirror-flat black water with a
+      timber landing dock, iron mooring bollards, and a skiff hauling winch.
+
+    - E02 — The Flooded Cistern & Silt Sumps (x: 8..24, y: 3..10)
+      A cavernous reservoir hall with 5-foot-deep aquifer water over silted flagstones,
+      crossed by raised stone stepping stones and broken aqueduct spans.
+
+    - E03 — The Stonecutters' Bivouac (x: 21..32, y: 1..8)
+      A warm, dry dwarven residential chamber with 6 carved stone sleeping bunks, a
+      carved fireplace with a bronze brewing kettle, mason's tools, and a hidden niche
+      containing 120 gp and a *Potion of Water Breathing*.
+
+    - E04 — The Geothermal Conduit Hall (x: 1..18, y: 8..14)
+      An echoing machine hall lined with 4-foot-thick basalt pipes wrapped in copper
+      bands and steam relief valves controlled by a brass pressure bypass lever.
+
+    - E05 — The Waste Sump & Carrion Pit (x: 19..32, y: 8..14)
+      A sunken rock basin filled with organic sludge where a **Carrion Crawler** lies
+      dormant against the rusted drainage grate alongside the remains of a dwarven
+      prospector holding a brass drainage bypass key.
+
+    - E06 — The Siphon Gallery & Narrow Walk (x: 6..26, y: 14..18)
+      A low-ceilinged masonry tunnel flanked by a central water trench and dwarven
+      half-walls.
+
+    - E07 — The Vault of the Vulcan Core (x: 1..15, y: 18..21)
+      A monumental octagonal basalt vault suspended over an open magma fissure holding
+      **The Vulcan Monolith** guarded by two **Magma Mephits**, with the **Obsidian
+      Heart Amulet** embedded in its base.
+
+    - E08 — The Outflow Grotto & River Flume (x: 18..33, y: 18..21)
+      A roaring natural limestone cavern where the underground river surges toward an
+      iron-barred floodgate with a moored dwarven timber cargo raft.
+  map_kind: tactical-grid
+  areas: []
+  transit_nexus_ids: []
+  wireframe_ascii: ''
+  cartographic_notes: Standalone Idea Group concept map. E01 and E03 connect to concept map 1H-v1; E08 exits downstream.

@@ -1,0 +1,76 @@
+schema_version: 2
+id: asset.severed-valleys.token-sanguine-map
+record_type: asset
+title: Token — Sanguine Map
+aliases:
+- SV_084_Relic_Sanguine_Map.png
+- SV_062_SV_062_Relic_Sanguine_Map.png
+status: canon
+visibility: internal
+summary: Graphic token depicting Sanguine Map (`SV_084_Relic_Sanguine_Map.png`).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Sanguine Map
+- SV_084_Relic_Sanguine_Map.png
+- relic-artifacts
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+- relic-artifacts
+canon_dependencies: []
+related_ids:
+- item.severed-valleys.sanguine-map
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_062_SV_062_Relic_Sanguine_Map.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 99edfd399ca6b1d36c04fa94f4e21a6cd4d8d7006ce137ff525ba4a4cfe1c55a'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/items/SV_084_Relic_Sanguine_Map.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  notes: 'Original filename: SV_062_SV_062_Relic_Sanguine_Map.png. Original intake
+    SHA-256: 99edfd399ca6b1d36c04fa94f4e21a6cd4d8d7006ce137ff525ba4a4cfe1c55a.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/items/SV_084_Relic_Sanguine_Map.png
+  media_type: image/jpeg
+  sha256: 99edfd399ca6b1d36c04fa94f4e21a6cd4d8d7006ce137ff525ba4a4cfe1c55a
+  byte_size: 939551
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - item.severed-valleys.sanguine-map
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

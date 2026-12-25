@@ -1,0 +1,31 @@
+id: 76
+name: Partition the screen into safe non-overlapping zones
+technicalName: Partitioned Safe-Zone Layout & Reserved Foundry Corners
+tier: A
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/076-partitioned-safe-zone-layout-reserved-foundry-corners.md
+overlapsWith:
+- 74
+- 102
+- 106
+overlapGuide: 'Macro region contract for the whole screen. Pair with #106 for the exact viewport padding/bottom-lock
+  math (`10px` pad / `100px` bottom reserve) and #102 for upper-right toast placement.'
+description: 'Organizes the screen into non-overlapping fixed regions: Top Arcade Bezel, Left Telemetry/Controls
+  Dock (`260px`), Fixed Borderless Viewport, and reserved corner clearance for Foundry VTT / Tektos UI
+  chrome.'
+howToUse: Mount top bezel, left dock, and main viewport as fixed non-overlapping flex/grid regions so
+  gameplay never collides with HUD or host VTT corner controls.
+code:
+- label: 2.0 reference (ArcadeShell.tsx)
+  workspacePath: src/shell/ArcadeShell.tsx
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

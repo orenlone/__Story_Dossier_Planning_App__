@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.arch-agromancer-ansel-vey
+record_type: npc
+title: Arch-Agromancer Ansel Vey
+aliases:
+- Arch-Agromancer Ansel Vey
+status: canon
+visibility: internal
+summary: 'Arch-Agromancer Ansel Vey — Original owner of the Fortress, living recluse patron; despises Sula Vahn and the upstairs criminals. in Map 1C-v1 (The Sunken Dais & Subterranean Grove).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Arch-Agromancer Ansel Vey
+- SV_186_Arch_Agromancer_Ansel_Vey.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-arch-agromancer-ansel-vey
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-arch-agromancer-ansel-vey
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Arch-Agromancer Ansel Vey
+  lineage: 'Human Man (he/him), ancient, worn Agromantic robes, moss-threaded beard'
+  occupation: 'Original owner of the Fortress, living recluse patron; despises Sula Vahn and the upstairs criminals.'
+  location: 'Map 1C-v1 (The Sunken Dais & Subterranean Grove)'
+appearance:
+  visual_description: 'Original owner of the Fortress, living recluse patron; despises Sula Vahn and the upstairs criminals. (Human Man (he/him), ancient, worn Agromantic robes, moss-threaded beard). Depicted in token SV_186_Arch_Agromancer_Ansel_Vey.png.'
+personality:
+  traits: 'Ancient, weary, burdened with deep regrets, philosophical; speaks softly with immense, quiet magical authority. Despises violence but mourns the corruption of his former friend.'
+background:
+  history: 'One of the rare surviving Agromancers who remained when the Shroud was woven. Built the mountain house centuries ago as an anchor above the ruins of Elen-Solaar. Allowed his former friend Sula Vahn to operate a legitimate trading house upstairs while he studied the subterranean ley lines below. Deeply regrets capturing the fire elemental for power centuries ago. Desires nothing more than for the corrupt thieves upstairs to be cleared out so the mountain can rest.'
+voice:
+  model_id: '68613104ad18438c857f38cf44063e02'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

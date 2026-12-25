@@ -1,0 +1,74 @@
+schema_version: 2
+id: location.severed-valleys.shrouded-road-mire
+record_type: location
+title: Shrouded Road Mire
+aliases: []
+status: canon
+visibility: gm-only
+summary: Wetland crossing where the north road traverses the outer mist margins.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Shrouded Road Mire
+- Lower Blackwood Basin
+tags:
+- location
+- blackwood-basin
+canon_dependencies:
+- location.severed-valleys.blackwood-basin
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Regional Map of Lower Blackwood Basin
+  created_or_acquired: '2026-10-11'
+  ownership_or_license: operator-owned
+  source_asset_id: null
+  transformations:
+  - Structured from authoritative regional map.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+geography:
+  location_kind: location
+  parent_location_id: location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes:
+  - name: rain-soaked black-pine forest
+    role: primary
+    notes: ''
+  access_notes: Connected by lower basin logging roads and trails.
+  spatial_notes: ''
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: Wetland crossing where the north road traverses the outer mist margins.
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

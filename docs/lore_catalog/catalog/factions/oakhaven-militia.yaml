@@ -1,0 +1,74 @@
+schema_version: 2
+id: faction.severed-valleys.oakhaven-militia
+record_type: faction
+title: Oakhaven Militia
+aliases:
+- Valley Village Militia
+status: canon
+visibility: gm-only
+summary: 'Oakhaven''s layered defense service: Maren''s full-time watch handles gates
+  and law, while Orsa Keln musters trained residents for fire, flood, fog, and attack.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Oakhaven Militia
+- Valley Village Militia
+tags:
+- faction
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Valley Village Militia
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Organization completed for Blackwood Basin Volume 1 on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  faction_kind: militia
+  public_description: 'Oakhaven''s layered defense service: Maren''s full-time watch
+    handles gates and law, while Orsa Keln musters trained residents for fire, flood,
+    fog, and attack.'
+  symbols: []
+organization:
+  leader_ids:
+  - npc.severed-valleys.valley-village-militia-captain
+  - npc.severed-valleys.guard-captain-maren
+  parent_faction_id: null
+  branch_faction_ids: []
+  territory_location_ids:
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.oakhaven
+  goals: []
+  doctrines: []
+  methods: []
+  organization_notes: ''

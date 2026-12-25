@@ -1,0 +1,75 @@
+schema_version: 2
+id: item.severed-valleys.sanguine-map
+record_type: item
+title: Sanguine Map
+aliases:
+- The Sanguine Map
+status: canon
+visibility: gm-only
+summary: A carved bone plate (`SV_084_Relic_Sanguine_Map.png`) recovered from a collapsed crypt in Blackwood Basin that encodes pre-Shattering sympathetic geography and reveals hidden layers when exposed to blood or magical resonance.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Sanguine Map
+- The Sanguine Map
+- SV_084_Relic_Sanguine_Map.png
+- relic
+tags:
+- item
+- relic
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-sanguine-map
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Sanguine Map
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+item:
+  identity:
+    item_kind: relic
+    unique: true
+    rarity_or_significance: Unique adventure relic; detailed mechanics remain draft.
+    creator_ids: []
+  ownership:
+    current_owner_ids: []
+    current_location_ids:
+    - location.severed-valleys.severed-valleys
+    relationship_ids: []
+  history:
+    event_ids: []
+    history_notes: ''
+  mechanics:
+    system: None
+    rules_references: []
+    mechanics_notes: ''
+  adventure_functions:
+  - Functions as a map or routing relic in adventure material.

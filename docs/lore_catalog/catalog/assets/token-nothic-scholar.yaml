@@ -1,0 +1,64 @@
+schema_version: 2
+id: asset.severed-valleys.token-nothic-scholar
+record_type: asset
+title: Token — Blinded Scholar (Nothic)
+aliases:
+- SRD_004_Nothic_Scholar.png
+status: canon
+visibility: internal
+summary: Graphic token depicting a cursed one-eyed DFA scholar transformed into a
+  nothic.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Blinded Scholar (Nothic)
+- graphic token
+- universal-bestiary
+tags:
+- asset
+- token
+- universal-bestiary
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.blinded-scholar
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SRD_004_Nothic_Scholar.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SRD_004_Nothic_Scholar.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SRD_004_Nothic_Scholar.png
+  media_type: image/jpeg
+  sha256: 3fefeca81b41e37434f7b846ea908731cbacc19ceff07b3d77f304fa4ab03a69
+  byte_size: 809620
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.blinded-scholar
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

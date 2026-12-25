@@ -1,0 +1,74 @@
+schema_version: 2
+id: asset.severed-valleys.token-harvest-zealot
+record_type: asset
+title: Token — Harvest Zealot
+aliases:
+- 5N_008_Harvest_Zealot.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Harvest Zealot. Visual evidence:
+  A lean human man in a bloodied burlap hood and harvest garments, wielding two rusted
+  reaping sickles.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Harvest Zealot
+- graphic token
+- five-nights-of-horror
+- Harvest Zealot
+- 5N_008_Harvest_Zealot.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- five-nights-of-horror
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.harvest-zealot
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/5N_008_Harvest_Zealot.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 5N_008_Harvest_Zealot.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/5N_008_Harvest_Zealot.png
+  media_type: image/jpeg
+  sha256: 169c644e6cf89f66bbc3720d15bff2088f0581e78a32492f49df2e6f3bc69070
+  byte_size: 219290
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.harvest-zealot
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

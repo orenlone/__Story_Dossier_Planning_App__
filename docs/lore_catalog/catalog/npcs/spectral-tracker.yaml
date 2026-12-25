@@ -1,0 +1,121 @@
+schema_version: 2
+id: npc.severed-valleys.spectral-tracker
+record_type: npc
+title: Cael Morcant
+aliases:
+- Spectral Tracker
+status: canon
+visibility: gm-only
+summary: Cael follows creatures that cross between living forest and petrified Ghost
+  Woods.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.ghost-woods
+- location.severed-valleys.reliquary-road
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Spectral Tracker
+- Cael Morcant
+- Silver Stag spectral tracker
+- Wood Elf (Reborn spirit)
+- Blackwood Basin Volume 1
+- SV_052_Spectral_Tracker.png
+tags:
+- npc
+- group-silver-stag-and-spectral-patrols
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-spectral-tracker
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Spectral Tracker
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Wood Elf (Reborn spirit)
+  species_id: null
+  occupation: Silver Stag spectral tracker
+  narrative_roles:
+  - spectral tracker
+  - Silver Stag spectral tracker
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A blue-gray spectral Wood Elf man with white hair, pointed ears, weathered leather
+    and armor, and a short sword.
+continuity:
+  current_status: active spectral existence
+  home_location_id: location.severed-valleys.ghost-woods
+  current_location_id: location.severed-valleys.ghost-woods
+  faction_ids:
+  - faction.severed-valleys.silver-stags
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Cael follows creatures that cross between living forest and petrified
+    Ghost Woods.
+knowledge:
+  public_facts:
+  - He can distinguish a living track from a memory repeating the idea of a track.
+  gm_only_facts:
+  - 'Cael follows creatures that cross between living forest and petrified Ghost Woods.
+    Memory Trail: reveal invisible or ethereal tracks made within the last hour.'
+  secrets:
+  - The trail he calls “home” ends at Matron Orlana's cottage, though she does not
+    acknowledge him.
+presentation:
+  personality: Intense, curious, and unable to ignore an unfinished trail.
+  motivations:
+  - Fulfill the obligations of Silver Stag spectral tracker without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Fragmentary present tense; speaks as if every trail is happening now.
+  appearance: A blue-gray spectral Wood Elf man with white hair, pointed ears, weathered
+    leather and armor, and a short sword.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Wood Elf (Reborn spirit). Class/archetype: Ranger (Gloom Stalker). CR 5; AC 16;
+    HP 85; speed 0 ft., fly 40 ft. (hover); PB +3. STR 10, DEX 18, CON 16, INT 14,
+    WIS 16, CHA 18. Saves: Dex +7, Wis +6, Cha +7. Skills: Perception +6, Stealth
+    +7. Traits: Incorporeal Movement; Spectral Nature; Oathbound Persistence. Actions:
+    Multiattack (2); spectral weapon +7 (2d8+4 force); Frightful Glare DC 15. Signature
+    feature: Memory Trail: reveal invisible or ethereal tracks made within the last
+    hour. Languages: Common, Elvish. Token source: SV_052_Spectral_Tracker.png (assets/tokens/npcs/SV_052_Spectral_Tracker.png).'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

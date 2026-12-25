@@ -1,0 +1,102 @@
+schema_version: 2
+id: npc.severed-valleys.professor-ilyan-corve
+record_type: npc
+title: Professor Ilyan Corve
+aliases: []
+status: canon
+visibility: gm-only
+summary: Ilyan is a former DFA archaeologist whose unauthorized Reliquary interpretation damaged a ward and transformed him into a Reborn necromancer.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Professor Ilyan Corve
+- professor
+- corrupted archaeologist and necromancer
+- Reborn Human
+- Blackwood Basin Volume 1
+- SV_139_Professor_Ilyan_Corve.png
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-professor-ilyan-corve
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 84: The Archaeologist’s Last Expedition > NPCs and Factions > Professor Ilyan Corve'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Reborn Human
+  species_id: null
+  occupation: corrupted archaeologist and necromancer
+  narrative_roles:
+  - adventure NPC
+  - corrupted archaeologist and necromancer
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A gaunt gray-skinned man with a hooded black cowl, pupil-less icy-blue eyes, clawlike hands, and violet-green soul mist surrounding a skull-set runic frame.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Ilyan is a former DFA archaeologist whose unauthorized Reliquary interpretation damaged a ward and transformed him into a Reborn necromancer.
+knowledge:
+  public_facts:
+  - He knows which DFA records were altered to hide pre-Shattering cult collaboration.
+  gm_only_facts:
+  - 'Ilyan is a former DFA archaeologist whose unauthorized Reliquary interpretation damaged a ward and transformed him into a Reborn necromancer. Soul Ledger: bind or release one nearby spirit; necrotic bolt +8 (4d8).'
+  secrets:
+  - His corruption is partly a containment bond; killing him outright would release several trapped spirits.
+presentation:
+  personality: Brilliant, defensive, and capable of remorse only when confronted with specific victims.
+  motivations:
+  - Fulfill the obligations of corrupted archaeologist and necromancer without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Academic certainty fraying into plural pronouns when the bound spirits speak.
+  appearance: A gaunt gray-skinned man with a hooded black cowl, pupil-less icy-blue eyes, clawlike hands, and violet-green soul mist surrounding a skull-set runic frame.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Reborn Human. Class/archetype: Wizard (Necromancy). CR 8; AC 16; HP 91; speed 30 ft.; PB +3. STR 9, DEX 14, CON 16, INT 20, WIS 16, CHA 13. Saves: Int +8, Wis +6. Skills: Arcana +11, History +8, Investigation +8. Traits: Spellcasting (11th-level wizard); Arcane Recovery; Counterspell; specialist mastery. Actions: Arcane bolt +8 (3d10 force) or spell; spell save DC 16. Signature feature: Soul Ledger: bind or release one nearby spirit; necrotic bolt +8 (4d8). Languages: Common plus one language appropriate to family or profession. Token source: SV_139_Professor_Ilyan_Corve.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

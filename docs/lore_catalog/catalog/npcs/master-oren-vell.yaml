@@ -1,0 +1,87 @@
+﻿schema_version: 2
+id: npc.severed-valleys.master-oren-vell
+record_type: npc
+title: Master Orryx Nivrix
+aliases:
+- Master Oren Vell
+status: canon
+visibility: gm-only
+summary: Historical scholar associated with the mirror.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Master Orryx Nivrix
+- Master Oren Vell
+- master
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_130_Master_Orryx_Nivrix.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-master-oren-vell
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 34: The Mirror of Stasis > NPCs and Factions > Master Orryx Nivrix'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: he/him
+  ancestry_or_species: Deep Gnome (Svirfneblin)
+  species_id: null
+  occupation: historical scholar
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Elder Deep Gnome with charcoal-gray skin, luminous lavender eyes, bald crown, layered archival robes, mirror diagrams, and a silver stylus.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Elder Deep Gnome with charcoal-gray skin, luminous lavender eyes, bald crown, layered archival robes, mirror diagrams, and a silver stylus.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Wizard / historical scholar. Token source: SV_130_Master_Orryx_Nivrix.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

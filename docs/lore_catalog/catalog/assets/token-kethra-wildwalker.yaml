@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-kethra-wildwalker
+record_type: asset
+title: Token — Kethra Wildwalker
+aliases:
+- SV_HIR_003_Kethra_Wildwalker.png
+status: canon
+visibility: public
+summary: Companion hireling token for Kethra Wildwalker, Goliath Barbarian (Berserker).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+area_ids: []
+keywords:
+- Kethra Wildwalker
+- hireling token
+- companion hireling
+- SV_HIR_003_Kethra_Wildwalker.png
+tags:
+- token-backed
+- asset
+- token
+- hireling
+- companion
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc-hireling.severed-valleys.kethra-wildwalker
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/hirelings/SV_HIR_003_Kethra_Wildwalker.png
+  ingestion_batch_ids: []
+  creator: ''
+  source: Candy Shop 5e Hireling Token Collection
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from Candy Shop 5e token library under standard SV_HIR naming.
+  notes: 'Authoritative runtime filename: SV_HIR_003_Kethra_Wildwalker.png (experimental hireling token stored in agro-5e/assets/tokens/hirelings/).'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/hirelings/SV_HIR_003_Kethra_Wildwalker.png
+  media_type: image/png
+  sha256: 8274dcc6f15c75ba147f3943574e2ead96a5cfa54fa2039812e7ce168e98f2f4
+  byte_size: 5736256
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc-hireling.severed-valleys.kethra-wildwalker
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

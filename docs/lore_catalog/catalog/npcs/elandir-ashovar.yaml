@@ -1,0 +1,44 @@
+schema_version: 2
+id: npc.severed-valleys.elandir-ashovar
+record_type: npc
+title: "Elandir Ashovar"
+aliases:
+- "Ash Beneath Ruins"
+- "Deren Ash"
+status: canon
+visibility: gm-only
+summary: "Half-Elf salvage scout and ruin scavenger living among the outer basin structures; younger brother of widower scout Caelen Ashovar (SV_121) and uncle to scout Kaelen Ashovar (SV_174)."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- "Elandir Ashovar"
+- "Ash Beneath Ruins"
+- "Deren Ash"
+- "SV_102_Elandir_Ashovar.png"
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- volume-2-queue
+- token-backed
+identity:
+  ancestry_or_species: "Half-Elf"
+  gender_presentation: "Man"
+  pronouns: "he/him"
+  distinguishing_features:
+  - "Pointed half-elven ears with small silver rings"
+  - "Weathered olive-tan skin"
+  - "Scruffy dark hair with ash dust"
+  - "Notched leather salvage harness and climbing gear"
+presentation:
+  appearance: "A lean, athletic Half-Elf ruin-scavenger in reinforced field leathers, grappling hooks, and salvage prybars."
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.caelen-ashovar
+- npc.severed-valleys.kaelen-ashovar
+
+voice:
+  model_id: 'NA'

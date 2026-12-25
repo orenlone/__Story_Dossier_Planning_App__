@@ -1,0 +1,122 @@
+schema_version: 2
+id: npc.severed-valleys.barkeep-garrick
+record_type: npc
+title: Garrick "Slate" Terran
+aliases:
+- Garrick "Slate" Terran
+- Barkeep Garrick
+- Slate
+- Barkeep Slate
+status: canon
+visibility: gm-only
+summary: Garrick works for Vanya at the Leaky Flagon and trades in precise road facts, corrections, and deniable local information.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Garrick "Slate" Terran
+- Barkeep Garrick
+- Garrick
+- barkeep
+- barkeep and information broker
+- Earth Genasi
+- Blackwood Basin Volume 1
+- SV_089_Barkeep_Garrick.png
+tags:
+- npc
+- oakhaven
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-barkeep-garrick
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Barkeep Garrick
+  evidence_kind: operator-ruling
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 6: The Arithmetic of Charity > NPCs and Factions > Garrick'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 11: The Wedding of Oakhaven > NPCs and Factions > Garrick'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled to the rendered Agro 5e token on 2026-09-09.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Earth Genasi
+  species_id: null
+  occupation: barkeep and information broker
+  narrative_roles:
+  - host
+  - witness
+  - barkeep and information broker
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A burly bald Earth Genasi man with obsidian-slate skin, subtle gold mineral fissures, a thick beaded black beard, leather apron, ale jug, and brass ladle.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids:
+  - relationship.severed-valleys.garrick-serves-leaky-flagon
+  event_ids: []
+  chronology_notes: Garrick works for Vanya at the Leaky Flagon and trades in precise road facts, corrections, and deniable local information.
+knowledge:
+  public_facts:
+  - He verifies rumors against stable traffic, wet boots, meal orders, and who asks after whom.
+  gm_only_facts:
+  - 'Garrick works for Vanya at the Leaky Flagon and trades in precise road facts, corrections, and deniable local information. Stone Memory: by touching a wall or floor, learn the number and general weight of recent passers.'
+  secrets:
+  - He is one of the few Oakhaven residents who knows both of Barnaby's faces.
+presentation:
+  personality: Transactional, observant, and careful about saying more than a listener has earned.
+  motivations:
+  - Fulfill the obligations of barkeep and information broker without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Answers broad questions narrowly and precise questions with practical detail.
+  appearance: A burly bald Earth Genasi man with obsidian-slate skin, subtle gold mineral fissures, a thick beaded black beard, leather apron, ale jug, and brass ladle.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Earth Genasi. Class/archetype: Expert Sidekick / Rogue. CR 1; AC 13; HP 27; speed 30 ft.; PB +2. STR 10, DEX 14, CON 12, INT 14, WIS 14, CHA 13. Saves: Dex +4, Wis +4. Skills: Insight +4, Investigation +4, Perception +4, one occupation skill +6. Traits: Canny Professional: expertise with the tools of the NPC''s occupation. Actions: Shortsword or staff +4 (1d6+2); Helpful Direction (bonus action, ally gains 1d4 on next check). Signature feature: Stone Memory: by touching a wall or floor, learn the number and general weight of recent passers. Languages: Common, Primordial. Token source: SV_089_Barkeep_Garrick.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

@@ -1,0 +1,58 @@
+schema_version: 2
+id: npc.severed-valleys.factor-rogha-varkesh
+record_type: npc
+title: Factor Rogha Varkesh
+aliases:
+- Factor Rogha Varkesh
+status: canon
+visibility: internal
+summary: Factor Rogha Varkesh — Front desk toll collector, corrupt tariff officer,
+  Syndicate fence. in Map 1A-v3, Room 1 (Gatehouse Airlock & Ledger Desk).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Factor Rogha Varkesh
+- SV_158_Factor_Rogha_Varkesh.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-factor-rogha-varkesh
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-factor-rogha-varkesh
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Factor Rogha Varkesh
+  lineage: Half-Orc Woman (she/her), alpine intake factor
+  occupation: Front desk toll collector, corrupt tariff officer, Syndicate fence.
+  location: Map 1A-v3, Room 1 (Gatehouse Airlock & Ledger Desk)
+  ancestry_or_species: Half-Orc
+  pronouns: she/her
+appearance:
+  visual_description: Front desk toll collector, corrupt tariff officer, Syndicate
+    fence. (Half-Orc Woman (she/her), alpine intake factor). Depicted in token SV_158_Factor_Rogha_Varkesh.png.
+personality:
+  traits: Fawning, nervous, greedy, constantly calculating numbers; sweating in heavy
+    fur robes despite the cold drafts; bureaucratic and averse to physical confrontation.
+background:
+  history: Manages the daily extortion scam for Trade-Factor Sula Vahn. Charges private
+    "inspection fees" on every cart and takes personal cuts to look the other way
+    when unmanifested star-iron crates come up from 1D.
+voice:
+  model_id: a17f4c3938264d7b9c2a4aa324250e2d
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

@@ -1,0 +1,39 @@
+id: 30
+name: Roll back when delayed input arrives
+technicalName: P2P Rollback & Lockstep Netcode (WebRTC)
+tier: C
+domain: engine-sync
+track: standalone-netcode
+coverage: Stand-in
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/030-p2p-rollback-lockstep-netcode-webrtc.md
+foundryNote: WebRTC peer-to-peer fighting-game rollback clashes with Foundry VTT's server-relayed Socket.IO
+  + single Active GM authority model.
+overlapsWith:
+- 1
+- 29
+- 31
+overlapGuide: 'Shares netcode goals with #1 (Socket Bus) and #29 (Prediction/Interpolation). Use #1 +
+  #29 in Foundry; reserve #30/#31 for Standalone P2P multiplayer action games.'
+aliases:
+- rollback
+- lockstep
+- peer delay
+- WebRTC
+description: 'Runs fighting-game optimistic simulation with direct peer-to-peer input exchange and state
+  resimulation. Pattern: RollbackWrapper over WebRTC DataChannel.'''
+howToUse: Do not select for Foundry VTT builds (WebRTC peer-to-peer fighting-game rollback clashes with
+  Foundry VTT's server-relayed Socket.IO + single Active GM authority model.). Use in standalone builds
+  when appropriate.
+portabilityNotes: WebRTC peer-to-peer fighting-game rollback clashes with Foundry VTT's server-relayed
+  Socket.IO + single Active GM authority model.
+code:
+- label: Rollback / lag drill loop
+  workspacePath: src/games/relay-siege/sim.ts
+  entryPoints:
+  - stepRollbackDrill
+chimera: []
+demos:
+- relay-siege

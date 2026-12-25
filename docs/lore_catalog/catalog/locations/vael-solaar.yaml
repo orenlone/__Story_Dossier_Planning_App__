@@ -1,0 +1,83 @@
+schema_version: 2
+id: location.severed-valleys.vael-solaar
+record_type: location
+title: "Vael-Solaar"
+aliases:
+- "Ruins of Vael-Solaar"
+status: canon
+visibility: gm-only
+summary: "Ancient elven ruins located near the undead-blighted Harrowed Verge south of the Alpine pass. Vael-Solaar is the name of the ancient ruins themselves, not a plateau."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- "Vael-Solaar"
+- "Harrowed Verge"
+- "elven ruins"
+tags:
+- location
+- elven-ruins
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.harrowed-verge
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.elen-solaar
+- story.severed-valleys.elves-of-vael-solaar
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator lore rulings clarifying Vael-Solaar and the Harrowed Verge
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical location record for Vael-Solaar per operator ruling.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Operator ruling: Vael-Solaar is the name of ancient ruins, NOT a plateau. The Harrowed Verge is near Vael-Solaar; the Drowned March and Blackwood Basin are not near it."
+geography:
+  location_kind: location
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.harrowed-verge
+  biomes:
+  - name: blighted ancient ruins
+    role: primary
+    notes: Ancient elven ruins bordering the Harrowed Verge.
+  access_notes: "Reached via the southern descent through the Harrowed Verge below Vey's Fortress."
+  spatial_notes: "Near the Harrowed Verge; far removed from the Drowned March and Blackwood Basin."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids:
+  - story.severed-valleys.elves-of-vael-solaar
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids:
+  - concept.severed-valleys.shroud
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Ancient ruins standing near the undead-blighted Harrowed Verge."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-mara-drenn
+record_type: asset
+title: Token — Tazara Khurum
+aliases:
+- SV_124_Tazara_Khurum.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Tazara Khurum (Blackwood Basin — unrendered NPC). Visual evidence: Granite-brown Earth Genasi with copper and pyrite veins, dark braids, mining armor, ore pouch, and glowing agromantic pickaxe.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Tazara Khurum
+- SV_124_Tazara_Khurum.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.mara-drenn
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_124_Tazara_Khurum.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_124_Tazara_Khurum.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_124_Tazara_Khurum.png
+  media_type: image/png
+  sha256: b525f473fec6d482ac38fc330d4513c1067ed39a10190cc88149657c8c3c5e19
+  byte_size: 6792394
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.mara-drenn
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

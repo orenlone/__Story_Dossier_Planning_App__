@@ -1,0 +1,32 @@
+id: 59
+name: Draw first-person wall columns on the GPU
+technicalName: PIXI.js WebGL 2.5D Raycaster Port
+tier: B
+domain: shaders-visuals
+track: pixi-renderer
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/059-pixi-js-webgl-2-5d-raycaster-port.md
+aliases:
+- WebGL rays
+- Pixi raycaster
+- GPU wall columns
+description: 'Renders 2.5D raycasted vertical wall columns through PIXI/WebGL sprites for smooth 60 FPS
+  performance. Pattern: GPU-accelerated corridor columns.'
+howToUse: Use GPU rays in the original Hollow Gate demo to see the wall-column technique. The remake uses
+  3D meshes when WebGL is available.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (059-pixi-js-webgl-2-5d-raycaster-port.md)
+  workspacePath: catalog/elements/059-pixi-js-webgl-2-5d-raycaster-port.md
+  entryPoints: []
+chimera: []
+demos:
+- hollow-gate

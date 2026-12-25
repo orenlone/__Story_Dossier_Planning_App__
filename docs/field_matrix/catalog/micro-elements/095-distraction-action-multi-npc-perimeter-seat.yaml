@@ -1,0 +1,33 @@
+id: 95
+name: Gather multiple guards into perimeter seats around a distraction
+technicalName: 'Distraction Action: Multi-NPC Perimeter Seat Gathering (demon)'
+tier: A
+domain: powerups
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/095-distraction-action-multi-npc-perimeter-seat-gathering.md
+overlapsWith:
+- 17
+- 47
+- 94
+- 96
+overlapGuide: 'Group-pull counterpart to #94 single-target panic. Pair with #96 to render a tokenless
+  illusion focal point.'
+description: 'Classified as a Distraction Action (`actionClass: "distraction"`). Computes `N` distinct
+  walkable floor seats encircling the active area''s focal point (`buildDemonSeats`), builds fresh navigation
+  fields with `ignoreGates = true`, seats all living NPCs facing the focal point while entranced, and
+  restores posts on expiry.'
+howToUse: Pass `ignoreGates = true` when building faction-sentry nav fields so guards can traverse locked
+  gates to investigate and return cleanly.
+code:
+- label: 2.0 reference (powerups.ts)
+  workspacePath: src/games/gilded-lock/powerups.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

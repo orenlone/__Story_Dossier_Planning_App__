@@ -1,0 +1,37 @@
+WHITE PAPER 02 — COLLECTION ARCHITECTURE AND OPTIONAL FLAVOR OVERLAY
+Reconstructed working draft | 2026-11-01
+
+ROLE
+Plan a requested collection of adventure concepts before deep-developing each entry. Allow optional creative reference documents without treating them as instructions to import foreign lore.
+
+INPUT ROLES
+- Assignment: requested count, system, scope, level/duration if given, and any user constraints.
+- Setting: authoritative facts and open questions, subject to the source rules in White Paper 05.
+- Flavor references (optional): plot engines, narrative structures, tone, philosophical questions, storytelling techniques, and example premises.
+- Development papers: output method, not setting content.
+
+INSTRUCTIONS
+1. Follow the direct assignment. Do not assume that a set of 40 independent concepts is a campaign, that every adventure is a one-shot, or that unspecified levels/durations have a default.
+2. For optional flavor documents, extract transferable creative FUNCTIONS (for example: an isolated community under pressure; an expedition discovering its mission was based on false premises). Adapt those functions to the supplied setting and 5e play. Do not transplant source settings, proprietary factions, characters, technology, or distinctive plots without authorization.
+3. Flavor references are a palette, not an allocation list. Do not require one-to-one adaptation, equal coverage, visible attribution, or a flavor ingredient in every adventure.
+4. First sketch one concise architecture entry per requested concept. Give each a working title, playable problem, predominant player activity/mode, setting anchor, likely complication or discovery, and a short distinguishing feature. Record a flavor influence only when it actually helped.
+5. Review the whole sketch for material repetitions and incompatibilities: identical objectives, twists, culprits, locations, solutions, or reliance on one setting mystery. Vary where it improves the requested collection; do not impose numerical genre quotas.
+6. Expand the entries using White Paper 01 only when deep development is part of the assignment or subsequently authorized. Do not silently add a campaign progression, final-stat-block phase, or unrelated product features.
+
+LIGHTWEIGHT ARCHITECTURE ENTRY
+
+[Number]. [Working title]
+- Problem and stakes: ...
+- Main player activity / adventure mode: ...
+- Setting anchor: ...
+- Discovery or complication (if relevant): ...
+- Distinction from other entries: ...
+- Flavor influence (optional): ...
+
+EXAMPLE — NOT AN INSTRUCTION
+Source function: an expedition discovers that a sealed installation protected others from its contents.
+5e adaptation: an abandoned dwarven lock-house on a mountain pass was containing a creature rather than guarding treasure.
+The function survives; the original source's technology and world do not.
+
+COMPLETION STANDARD
+The architecture gives the requested number of distinguishable, playable concepts anchored in the setting without manufacturing quotas, mandatory flavor usage, or hidden sequencing.

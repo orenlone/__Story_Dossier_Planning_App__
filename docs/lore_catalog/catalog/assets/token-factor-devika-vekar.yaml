@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-factor-devika-vekar
+record_type: asset
+title: Token — Factor Devika Vekar
+aliases:
+- SV_170_Factor_Devika_Vekar.png
+status: canon
+visibility: internal
+summary: Accepted canonical NPC token for Factor Devika Vekar (Official representative of Eagle's Nest regional council; collects road tolls and inspects manifests.).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Factor Devika Vekar
+- SV_170_Factor_Devika_Vekar.png
+- graphic token
+- Set 1 Vey Fortress
+- Talon Outpost
+- The Vael Chronicles
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.factor-devika-vekar
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_170_Factor_Devika_Vekar.png
+  ingestion_batch_ids:
+  - ingest-20261111-batch-4-vael-chronicles-1
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Ingested into tektos-lite and Lore Catalog token libraries for The Vael Chronicles #1.
+  notes: 'Authoritative runtime filename: SV_170_Factor_Devika_Vekar.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_170_Factor_Devika_Vekar.png
+  media_type: image/png
+  sha256: 601581c996485dc1a8d612d1a7ea1d685a27e9a1046338945fe583d23eb0b36d
+  byte_size: 6443517
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.factor-devika-vekar
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

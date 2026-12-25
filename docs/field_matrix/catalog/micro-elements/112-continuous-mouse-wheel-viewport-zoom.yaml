@@ -1,0 +1,30 @@
+id: 112
+name: Zoom the fixed viewport smoothly in and out with the mouse wheel
+technicalName: Continuous Mouse-Wheel Viewport Zoom (TacticalCamera.zoomByWheel)
+tier: A
+domain: vtt-presentation
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/112-continuous-mouse-wheel-viewport-zoom-tacticalcamera-zoombywheel.md
+overlapsWith:
+- 81
+- 106
+overlapGuide: 'Continuous zoom extension of #81 Follow Cam inside a #106 zero-scroll fixed viewport; `V`
+  still snaps between close-up and fit at any time.'
+description: Non-passive viewport wheel handler smoothly zooming in (`minVisibleTiles = 10`) and out (auto-transitioning
+  seamlessly into and out of Shrink-to-Fit) inside the fixed viewport without scrolling the page, paired
+  cleanly with the `V` close-vs-fit toggle.
+howToUse: 'Attach a `{ passive: false }` `wheel` listener to the stage container calling `e.preventDefault()`
+  and `camera.zoomByWheel(e.deltaY, ...)`.'
+code:
+- label: 2.0 reference (camera.ts)
+  workspacePath: src/core/camera.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

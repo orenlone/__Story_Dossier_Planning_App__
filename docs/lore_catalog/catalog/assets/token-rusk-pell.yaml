@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-rusk-pell
+record_type: asset
+title: Token — Rajan Vekar
+aliases:
+- SV_142_Rajan_Vekar.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Rajan Vekar (Blackwood Basin — unrendered NPC). Visual evidence: South Asian-inspired human man with deep brown skin, trimmed beard, narrow scar, layered traveling leathers, concealed lockpicks, and a private patron’s sealed letter.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Rajan Vekar
+- SV_142_Rajan_Vekar.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.rusk-pell
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_142_Rajan_Vekar.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_142_Rajan_Vekar.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_142_Rajan_Vekar.png
+  media_type: image/png
+  sha256: e294f8936fa82e2102c04df6bf1923a31d6700442164f49fed25dececcf5d63b
+  byte_size: 4725124
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.rusk-pell
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

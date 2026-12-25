@@ -1,0 +1,48 @@
+id: 29
+name: Show your action immediately and smooth the remote view
+technicalName: Client-Side Prediction & Entity Interpolation
+tier: A
+domain: engine-sync
+track: headless-sim-sync
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/029-client-side-prediction-entity.md
+overlapsWith:
+- 30
+- 31
+overlapGuide: 'Use #29 client prediction + interpolation over Foundry Socket.IO. #30/#31 WebRTC P2P rollback
+  is Standalone-only.'
+aliases:
+- prediction
+- interpolation
+- reconciliation
+- latency
+description: 'Applies local inputs immediately, reconciles against GM snapshots, and smoothly interpolates
+  remote actors. Pattern: Zero-lag local feel under 250 ms RTT.'
+howToUse: Increase Latency and enable Remote view. Local aim responds immediately; the teal barrel shows
+  the delayed echo and translucent bodies interpolate binary position diffs.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Foundry Bus latency & client sync
+  workspacePath: src/shell/foundryClient.ts
+  entryPoints:
+  - FoundryBusClient.setLatency
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/029-client-side-prediction-entity.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function gmEvent(event) {
+      if (event.op === "orb") orbCycle = event.value;
+      bus.send("active-gm", event, t);
+    }
+chimera: []
+demos:
+- relay-siege

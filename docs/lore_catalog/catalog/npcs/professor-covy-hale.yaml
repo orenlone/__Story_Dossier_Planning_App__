@@ -1,0 +1,140 @@
+schema_version: 2
+id: npc.severed-valleys.professor-covy-hale
+record_type: npc
+title: Professor Covy Hale
+aliases:
+- Covy Hale
+status: canon
+visibility: gm-only
+summary: Covy is Elias Thorne's respected rival, opposing DFA monopoly while sharing evidence when lives are at risk.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Professor Covy Hale
+- Covy Hale
+- rival archaeologist
+- independent archaeologist
+- Human
+- Blackwood Basin Volume 1
+- SV_060_Professor_Covy_Hale_DFA.png
+tags:
+- npc
+- group-department-of-forbidden-archaeology
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-professor-covy-hale
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Professor Covy Hale
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 3: The Unauthorized Dig > NPCs and Factions > Professor Covy Hale'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 27: The Snarf Trap > NPCs and Factions > Professor Covy Hale'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 39: The Destroyer’s Footprint > NPCs and Factions > Professor Covy Hale'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 79: The Equation of the End > NPCs and Factions > Professor Covy Hale'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 82: Thorne’s Betrayal > NPCs and Factions > Professor Covy Hale'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 90: The Final Report > NPCs and Factions > Professor Covy Hale'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 81: The Ethics of Amnesia > NPCs and Factions > Covy Hale'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: independent archaeologist
+  narrative_roles:
+  - rival archaeologist
+  - independent archaeologist
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A dark-skinned human woman with long braids, scholarly black clothing, and a round bronze field medallion.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Covy is Elias Thorne's respected rival, opposing DFA monopoly while sharing evidence when lives are at risk.
+knowledge:
+  public_facts:
+  - She trains independent dig crews in provenance, consent, and site stabilization.
+  gm_only_facts:
+  - 'Covy is Elias Thorne''s respected rival, opposing DFA monopoly while sharing evidence when lives are at risk. Counter-Hypothesis: reaction forces a creature to reroll an Intelligence, Wisdom, or Charisma check.'
+  secrets:
+  - Cera Noll's tomb map came from Covy's collection, and she omitted that fact from the public catalog.
+presentation:
+  personality: Incisive, proud, and ethically stricter than her theatrical rivalry suggests.
+  motivations:
+  - Fulfill the obligations of independent archaeologist without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Elegant lectures sharpened into cross-examination when evidence is weak.
+  appearance: A dark-skinned human woman with long braids, scholarly black clothing, and a round bronze field medallion.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Human. Class/archetype: Wizard (Divination). CR 8; AC 16; HP 91; speed 30 ft.; PB +3. STR 9, DEX 14, CON 16, INT 20, WIS 16, CHA 13. Saves: Int +8, Wis +6. Skills: Arcana +11, History +8, Investigation +8. Traits: Spellcasting (11th-level wizard); Arcane Recovery; Counterspell; specialist mastery. Actions: Arcane bolt +8 (3d10 force) or spell; spell save DC 16. Signature feature: Counter-Hypothesis: reaction forces a creature to reroll an Intelligence, Wisdom, or Charisma check. Languages: Common plus one language appropriate to family or profession. Token source: SV_060_Professor_Covy_Hale_DFA.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

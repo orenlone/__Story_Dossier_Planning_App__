@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-starving-dire-wolf
+record_type: asset
+title: Token — Starving Dire Wolf
+aliases:
+- SRD_001_Starving_Dire_Wolf.png
+status: canon
+visibility: internal
+summary: Graphic token depicting a feral starving dire wolf.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Starving Dire Wolf
+- graphic token
+- universal-bestiary
+tags:
+- asset
+- token
+- universal-bestiary
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.starving-dire-wolf
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SRD_001_Starving_Dire_Wolf.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SRD_001_Starving_Dire_Wolf.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SRD_001_Starving_Dire_Wolf.png
+  media_type: image/jpeg
+  sha256: ad5f52a836831f104f01a0ef00f582493ce37f39f83197fbda6e9115f192c27c
+  byte_size: 715919
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.starving-dire-wolf
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

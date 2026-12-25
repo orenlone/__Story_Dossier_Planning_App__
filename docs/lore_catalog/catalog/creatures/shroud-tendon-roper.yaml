@@ -1,0 +1,78 @@
+schema_version: 2
+id: creature.severed-valleys.shroud-tendon-roper
+record_type: creature
+title: Shroud-Tendon Roper
+aliases:
+- Shroud-Tendon Roper
+status: canon
+visibility: gm-only
+summary: Stalagmite-shaped cave horror that shoots elastic tendrils to drag victims
+  into its toothy maw.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Shroud-Tendon Roper
+- monstrosity
+- bestiary
+- SVB_008_Shroud_Tendon_Roper.png
+tags:
+- creature
+- monstrosity
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-shroud-tendon-roper
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: authoring
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Severed Valleys Bestiary
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations: []
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Token source: SVB_008_Shroud_Tendon_Roper.png (assets/tokens/beasts/SVB_008_Shroud_Tendon_Roper.png).'
+identity:
+  creature_kind: species
+  parent_creature_id: null
+  classification: monstrosity
+  sapience_notes: Instinctual predator
+  distinguishing_features:
+  - Stalagmite stone skin
+  - Six whip-like tendons
+  - Central gaping maw
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - forest
+  - swamp
+  diet: Carnivore.
+  behavior: Pretends to be harmless stone until prey is within 50 feet.
+  society: Solitary
+  corruption_notes: Warped by necrotic fog.
+  harvested_material_item_ids: []
+mechanics:
+  system: dnd5e
+  dossier_status: complete
+  stat_block_references:
+  - 5e Core SRD
+  tactical_roles:
+  - striker
+  abilities:
+  - Darkvision 60ft
+  weaknesses:
+  - Radiant damage

@@ -1,0 +1,23 @@
+WHITE PAPER 04 — 5e PLAYER AGENCY AND CHARACTER-PATH INTEGRATION
+Reconstructed working draft | 2026-11-01
+
+ROLE
+Ensure that each concept is a playable D&D 5e situation, not a prewritten story that assumes the PCs' decisions. Apply the edition, level range, and party constraints actually specified by the assignment; do not choose missing ones as facts.
+
+INSTRUCTIONS
+1. Give PCs an actionable objective or problem and a situation that reacts coherently to their choices. Do not require them to trust a particular NPC, follow a single route, reach a predetermined moral judgment, or perform the writer's preferred solution.
+2. Define what they can do using recognizable 5e play: investigate, explore, negotiate, fight, defend, retreat, use skills, equipment, magic, or the environment. A combat can support a different objective than killing everything; a noncombat solution need only exist where the fiction supports it.
+3. Respect relevant character capabilities rather than silently neutralizing them to protect a plot. Divination, travel, social spells, and other class features may alter the investigation or bypass an obstacle. Record material interactions at concept level; detailed rulings depend on the specified 5e rules version and later production.
+4. In White Paper 01's '5e Magical-Path Opportunities' section, name only the character approaches that are genuinely useful in this adventure. Include martial, skill-based, or nonmagical contributions when relevant. Do not impose an all-class checklist or make a specific class/spell the sole way to progress unless the assignment intentionally specifies that condition.
+5. Establish stakes and consequences of meaningful approaches; leave unanticipated player ideas to coherent GM adjudication. Do not prewrite every branch or invent arbitrary failure systems.
+
+EXAMPLE — NOT AN INSTRUCTION
+Problem: a migrating creature threatens a village.
+Possible player leverage: a ranger traces its route, a wizard studies ancient markers, a fighter organizes safe evacuation, a bard interviews witnesses, and a party could instead confront the creature.
+These are opportunities, not mandatory party membership, checkboxes, or guaranteed solutions.
+
+OUTPUT BOUNDARY
+Specify the playable situation and relevant 5e capabilities. Do not invent encounter DCs, stat blocks, treasure schedules, or new universal mechanics at this stage unless requested.
+
+COMPLETION STANDARD
+A plausible 5e party can act on the problem, its capabilities matter, and the concept remains playable when characters take reasonable unanticipated approaches.

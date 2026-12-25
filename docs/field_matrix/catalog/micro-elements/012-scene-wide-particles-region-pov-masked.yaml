@@ -1,0 +1,39 @@
+id: 12
+name: Hide scene particles inside a region
+technicalName: Scene-Wide Particles & Region/POV-Masked Filters
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- standalone
+sourceDoc: catalog/elements/012-scene-wide-particles-region-pov-masked.md
+aliases:
+- fog
+- fireflies
+- masked weather
+- regional filter
+description: 'Composites scene-level filters and emitters while masking or suppressing effects inside
+  Scene Regions. Pattern: Region-scoped weather & POV masks.'
+howToUse: Watch fireflies disappear in reed tiles or enable RGBA mask to see the region channel. Carve
+  the reeds to change the mask.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Reedwater terrain mask & carving
+  workspacePath: src/games/reedwater/sim.ts
+  entryPoints:
+  - toggleCarveTile
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/012-scene-wide-particles-region-pov-masked.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    const concealAt = k => terrain[k+1]*terrain[k+3]/65025;
+chimera: []
+demos:
+- reedwater

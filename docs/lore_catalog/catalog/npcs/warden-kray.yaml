@@ -1,0 +1,108 @@
+schema_version: 2
+id: npc.severed-valleys.warden-kray
+record_type: npc
+title: Warden Kharvek Draath
+aliases:
+- Warden Kray
+status: canon
+visibility: gm-only
+summary: A separate NPC from Warden Kaelen Vane and the compromised local authority
+  protecting the cult transfer operation at Thorne's Folly.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.thornes-folly
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Warden Kharvek Draath
+- Warden Kray
+- warden
+tags:
+- npc
+- five-nights-of-horror
+- token-backed
+- SV_152_Warden_Kharvek_Draath.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-warden-kray
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Warden Kharvek Draath
+  evidence_kind: operator-ruling
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Kept in draft status until a rendered token is produced.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: warden
+  narrative_roles:
+  - antagonistic authority
+  distinguishing_features:
+  - Corrupt frontier constable in ill-fitting chainmail with a tarnished badge, carrying
+    a crude surrender flag.
+continuity:
+  current_status: Alive and directing farm security at the Adventure's starting state.
+  home_location_id: location.severed-valleys.thornes-folly
+  current_location_id: location.severed-valleys.thornes-folly
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts:
+  - Kray knows the farm defenses, transfer schedule, and mountain route.
+  - His official explanations reveal knowledge he should not possess.
+  - Kray does not fight willingly; he stumbles out waving a white sheet on a stick
+    shouting surrender.
+  - He attempts to parley, share operational intel, and recruit the party into the
+    cult to save himself.
+  - When he learns the party's true objective is to rescue Elara, he panics and attempts
+    to flee into the woods.
+  secrets: []
+presentation:
+  personality: Defensive, practical, opportunistic, and cowardly under direct pressure.
+  motivations:
+  - Complete Elara's transfer or bargain away cult information to preserve his own
+    skin.
+  - Avoid death at all costs; recruit adversaries into the cult if possible.
+  voice_notes: 'Frantic, appeasing, and breathless under threat: "Stop, stop! Don''t
+    shoot! I mean you no harm!"'
+  appearance: Corrupt frontier constable in ill-fitting chainmail with a tarnished
+    badge, carrying a crude surrender flag.
+mechanics:
+  system: 5e-compatible
+  dossier_status: draft
+  actor_notes: 'CRITICAL DESIGN RULE: Warden Kharvek Draath has only 3 Hit Points.
+    A single hit incapacitates or kills him. Dramatic tension is placed entirely on
+    the preceding roleplay, interrogation, and chase, not on combat challenge. Kept
+    in draft status until a rendered token is produced.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

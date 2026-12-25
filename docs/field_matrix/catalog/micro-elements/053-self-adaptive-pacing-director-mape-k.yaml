@@ -1,0 +1,34 @@
+id: 53
+name: Adjust wave pressure as the encounter changes
+technicalName: Self-Adaptive Pacing Director (MAPE-K)
+tier: B
+domain: ai-swarms
+track: headless-ai
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/053-self-adaptive-pacing-director-mape-k.md
+aliases:
+- adaptive pacing
+- director
+- spawn rate
+- MAPE-K
+description: 'Auto-tunes wave pressure, hazard speed, or spawn spacing when runtime utility detects overload
+  or boredom. Pattern: Monitor-Analyze-Plan-Execute in loop.'
+howToUse: Watch the Pressure readout during the wave. Every four seconds a feedback rule adjusts spawn
+  rate using live enemy count and relay health.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Relay Siege adaptive wave pressure
+  workspacePath: src/games/relay-siege/sim.ts
+  entryPoints:
+  - stepRelaySiege
+chimera: []
+demos:
+- relay-siege

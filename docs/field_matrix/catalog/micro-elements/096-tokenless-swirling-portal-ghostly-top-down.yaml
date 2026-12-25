@@ -1,0 +1,29 @@
+id: 96
+name: Render an illusion portal and ghostly creature with no VTT token ring
+technicalName: Tokenless Swirling Portal & Ghostly Top-Down Silhouette
+tier: B
+domain: vtt-presentation
+track: foundry-pattern
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/096-tokenless-swirling-portal-ghostly-top-down-silhouette.md
+overlapsWith:
+- 75
+- 95
+overlapGuide: 'Deliberate visual opposite of #75 upright ringed tokens; pairs with #95 distraction logic.'
+description: Renders a counter-rotating multi-ring arcane portal and animated translucent top-down creature
+  silhouette directly on the battlemap layer with no circular VTT token frame, visually distinguishing
+  an illusion from real actors.
+howToUse: Draw directly on the battlemap effects layer rather than via `drawVttToken` (#75) so players
+  immediately read it as a non-token environmental illusion.
+code:
+- label: 2.0 reference (render.ts)
+  workspacePath: src/games/gilded-lock/render.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

@@ -1,0 +1,33 @@
+id: 78
+name: Open non-blocking Controls & How To Play popups on demand
+technicalName: Non-Blocking Stacked Info Popups (Controls & How To Play)
+tier: A
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/078-non-blocking-stacked-info-popups-controls-how.md
+overlapsWith:
+- 105
+- 110
+overlapGuide: 'Canonical non-blocking floating popup pattern (consolidates former #101). Reuse the same
+  non-blocking floating shell for #110 Settings popup and #105 Dev Inspector drawer.'
+description: Moves keybind/legend tables and a concise 30-second plain-English Goal/Threat/Tool guide
+  behind two vertically stacked header buttons (`Controls` and `How To Play`) opening compact non-blocking
+  floating panels that never pause the simulation or steal WASD/canvas input.
+howToUse: 'Mount floating popups via `InfoPopups.tsx` with `pointer-events` scoped only to the panel card
+  and zero pause side-effects. Consolidates former #101 so agents have one canonical non-blocking popup
+  pattern.'
+consolidatedNotes: '- Merged former #101 ("Non-Blocking Floating Info Popups") into #78 so there is one
+  canonical popup element.'
+code:
+- label: Catalog spec (078-non-blocking-stacked-info-popups-controls-how.md)
+  workspacePath: catalog/elements/078-non-blocking-stacked-info-popups-controls-how.md
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

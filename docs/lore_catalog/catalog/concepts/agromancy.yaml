@@ -1,0 +1,76 @@
+schema_version: 2
+id: concept.severed-valleys.agromancy
+record_type: concept
+title: Agromancy
+aliases: []
+status: canon
+visibility: gm-only
+summary: "The wizardry and mathematical reality-working discipline practiced by the Agromancers to split the connection between Gar-De-Shah's dimension and the physical world around The Vael."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Agromancy
+- Agromancers
+- The Shroud
+- Dimensional Separation
+tags:
+- lore-concept
+- world-rule
+canon_dependencies: []
+related_ids:
+- faction.severed-valleys.agromancers
+- concept.severed-valleys.shroud
+- event.severed-valleys.shattering
+- deity.severed-valleys.gar-de-shah
+- story.severed-valleys.elves-of-vael-solaar
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Agromancers
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+concept:
+  concept_kind: metaphysical-law
+  definition: Agromancy studies and alters relationships among consciousness, information,
+    energy, matter, perception, memory, space, manifestation, anchoring, and separation.
+  preferred_term: Agromancy
+  deprecated_terms: []
+  scope_ids:
+  - location.severed-valleys.severed-valleys
+  - faction.severed-valleys.agromancers
+  examples: []
+  exceptions: []

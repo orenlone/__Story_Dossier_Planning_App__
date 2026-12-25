@@ -1,0 +1,57 @@
+schema_version: 2
+id: npc.severed-valleys.kaelen-ashovar
+record_type: npc
+title: Scout Kaelen Ashovar
+aliases:
+- Scout Kaelen Ashovar
+status: canon
+visibility: internal
+summary: Scout Kaelen Ashovar — Mountain guide, avalanche scout, rope-runner. in Talon
+  Outpost Paddock & Trailhead.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Scout Kaelen Ashovar
+- SV_174_Kaelen_Ashovar.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-kaelen-ashovar
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-kaelen-ashovar
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Scout Kaelen Ashovar
+  lineage: Half-Elf Man (he/him), highland scout
+  occupation: Mountain guide, avalanche scout, rope-runner.
+  location: Talon Outpost Paddock & Trailhead
+  ancestry_or_species: Half-Elf
+  pronouns: he/him
+appearance:
+  visual_description: Mountain guide, avalanche scout, rope-runner. (Half-Elf Man
+    (he/him), highland scout). Depicted in token SV_174_Kaelen_Ashovar.png.
+personality:
+  traits: Weathered mountain scout (nephew of Elandir), agile, dry cynical humor about
+    clumsy lowlanders slipping on scree.
+background:
+  history: Hired by the regional council to survey high goat-trails and report when
+    rockslides or Shroud fog block the trade arteries.
+voice:
+  model_id: c85fb11f91f84312a4bd16756f298ae2
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

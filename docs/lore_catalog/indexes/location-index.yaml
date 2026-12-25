@@ -1,0 +1,1088 @@
+schema_version: 2
+last_updated: '2026-12-02'
+locations:
+- id: location.severed-valleys.abandoned-toll-house
+  path: catalog/locations/abandoned-toll-house.yaml
+  title: Abandoned Toll House
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Abandoned Toll House
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - point-of-interest
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Ruined pre-Shattering stone toll station perched above the chasm.
+- id: location.severed-valleys.abyssal-peak
+  path: catalog/locations/abyssal-peak.yaml
+  title: The Abyssal Peak
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Abyssal Peak
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - point-of-interest
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Snow-capped summit piercing the alpine cloud layer above the cathedral.
+- id: location.severed-valleys.ashen-wastes
+  path: catalog/locations/ashen-wastes.yaml
+  title: The Ashen Wastes
+  aliases:
+  - Area 8
+  - Sunken Glass Wastes
+  status: canon
+  location_kind: area
+  parent_location_id: location.severed-valleys.unassigned
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.unassigned
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - ruined city
+  - ash
+  - undead
+  tags:
+  - region
+  - ruins
+  - area
+  summary: The charred remains of a once-great city where falling ash, undead, vampires,
+    and rival ghosts fill ruined streets and cathedrals.
+- id: location.severed-valleys.blackwood-basin
+  path: catalog/locations/blackwood-basin.yaml
+  title: Blackwood Basin
+  aliases: []
+  status: canon
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.oakhaven
+  - location.severed-valleys.thornes-folly
+  - location.severed-valleys.the-ironwood-watch
+  - location.severed-valleys.shrouded-road-mire
+  - location.severed-valleys.old-ada-rell-estate
+  - location.severed-valleys.spore-scarred-logging-camp
+  - location.severed-valleys.limber-flumes
+  - location.severed-valleys.fallow-family-farmstead
+  - location.severed-valleys.reed-family-cattle-grounds
+  - location.severed-valleys.millers-watermill
+  - location.severed-valleys.blackwood-forest
+  - location.severed-valleys.mud-markets
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - dead pines
+  - logging
+  - fog
+  tags:
+  - region
+  - gothic-horror
+  summary: A rain-soaked valley of black pines, slate ridges, logging roads, settlements,
+    old obligations, and layered ruins at the edge of the protective Shroud.
+- id: location.severed-valleys.blackwood-forest
+  path: catalog/locations/blackwood-forest.yaml
+  title: Blackwood Forest
+  aliases: []
+  status: canon
+  location_kind: location
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Blackwood Forest
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - blackwood-basin
+  summary: A vast, rain-soaked black-pine forest spanning hundreds of miles across
+    the realm and enveloping Lower Blackwood Basin.
+- id: location.severed-valleys.chasm-of-the-silver-stag
+  path: catalog/locations/chasm-of-the-silver-stag.yaml
+  title: Chasm of the Silver Stag
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Chasm of the Silver Stag
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - point-of-interest
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Yawning gorge with a shattered bridge crossed by floating soulfire stepping
+    stones.
+- id: location.severed-valleys.dead-mans-curve
+  path: catalog/locations/dead-mans-curve.yaml
+  title: Dead Man's Curve
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Dead Man's Curve
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - point-of-interest
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Treacherous hairpin mountain pass cut through sheer slate spires.
+- id: location.severed-valleys.drowned-coast
+  path: catalog/locations/drowned-coast.yaml
+  title: The Drowned Coast
+  aliases:
+  - Area 4
+  - Cliffharbor and the Drowned Maritime Reach
+  status: canon
+  location_kind: area
+  parent_location_id: location.severed-valleys.unassigned
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.unassigned
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - black sea
+  - lighthouses
+  - coastal horror
+  tags:
+  - region
+  - coast
+  - area
+  summary: A jagged coast above a black sea, marked by decaying lighthouse towns,
+    deep-sea threats, and creeping madness.
+- id: location.severed-valleys.drowned-march
+  path: catalog/locations/drowned-march.yaml
+  title: The Drowned March
+  aliases:
+  - Drowned March
+  status: canon
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Drowned March
+  - Drowned March
+  - wetland corridor
+  - raised causeway
+  - marsh
+  tags:
+  - region
+  - wetland
+  - the-vael
+  summary: A broad, distant basin-side wetland corridor on The Vael traversed by sinking
+    raised causeways and marsh communities, completely distinct from The Drowned Coast
+    and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector.
+- id: location.severed-valleys.eagles-nest
+  path: catalog/locations/eagles-nest.yaml
+  title: Eagle's Nest
+  aliases:
+  - The Eagle's Nest
+  - City of Eagle's Nest
+  status: canon
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.talon-outpost
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.talon-outpost
+  keywords:
+  - Eagle's Nest
+  - Alpine
+  - Needlewash Gorge
+  - Talon Outpost
+  tags:
+  - settlement
+  - alpine
+  summary: A high-fantasy trading hub in the massive Alpine mountain range (Sector
+    1) rebuilt on ancient elven terraces along a continuous mountainside with multiple
+    approaches and a major north-south through-road, overlooking a ravine that leads
+    to Needlewash Gorge. It governs frontier outposts such as Talon Outpost, features
+    the Eagle's Nest Inn, and its Town Mayor is secretly a Syndicate spy.
+- id: location.severed-valleys.elen-solaar
+  path: catalog/locations/elen-solaar.yaml
+  title: Elen-Solaar
+  aliases:
+  - The Sunken Halls of the Star-Weavers
+  - Ruins of Elen-Solaar
+  status: canon
+  location_kind: location
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.veys-dungeon
+  - location.severed-valleys.talon-outpost
+  keywords:
+  - Elen-Solaar
+  - Sunken Halls of the Star-Weavers
+  - elven ruins
+  tags:
+  - location
+  - alpine
+  - elven-ruins
+  summary: Ancient sunken elven ruins ('The Sunken Halls of the Star-Weavers') lying
+    in the deep, mist-shrouded valley floor below the cliffs of Vey's Fortress.
+- id: location.severed-valleys.fallow-family-farmstead
+  path: catalog/locations/fallow-family-farmstead.yaml
+  title: Fallow Family Farmstead
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Fallow Family Farmstead
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - point-of-interest
+  - blackwood-basin
+  summary: Expansive tilled agricultural acreage southwest of Oakhaven.
+- id: location.severed-valleys.false-cathedral
+  path: catalog/locations/false-cathedral.yaml
+  title: The False Cathedral
+  aliases:
+  - The Sanguine Reliquary
+  - The Blood Temple
+  - Blood Temple
+  status: canon
+  location_kind: dungeon
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids:
+  - location.severed-valleys.sanguine-reliquary-cathedral
+  - location.severed-valleys.sanguine-reliquary-portal-sanctum
+  - location.severed-valleys.sanguine-reliquary-torture-chamber
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The False Cathedral
+  - The Sanguine Reliquary
+  - Reliquary Road
+  - Northern Alpine Heights
+  - temple
+  - abyssal portal
+  - cult altar
+  tags:
+  - location
+  - dungeon
+  - reliquary
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Monumental pre-Shattering Agromantic temple vault carved directly into
+    the cavernous mountain face at the summit of Reliquary Road, containing an abyssal
+    portal, power structures, and cult altars.
+- id: location.severed-valleys.ghost-woods
+  path: catalog/locations/ghost-woods.yaml
+  title: The Ghost Woods
+  aliases: []
+  status: canon
+  location_kind: location
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Ghost Woods
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Petrified grove of white pines haunted by soulfire wisps and smoke plumes.
+- id: location.severed-valleys.harrowed-verge
+  path: catalog/locations/harrowed-verge.yaml
+  title: The Harrowed Verge
+  aliases:
+  - Harrowed Verge
+  status: canon
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.veys-dungeon
+  - location.severed-valleys.vael-solaar
+  keywords:
+  - Harrowed Verge
+  - undead
+  - Vael-Solaar
+  tags:
+  - region
+  - undead
+  - gothic-horror
+  summary: An undead-blighted region located directly south of Vey's Fortress beyond
+    the southern mountain pass and curtain wall, situated near the ancient ruins of
+    Vael-Solaar.
+- id: location.severed-valleys.ironwood-canopy-outpost
+  path: catalog/locations/ironwood-canopy-outpost.yaml
+  title: Ironwood Canopy Outpost
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Ironwood Canopy Outpost
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - point-of-interest
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Treetop scout platforms guarding the lower tree line approach.
+- id: location.severed-valleys.limber-flumes
+  path: catalog/locations/limber-flumes.yaml
+  title: Limber Flumes
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Limber Flumes
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - point-of-interest
+  - blackwood-basin
+  summary: Engineered wooden flumes transporting felled timber downriver.
+- id: location.severed-valleys.millers-watermill
+  path: catalog/locations/millers-watermill.yaml
+  title: Miller's Watermill
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Miller's Watermill
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - point-of-interest
+  - blackwood-basin
+  summary: Industrial stone watermill and millrace powering grain milling on the river.
+- id: location.severed-valleys.mud-markets
+  path: catalog/locations/mud-markets.yaml
+  title: The Mud-Markets
+  aliases:
+  - Mud-market Trading Tents
+  - Oakhaven Mud-Market
+  - Mud-Market
+  status: canon
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Mud-Markets
+  - Mud-market Trading Tents
+  - Lower Blackwood Basin
+  - market
+  - trade
+  tags:
+  - location
+  - settlement
+  - market
+  - blackwood-basin
+  summary: Oakhaven's open riverside pavilion and tent bazaar where trappers, farmers,
+    and traveling merchants trade quickly in the mud.
+- id: location.severed-valleys.needlewash-gorge
+  path: catalog/locations/needlewash-gorge.yaml
+  title: Needlewash Gorge
+  aliases:
+  - The Needlewash
+  status: canon
+  location_kind: area
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.eagles-nest
+  - location.severed-valleys.talon-outpost
+  keywords:
+  - Needlewash Gorge
+  - Eagle's Nest
+  - Alpine
+  tags:
+  - area
+  - alpine
+  summary: A deep, wind-scoured chasm in the massive Alpine mountain range below Eagle's
+    Nest, spanned by the High Alpine road leading toward Talon Outpost and Vey's Fortress.
+- id: location.severed-valleys.oakhaven
+  path: catalog/locations/oakhaven.yaml
+  title: Oakhaven
+  aliases:
+  - Oakhaven Village
+  status: canon
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids:
+  - location.severed-valleys.parish-of-the-dawn
+  - location.severed-valleys.the-leaky-flagon
+  contained_location_ids:
+  - location.severed-valleys.parish-of-the-dawn
+  - location.severed-valleys.the-leaky-flagon
+  connected_location_ids: []
+  keywords:
+  - logging town
+  - border village
+  tags:
+  - settlement
+  summary: Blackwood Basin's practical settlement hub, where roads, refuge, wards,
+    information, timber traffic, and trained Shroud transport are maintained.
+- id: location.severed-valleys.old-ada-rell-estate
+  path: catalog/locations/old-ada-rell-estate.yaml
+  title: Old Ada-Rell Estate
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Old Ada-Rell Estate
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - point-of-interest
+  - blackwood-basin
+  summary: Ruined stone estate and manor of the fallen Ada-Rell family in the northeastern
+    woods.
+- id: location.severed-valleys.parish-of-the-dawn
+  path: catalog/locations/parish-of-the-dawn.yaml
+  title: Parish of the Dawn
+  aliases: []
+  status: draft
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.oakhaven
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.oakhaven
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - temple
+  - clinic
+  - wards
+  tags:
+  - temple
+  summary: A warded stone temple and clinic in Oakhaven where the Shroud does not
+    cross the threshold.
+- id: location.severed-valleys.reed-family-cattle-grounds
+  path: catalog/locations/reed-family-cattle-grounds.yaml
+  title: Reed Family Cattle Grounds
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Reed Family Cattle Grounds
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - point-of-interest
+  - blackwood-basin
+  summary: Pasture, barn, and cattle grazing lands maintained by the Reed family.
+- id: location.severed-valleys.reliquary-grounds
+  path: catalog/locations/reliquary-grounds.yaml
+  title: The Reliquary Grounds
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Reliquary Grounds
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - point-of-interest
+  - reliquary-road
+  - northern-alpine-heights
+  summary: High windswept alpine plateau fronting the mountain temple.
+- id: location.severed-valleys.reliquary-road
+  path: catalog/locations/reliquary-road.yaml
+  title: Reliquary Road
+  aliases: []
+  status: canon
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.dead-mans-curve
+  - location.severed-valleys.ironwood-canopy-outpost
+  - location.severed-valleys.shrouded-switchbacks
+  - location.severed-valleys.abandoned-toll-house
+  - location.severed-valleys.chasm-of-the-silver-stag
+  - location.severed-valleys.reliquary-grounds
+  - location.severed-valleys.ghost-woods
+  - location.severed-valleys.false-cathedral
+  - location.severed-valleys.sealed-outbuilding
+  - location.severed-valleys.abyssal-peak
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - region
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Steep mountain ascent through the Northern Alpine Heights leading to the
+    False Cathedral.
+- id: location.severed-valleys.sanguine-reliquary-cathedral
+  path: catalog/locations/sanguine-reliquary-cathedral.yaml
+  title: Sanguine Reliquary Cathedral
+  aliases:
+  - The Cathedral
+  status: draft
+  location_kind: room
+  parent_location_id: location.severed-valleys.false-cathedral
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.false-cathedral
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - cathedral
+  - altar
+  tags:
+  - dungeon-room
+  summary: The Reliquary's vast, hollow cathedral centered on a blood-darkened stone
+    altar.
+- id: location.severed-valleys.sanguine-reliquary-portal-sanctum
+  path: catalog/locations/sanguine-reliquary-portal-sanctum.yaml
+  title: Sanguine Reliquary Portal Sanctum
+  aliases:
+  - The Sanctum
+  - Portal Sanctum
+  status: draft
+  location_kind: room
+  parent_location_id: location.severed-valleys.false-cathedral
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.false-cathedral
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - portal
+  - hidden room
+  tags:
+  - dungeon-room
+  summary: A hidden room behind the altar where the boundary to dark places is thin
+    and portals can be anchored.
+- id: location.severed-valleys.sanguine-reliquary-torture-chamber
+  path: catalog/locations/sanguine-reliquary-torture-chamber.yaml
+  title: Sanguine Reliquary Torture Chamber
+  aliases:
+  - The Torture Chamber
+  status: draft
+  location_kind: room
+  parent_location_id: location.severed-valleys.false-cathedral
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.false-cathedral
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - trapped souls
+  tags:
+  - dungeon-room
+  summary: A sealed exterior chamber built to trap the souls of those broken within
+    it.
+- id: location.severed-valleys.sealed-outbuilding
+  path: catalog/locations/sealed-outbuilding.yaml
+  title: Sealed Outbuilding
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Sealed Outbuilding
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - point-of-interest
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Frost-encrusted stone bunker and subterranean relic vault beside the cathedral.
+- id: location.severed-valleys.severed-valleys
+  path: catalog/locations/severed-valleys.yaml
+  title: The Severed Valleys
+  aliases:
+  - Severed Valleys
+  status: draft
+  location_kind: world
+  parent_location_id: null
+  area_ids: []
+  ancestor_location_ids: []
+  child_location_ids:
+  - location.severed-valleys.the-vael
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.eagles-nest
+  - location.severed-valleys.elen-solaar
+  - location.severed-valleys.harrowed-verge
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.reliquary-road
+  - location.severed-valleys.unassigned
+  - location.severed-valleys.vael-solaar
+  - location.severed-valleys.veys-dungeon
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - isolated valleys
+  - Shattering
+  - Shroud
+  tags:
+  - world
+  summary: The world of isolated pockets produced by the Shattering, divided by the
+    Shroud rather than by ordinary geographic distance.
+- id: location.severed-valleys.shrouded-road-mire
+  path: catalog/locations/shrouded-road-mire.yaml
+  title: Shrouded Road Mire
+  aliases: []
+  status: canon
+  location_kind: location
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Shrouded Road Mire
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - blackwood-basin
+  summary: Wetland crossing where the north road traverses the outer mist margins.
+- id: location.severed-valleys.shrouded-switchbacks
+  path: catalog/locations/shrouded-switchbacks.yaml
+  title: The Shrouded Switchbacks
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.reliquary-road
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.reliquary-road
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Shrouded Switchbacks
+  - Reliquary Road
+  - Northern Alpine Heights
+  tags:
+  - location
+  - point-of-interest
+  - reliquary-road
+  - northern-alpine-heights
+  summary: Winding switchback road climbing the vertical slate cliff faces.
+- id: location.severed-valleys.spore-scarred-logging-camp
+  path: catalog/locations/spore-scarred-logging-camp.yaml
+  title: Spore-Scarred Logging Camp
+  aliases: []
+  status: canon
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - Spore-Scarred Logging Camp
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - settlement
+  - blackwood-basin
+  summary: Timber felling camp plagued by purple spore-blooms along the river.
+- id: location.severed-valleys.talon-outpost
+  path: catalog/locations/talon-outpost.yaml
+  title: Talon Outpost
+  aliases:
+  - Eagle's Nest Outpost
+  - Vael Outpost
+  - The Outpost
+  status: canon
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.eagles-nest
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.eagles-nest
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.eagles-nest
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.veys-dungeon
+  - location.severed-valleys.elen-solaar
+  keywords:
+  - Talon Outpost
+  - Eagle's Nest Outpost
+  - Vael Outpost
+  - The Wayfarer's Rest
+  tags:
+  - settlement
+  - alpine
+  - veys-dungeon
+  summary: A fortified frontier outpost governed by Eagle's Nest on the High Alpine
+    road near Vey's Fortress, comprising a guardhouse, the Wayfarer's Rest inn and
+    tavern, a smithy, and merchant stalls.
+- id: location.severed-valleys.the-ironwood-watch
+  path: catalog/locations/the-ironwood-watch.yaml
+  title: The Ironwood Watch
+  aliases: []
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Ironwood Watch
+  - Lower Blackwood Basin
+  tags:
+  - location
+  - point-of-interest
+  - blackwood-basin
+  summary: Northern perimeter watchpost and road through the ancient ironwood pines.
+- id: location.severed-valleys.the-leaky-flagon
+  path: catalog/locations/the-leaky-flagon.yaml
+  title: The Blackwood Tap
+  aliases:
+  - The Leaky Flagon
+  status: canon
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.oakhaven
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.oakhaven
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - tavern
+  - inn
+  - stables
+  tags:
+  - tavern
+  summary: Oakhaven's warm frontier inn, public information exchange, refuge, and
+    fortified blind-draft stable.
+- id: location.severed-valleys.the-vael
+  path: catalog/locations/the-vael.yaml
+  title: The Vael
+  aliases:
+  - Continent of The Vael
+  - Vael
+  status: canon
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.blackwood-basin
+  - location.severed-valleys.eagles-nest
+  - location.severed-valleys.talon-outpost
+  - location.severed-valleys.veys-dungeon
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.elen-solaar
+  - location.severed-valleys.vael-solaar
+  - location.severed-valleys.harrowed-verge
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - The Vael
+  - Vael
+  - Continent
+  - Sun-Light
+  - Dawn-Light
+  - Severed Valleys
+  tags:
+  - continent
+  - macro-geography
+  summary: The ancient unbroken continent of the realm, known in high elven lore as
+    The Vael (meaning Sun / Dawn-Light, contrasted with Elen meaning Star), now fractured
+    into isolated sectors by the Shroud phenomenon.
+- id: location.severed-valleys.thornes-folly
+  path: catalog/locations/thornes-folly.yaml
+  title: Thorne's Folly
+  aliases:
+  - Elias Thorne's Farm
+  status: draft
+  location_kind: point-of-interest
+  parent_location_id: location.severed-valleys.blackwood-basin
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  - location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - farm
+  - lodge
+  - relic cellar
+  tags:
+  - farm
+  summary: Elias Thorne's remote farm, lodge, barn, and relic cellar in the rural
+    outskirts.
+- id: location.severed-valleys.unassigned
+  path: catalog/locations/unassigned.yaml
+  title: Unassigned Setting Content
+  aliases:
+  - Holding Area
+  - Unassigned Lore
+  status: draft
+  location_kind: region
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids:
+  - location.severed-valleys.ashen-wastes
+  - location.severed-valleys.drowned-coast
+  contained_location_ids: []
+  connected_location_ids: []
+  keywords:
+  - holding
+  - unassigned
+  - unplaced lore
+  tags:
+  - region
+  - holding
+  summary: Formal holding region for Severed Valleys lore, factions, creatures, and
+    characters awaiting specific regional assignment.
+- id: location.severed-valleys.vael-solaar
+  path: catalog/locations/vael-solaar.yaml
+  title: Vael-Solaar
+  aliases:
+  - Ruins of Vael-Solaar
+  status: canon
+  location_kind: location
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.harrowed-verge
+  keywords:
+  - Vael-Solaar
+  - Harrowed Verge
+  - elven ruins
+  tags:
+  - location
+  - elven-ruins
+  summary: Ancient elven ruins located near the undead-blighted Harrowed Verge south
+    of the Alpine pass. Vael-Solaar is the name of the ancient ruins themselves, not
+    a plateau.
+- id: location.severed-valleys.veys-dungeon
+  path: catalog/locations/veys-dungeon.yaml
+  title: Vey's Dungeon
+  aliases:
+  - Vey's Fortress
+  - Bastion of the Whispering Crags
+  status: canon
+  location_kind: dungeon
+  parent_location_id: location.severed-valleys.severed-valleys
+  area_ids: []
+  ancestor_location_ids:
+  - location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.talon-outpost
+  - location.severed-valleys.elen-solaar
+  - location.severed-valleys.harrowed-verge
+  keywords:
+  - Vey's Dungeon
+  - Vey's Fortress
+  - Talon Outpost
+  - Elen-Solaar
+  - Harrowed Verge
+  tags:
+  - veys-dungeon
+  - alpine
+  summary: A fortified mountain complex in the Alpine range near Talon Outpost. Magister
+    Aurel Vey allowed one former friend to run a business upstairs (1A-v3, 1B-v1),
+    but over the years the friend became corrupt and hired local thieves and mercenaries
+    while a few operatives of the Syndicate infiltrated the complex from the rear
+    cliff pass (1D-v1).

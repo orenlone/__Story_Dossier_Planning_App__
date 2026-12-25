@@ -1,0 +1,122 @@
+schema_version: 2
+id: npc.severed-valleys.brann-tal
+record_type: npc
+title: Brann Tal
+aliases: []
+status: canon
+visibility: gm-only
+summary: Brann studies sound, interval, and vibration as practical tools for detecting Shroud and Reliquary activity.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Brann Tal
+- resonance scholar
+- Bronze Dragonborn
+- Blackwood Basin Volume 1
+- SV_091_Brann_Tal.png
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-brann-tal
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 23: The Song of the Shells > NPCs and Factions > Brann Tal'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 47: The Lyra Resonance > NPCs and Factions > Brann Tal'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 51: The Drowned Coast Echo > NPCs and Factions > Brann Tal'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 62: The Calculus of Love > NPCs and Factions > Brann Tal'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 76: Lyra’s Ghost > NPCs and Factions > Brann Tal'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled to the rendered Agro 5e token on 2026-09-09.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Bronze Dragonborn
+  species_id: null
+  occupation: resonance scholar
+  narrative_roles:
+  - adventure NPC
+  - resonance scholar
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A bronze-scaled Dragonborn man with swept horns, teal-and-gold scholar's robes, calipers, tuning tools, scrolls, and resonance crystals.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.department-of-forbidden-archaeology
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Brann studies sound, interval, and vibration as practical tools for detecting Shroud and Reliquary activity.
+knowledge:
+  public_facts:
+  - His public tuning tables help miners, millers, and warders distinguish dangerous resonance.
+  gm_only_facts:
+  - 'Brann studies sound, interval, and vibration as practical tools for detecting Shroud and Reliquary activity. Resonant Burst: cone of force, 3d8 damage and objects ring to reveal hidden cavities.'
+  secrets:
+  - A recurring chord in the Basin is structured like a spoken name, and Brann refuses to play it complete.
+presentation:
+  personality: Enthusiastic, collaborative, and prone to hearing patterns before proving them.
+  motivations:
+  - Fulfill the obligations of resonance scholar without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Musical analogies followed by demonstrations on whatever object is nearby.
+  appearance: A bronze-scaled Dragonborn man with swept horns, teal-and-gold scholar's robes, calipers, tuning tools, scrolls, and resonance crystals.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Bronze Dragonborn. Class/archetype: Artificer (Artillerist). CR 4; AC 17; HP 66; speed 30 ft.; PB +2. STR 10, DEX 14, CON 16, INT 18, WIS 13, CHA 11. Saves: Con +5, Int +6. Skills: Arcana +6, Investigation +6, Perception +3; two tool expertises. Traits: Infusions; Flash of Genius (3/day); Field Device. Actions: Repeating crossbow +4 (1d8+2); device discharge +6 (2d8 force); repair 2d8+4. Signature feature: Resonant Burst: cone of force, 3d8 damage and objects ring to reveal hidden cavities. Languages: Common, Draconic. Token source: SV_091_Brann_Tal.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

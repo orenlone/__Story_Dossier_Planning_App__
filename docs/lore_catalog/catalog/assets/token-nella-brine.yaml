@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-nella-brine
+record_type: asset
+title: Token — Tavi Sorel
+aliases:
+- SV_133_Tavi_Sorel.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Tavi Sorel (Blackwood Basin — unrendered NPC). Visual evidence: Lightfoot Halfling traveler with copper-brown skin, black curls, road-worn cloak, walking staff, small pack, and a keepsake representing a surrendered memory.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Tavi Sorel
+- SV_133_Tavi_Sorel.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.nella-brine
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_133_Tavi_Sorel.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_133_Tavi_Sorel.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_133_Tavi_Sorel.png
+  media_type: image/png
+  sha256: 88b5cdf1a1f626b288bbb4a486f2b0cddc57665d7c480bbd7f2883366e77bffd
+  byte_size: 5127626
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.nella-brine
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

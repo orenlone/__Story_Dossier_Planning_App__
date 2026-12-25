@@ -1,0 +1,32 @@
+id: 73
+name: Keep a second window on the same scene state
+technicalName: BroadcastChannel Cross-Window Local Sync
+tier: B
+domain: audio-input
+track: client-av-hud
+coverage: Conditional
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/073-broadcastchannel-cross-window-local-sync.md
+aliases:
+- BroadcastChannel
+- pop-out sync
+- spectator window
+description: 'Streams 60 Hz state between the main Foundry board and a pop-out 2.5D viewport or cockpit
+  HUD locally. Pattern: Zero-server sync to v14 pop-outs.'
+howToUse: Open Pop out view. The page tries BroadcastChannel first, then draws to the child via the opener
+  if the channel cannot handshake.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (073-broadcastchannel-cross-window-local-sync.md)
+  workspacePath: catalog/elements/073-broadcastchannel-cross-window-local-sync.md
+  entryPoints: []
+chimera: []
+demos:
+- hollow-gate

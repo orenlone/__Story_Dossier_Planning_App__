@@ -1,0 +1,31 @@
+id: 98
+name: Mask player footsteps under rolling ambient thunder after a strike
+technicalName: Ambient Thunder Footstep Masking Window
+tier: B
+domain: powerups
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/098-ambient-thunder-footstep-masking-window.md
+overlapsWith:
+- 47
+- 92
+- 97
+overlapGuide: 'Shares noise-suppression hook with #92 Silent Step, but triggered as a room-wide acoustic
+  cover side-effect of #97 lightning.'
+description: Secondary timed aura (`thunderTimer = 10.0s`) triggered by a lightning strike that suppresses
+  all player footstep sound budgets to `0` (`Masked by thunder · 0 cost`) while rendering subtle expanding
+  acoustic thunder ripples.
+howToUse: 'Pair with #97 or environmental storm events; check `thunderTimer > 0` alongside `silentStepTimer`
+  in footstep acoustics.'
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

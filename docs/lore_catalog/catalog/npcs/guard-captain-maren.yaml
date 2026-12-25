@@ -1,0 +1,122 @@
+schema_version: 2
+id: npc.severed-valleys.guard-captain-maren
+record_type: npc
+title: Guard Captain Maren
+aliases:
+- Maren
+status: canon
+visibility: gm-only
+summary: Maren commands Oakhaven's full-time gate and street watch while Orsa coordinates
+  the citizen militia.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Guard Captain Maren
+- Maren
+- town-watch captain
+- Oakhaven watch captain
+- Tiefling
+- Blackwood Basin Volume 1
+- SV_044_Maren_Guard_Captain.png
+tags:
+- npc
+- group-oakhaven-governance-and-parish
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-guard-captain-maren
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Guard Captain Maren
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Tiefling
+  species_id: null
+  occupation: Oakhaven watch captain
+  narrative_roles:
+  - town-watch captain
+  - Oakhaven watch captain
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A light-skinned tiefling woman with large curled horns, red hair, polished silver
+    armor, blue cloak, and a long spear.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.oakhaven-militia
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Maren commands Oakhaven's full-time gate and street watch while
+    Orsa coordinates the citizen militia.
+knowledge:
+  public_facts:
+  - She keeps arrest logs open to the Council and requires two witnesses for magical-crime
+    seizures.
+  gm_only_facts:
+  - 'Maren commands Oakhaven''s full-time gate and street watch while Orsa coordinates
+    the citizen militia. Gatekeeper''s Reach: spear attack stops movement and may
+    redirect the target 5 feet.'
+  secrets:
+  - She once served the Crimson Synod and knows how Veyra Kain builds a legal pretext.
+presentation:
+  personality: Disciplined, diplomatic, and visibly intolerant of lineage-based suspicion.
+  motivations:
+  - Fulfill the obligations of Oakhaven watch captain without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Formal in public; clipped and candid with trusted colleagues.
+  appearance: A light-skinned tiefling woman with large curled horns, red hair, polished
+    silver armor, blue cloak, and a long spear.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Tiefling. Class/archetype: Fighter (Cavalier). CR 7; AC 19;
+    HP 127; speed 30 ft.; PB +3. STR 19, DEX 14, CON 18, INT 12, WIS 15, CHA 15. Saves:
+    Str +7, Con +7, Wis +5. Skills: Athletics +7, Intimidation +5, Perception +5.
+    Traits: Second Wind; Action Surge; Indomitable; Commanding Presence. Actions:
+    Multiattack (3); martial weapon +7 (1d10+4 plus 1d6); heavy crossbow +5 (1d10+2).
+    Signature feature: Gatekeeper''s Reach: spear attack stops movement and may redirect
+    the target 5 feet. Languages: Common, Infernal. Token source: SV_044_Maren_Guard_Captain.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

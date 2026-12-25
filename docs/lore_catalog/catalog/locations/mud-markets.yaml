@@ -1,0 +1,92 @@
+schema_version: 2
+id: location.severed-valleys.mud-markets
+record_type: location
+title: The Mud-Markets
+aliases:
+- Mud-market Trading Tents
+- Oakhaven Mud-Market
+- Mud-Market
+status: canon
+visibility: gm-only
+summary: Oakhaven's open riverside pavilion and tent bazaar where trappers, farmers,
+  and traveling merchants trade quickly in the mud.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- The Mud-Markets
+- Mud-market Trading Tents
+- Lower Blackwood Basin
+- market
+- trade
+tags:
+- location
+- settlement
+- market
+- blackwood-basin
+canon_dependencies:
+- location.severed-valleys.blackwood-basin
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Mud-Markets
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Regional Map of Lower Blackwood Basin and Severed Valleys source manuscripts
+  created_or_acquired: '2026-10-11'
+  ownership_or_license: operator-owned
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 catalog record.
+  - Merged duplicate mud-market-trading-tents map record into mud-markets.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+geography:
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.blackwood-basin
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids: []
+  biomes:
+  - name: rain-soaked black-pine forest
+    role: primary
+    notes: ''
+  access_notes: Connected by lower basin logging roads and trails.
+  spatial_notes: ''
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: Riverside pavilion and tent bazaar for traders, trappers, and farmers.
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

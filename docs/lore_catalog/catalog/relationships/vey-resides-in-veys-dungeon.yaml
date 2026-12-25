@@ -1,0 +1,60 @@
+schema_version: 2
+id: relationship.severed-valleys.vey-resides-in-veys-dungeon
+record_type: relationship
+title: "Vey resides in Vey's Dungeon"
+aliases: []
+status: canon
+visibility: gm-only
+summary: "Magister Aurel Vey lives in Vey's Fortress and is found maintaining protective wards in his deeper botanical sanctum (1C-v1 Room C05)."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- "Vey resides in Vey's Dungeon"
+tags:
+- veys-dungeon
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1c-v1.yaml
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: map_data.synopsis and notes
+  evidence_kind: direct
+  notes: Reconciled with operator ruling decoupling Idea Group map 1H-v1.
+claims: []
+relationship_type: resides-in
+subject_ids:
+- npc.severed-valleys.aurel-vey
+object_ids:
+- location.severed-valleys.veys-dungeon
+reciprocal: false
+reciprocal_type: null
+start_event_id: null
+end_event_id: null
+point_of_view_id: null
+epistemic_status: objective
+details: "Magister Vey remains secluded in the deeper botanical sanctum (1C-v1 Room C05) while his corrupt former friend and hired mercenaries occupy the upper chambers (1A-v3, 1B-v1); the party probably does not meet Vey unless they descend into the deeper levels to look for him."
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1c-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator-approved Vey's Fortress lore rulings and map records
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Removed legacy reference to decoupled Idea Group map 1H-v1 per operator ruling (2026-11-10).
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''

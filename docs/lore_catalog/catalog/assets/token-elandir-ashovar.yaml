@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-elandir-ashovar
+record_type: asset
+title: Token — Ash Beneath Ruins
+aliases:
+- SV_102_Elandir_Ashovar.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Ash Beneath Ruins (Blackwood Basin — unrendered NPC). Visual evidence: Ash-and-smoke snow-leopard Tabaxi with notched ear rings, amber eyes, scrap armor, grappling hooks, chalk, and salvage prybars.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Ash Beneath Ruins
+- SV_102_Elandir_Ashovar.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.elandir-ashovar
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_102_Elandir_Ashovar.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_102_Elandir_Ashovar.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_102_Elandir_Ashovar.png
+  media_type: image/png
+  sha256: 42eda7f56109f1b9b65117fc249f67d9d9553e2dd24774d6ecd9a510579cda15
+  byte_size: 5439529
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.elandir-ashovar
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

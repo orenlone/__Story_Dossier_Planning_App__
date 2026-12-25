@@ -1,0 +1,83 @@
+schema_version: 2
+id: creature.severed-valleys.hunting-snarf-berserker
+record_type: creature
+title: Hunting Snarf Berserker
+aliases: []
+status: draft
+visibility: gm-only
+summary: Muscular, savage snarf warrior wielding bone clubs and fighting with feral
+  ferocity.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Hunting Snarf Berserker
+- death-energy construct
+tags:
+- creature
+- snarf
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-hunting-snarf-berserker
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Hunting Snarf Berserker
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  creature_kind: species
+  parent_creature_id: creature.severed-valleys.snarf
+  classification: monstrosity
+  sapience_notes: Not established by the current sources.
+  distinguishing_features:
+  - Braided war crest
+  - Bone war trophies
+  - Intimidating tusks
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - forest
+  - swamp
+  diet: Roasted game and forest roots.
+  behavior: Enters a blood rage upon taking damage, ignoring pain to overwhelm foes.
+  society: Solitary
+  corruption_notes: Warped by necrotic fog.
+  harvested_material_item_ids: []
+mechanics:
+  system: dnd5e
+  dossier_status: complete
+  stat_block_references:
+  - 5e Core SRD
+  tactical_roles:
+  - striker
+  abilities:
+  - Darkvision 60ft
+  weaknesses:
+  - Radiant damage

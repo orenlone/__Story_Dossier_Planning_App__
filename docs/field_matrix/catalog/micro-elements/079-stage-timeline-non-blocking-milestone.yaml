@@ -1,0 +1,31 @@
+id: 79
+name: Track heist stages and fire non-blocking milestone toasts
+technicalName: Stage Timeline & Non-Blocking Milestone Progression
+tier: A
+domain: game-flow
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/079-stage-timeline-non-blocking-milestone-progression.md
+overlapsWith:
+- 23
+- 80
+- 102
+overlapGuide: 'Drives in-run stage transitions. Pair with #80 for cross-level definitions, #102 for visual
+  toast cards, and #23 for end-of-run persistence.'
+description: 'Headless pacing state machine (`src/core/timeline.ts`: `Archive → Vault → Extract → Summary`)
+  tracking live heist stages and dispatching 3-second upper-right event Toast Cards without freezing the
+  simulation loop.'
+howToUse: Define stage transitions in pure `sim.ts` using `StageTimeline`, emitting `milestone` events
+  for the Slow Persistent Track and transient UI toast notices.
+code:
+- label: 2.0 reference (timeline.ts)
+  workspacePath: src/core/timeline.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

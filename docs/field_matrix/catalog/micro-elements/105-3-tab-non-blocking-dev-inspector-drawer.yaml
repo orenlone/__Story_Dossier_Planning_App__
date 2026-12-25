@@ -1,0 +1,32 @@
+id: 105
+name: Inspect Live Sim, Foundry Bus, and Event Journal without pausing play
+technicalName: 3-Tab Non-Blocking Dev Inspector Drawer
+tier: B
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/105-3-tab-non-blocking-dev-inspector-drawer.md
+overlapsWith:
+- 78
+- 84
+- 87
+- 104
+overlapGuide: 'Developer diagnostics drawer consuming #84 sightlines and #87 stealth telemetry, housed
+  under #104 temporary prototype isolation.'
+description: Floating developer drawer (`InspectorDrawer.tsx`) split into Live Sim (scene dimensions,
+  active area, stealth posture, floor surface, last noise, guard states, sight check), Foundry Bus (peer
+  role, latency/test milestone emitter), and Event Journal without pausing gameplay.
+howToUse: Toggle from `#temp-throwaway-box` during development; reads `game.inspect(state)` and `MockFoundryBus`
+  snapshots.
+code:
+- label: Catalog spec (105-3-tab-non-blocking-dev-inspector-drawer.md)
+  workspacePath: catalog/elements/105-3-tab-non-blocking-dev-inspector-drawer.md
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

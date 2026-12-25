@@ -1,0 +1,32 @@
+id: 110
+name: Let players optionally bind powerup keys while blocking Foundry 1–6 hotbar keys
+technicalName: Optional Powerup Keybind Mapping (Foundry-Safe Click-First Settings)
+tier: A
+domain: audio-input
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/110-optional-powerup-keybind-mapping-foundry-safe-click.md
+overlapsWith:
+- 78
+- 90
+- 103
+overlapGuide: 'Optional keyboard layer for #90/#103 click-first powerups, rendered in a #78-style non-blocking
+  floating popup so Foundry''s 1–6 macro hotbar is never hijacked.'
+description: Decoupled key-binding helper (`src/core/powerupKeybinds.ts`) and non-blocking gear-icon Settings
+  popup (`SettingsPopup.tsx`, right of `Controls`). Leaves all powerups click-only by default, blocks
+  Foundry-reserved keys `1`–`6` and core movement controls, deduplicates custom bindings, persists optional
+  choices locally, and only shows a corner key badge on slots the player explicitly binds.
+howToUse: Import `assignPowerupKeybind` / `findBoundPowerupForCode` in the shell and expose the gear-icon
+  Settings popup beside `Controls`.
+code:
+- label: 2.0 reference (powerupKeybinds.ts)
+  workspacePath: src/core/powerupKeybinds.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

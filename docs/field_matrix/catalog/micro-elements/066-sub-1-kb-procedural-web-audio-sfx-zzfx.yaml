@@ -1,0 +1,60 @@
+id: 66
+name: Synthesize a short impact or jump sound
+technicalName: Sub-1 KB Procedural Web Audio SFX (ZzFX)
+tier: A
+domain: audio-input
+track: client-av-hud
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/066-sub-1-kb-procedural-web-audio-sfx-zzfx.md
+aliases:
+- procedural SFX
+- ZzFX
+- chime
+description: 'Synthesizes crisp retro sound effects instantly via compact number arrays with 0 ms asset
+  download delay. Pattern: Zero-byte laser, hit & chime arrays.'
+howToUse: Enable sound and jump, grab or score to hear short parameter-driven Web Audio effects inspired
+  by ZzFX.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Procedural SFX & audio engine
+  workspacePath: src/shell/audio.ts
+  entryPoints:
+  - ArcadeAudioEngine.playSfx
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/066-sub-1-kb-procedural-web-audio-sfx-zzfx.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    effect(name, delay = 0) {
+      if (!this.enabled) return;
+      const presets = { tap: [490, -170, .10], hit: [150, -110, .17], wake: [190, 310, .5], win: [600, 470, .45],
+        water: [180, -130, .16], jump: [250, 340, .22], crack: [100, -68, .3], beat: [680, -380, .08] };
+      const [f, slide, length] = presets[name] || presets.tap;
+      const total = Math.ceil(length * this.ac.sampleRate);
+      if (this.worklet && delay === 0) {
+        this.worklet.port.postMessage({ f, slide, left: total, total });
+        return;
+      }
+      const buffer = this.ac.createBuffer(1, total, this.ac.sampleRate), out = buffer.getChannelData(0);
+      let phase = 0;
+      for (let i = 0; i < total; i++) {
+        const t = i / total;
+        phase += tau * (f + slide * t) / this.ac.sampleRate;
+        out[i] = Math.sin(phase + .8 * Math.sin(phase * 2)) * (1 - t) ** 2 * .48;
+      }
+      const src = this.ac.createBufferSource();
+      src.buffer = buffer; src.connect(this.master); src.start(this.ac.currentTime + delay);
+    }
+chimera: []
+demos:
+- gilded-lock
+- reedwater
+- signal-runner

@@ -1,0 +1,36 @@
+id: 75
+name: Keep upright portraits while rotating facing chevrons
+technicalName: Upright VTT Token & Rim Facing Chevron
+tier: A
+domain: vtt-presentation
+track: foundry-pattern
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/075-upright-vtt-token-rim-facing-chevron.md
+overlapsWith:
+- 4
+- 7
+overlapGuide: 'Builds on #7 custom canvas layers and #4 token picking; specifically governs portrait orientation
+  and diegetic token status indicators. Consolidates the Part 2 upright-portrait note.'
+description: 'Clips circular ringed character portraits upright (`lockRotation: true`) while orbiting
+  a crisp directional facing chevron around the outer rim, plus optional HP bar, alert badge (`!` / `?`),
+  and selection ring (`drawVttToken`), scaling strokes cleanly from 32px to 100px tiles.'
+howToUse: 'Call `drawVttToken` in `src/shell/drawTokens.ts` (never rotate portrait images upside down).
+  On Foundry VTT, set `lockRotation: true` on tokens and draw the facing chevron on a lightweight overlay/ring.'
+consolidatedNotes: '- Merged Part 2 duplicate: "Keep upright portraits while rotating facing chevrons".'
+code:
+- label: 2.0 reference (drawTokens.ts)
+  workspacePath: src/shell/drawTokens.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock
+- briarwatch
+- hollow-gate
+- reedwater
+- relay-siege
+- signal-runner

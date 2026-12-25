@@ -1,0 +1,131 @@
+schema_version: 2
+id: npc.severed-valleys.damon-the-initiate
+record_type: npc
+title: Damon the Initiate
+aliases:
+- Damon
+status: canon
+visibility: gm-only
+summary: Damon carries an ancient soul-resonance that causes brief slips between possible
+  Blackwood histories, but belongs to no current adventure by default.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Damon the Initiate
+- Damon
+- initiate
+- Agromantic initiate and temporal survivor
+- Human
+- Blackwood Basin Volume 1
+- SV_066_Damon_The_Initiate.png
+tags:
+- npc
+- group-independent-and-subterranean-workers
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+- manuscript.severed-valleys.damon-and-severed-valleys-backstory-source
+asset_ids:
+- asset.severed-valleys.token-damon-the-initiate
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Damon the Initiate
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/lore/damon-and-severed-valleys-backstory-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Agromantic initiate and temporal survivor
+  narrative_roles:
+  - initiate
+  - Agromantic initiate and temporal survivor
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A young human man with dark hair, initiate robes, layered leather, and temporal
+    Agromantic focuses, representing Damon King earlier in his timeline.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.blackwood-basin
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Damon is Damon King earlier in his timeline, carrying an ancient
+    soul-resonance and temporal slips from his initiate studies before his later renegade
+    era.
+knowledge:
+  public_facts:
+  - He sometimes remembers roads and buildings that no longer exist but can guide
+    rescuers through their echoes.
+  gm_only_facts:
+  - 'Damon is Damon King earlier in his timeline, carrying an ancient soul-resonance
+    that causes brief slips between possible Blackwood histories. Temporal Correction:
+    reaction adds or subtracts 1d6 from a roll after it is made.'
+  secrets:
+  - One recurring future memory shows Damon willingly reopening the Reliquary portal.
+presentation:
+  personality: Earnest, disoriented, and determined to use his condition rather than
+    be defined by it.
+  motivations:
+  - Fulfill the obligations of Agromantic initiate and temporal survivor without sacrificing
+    Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Careful first-person statements; labels uncertain memories by date
+    and sensation.
+  appearance: A young human man with dark hair, initiate robes, layered leather, and
+    temporal Agromantic focuses, representing Damon King earlier in his timeline.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Human (Damon King earlier in timeline). Class/archetype: Sorcerer (Clockwork Soul).
+    CR 5; AC 15; HP 58; speed 30 ft.; PB +3. STR 9, DEX 14, CON 14, INT 18, WIS 14,
+    CHA 12. Saves: Int +7, Wis +5. Skills: Arcana +7, History +7, Investigation +7.
+    Traits: Spellcasting (7th-level wizard); Arcane Recovery; specialist ward or school
+    feature. Actions: Quarterstaff +2 (1d6-1); fire bolt +7; spell save DC 15. Signature
+    feature: Temporal Correction: reaction adds or subtracts 1d6 from a roll after
+    it is made. Languages: Common. Token source: SV_066_Damon_The_Initiate.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-hunting-snarf-berserker
+record_type: asset
+title: Token — Hunting Snarf Berserker
+aliases:
+- SVB_002_Hunting_Snarf_Berserker.png
+status: canon
+visibility: internal
+summary: Graphic token depicting a ferocious living snarf berserker.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Hunting Snarf Berserker
+- graphic token
+- severed-valleys-beasts
+tags:
+- asset
+- token
+- severed-valleys-beasts
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.hunting-snarf-berserker
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_002_Hunting_Snarf_Berserker.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SVB_002_Hunting_Snarf_Berserker.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_002_Hunting_Snarf_Berserker.png
+  media_type: image/jpeg
+  sha256: c2530c272572059eeee443e46fe9cadcc212ab979428604dc568459514bfa27c
+  byte_size: 769164
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.hunting-snarf-berserker
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

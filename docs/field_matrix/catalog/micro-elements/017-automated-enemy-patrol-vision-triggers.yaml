@@ -1,0 +1,50 @@
+id: 17
+name: Patrol and react to what the guard sees
+technicalName: Automated Enemy Patrol & Vision Triggers
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/017-automated-enemy-patrol-vision-triggers.md
+aliases:
+- patrol routes
+- vision triggers
+- stationary guard
+description: 'Runs automated guard patrol paths with sight-triggered alerts and trailing ambient sound.
+  Pattern: Core vision checks + trailing audio.'
+howToUse: Enable Guard patrol to give the dormant ghost a patrol route and sight-based trigger. Swamp
+  patrols also investigate footsteps.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Gilded Lock sentry state machine
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints:
+  - setGuardMode
+  - stepGildedLock
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/017-automated-enemy-patrol-vision-triggers.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function change(g,mode,why) {
+      if(g.mode===mode)return;
+      g.mode=mode;
+      g.alerted=mode==="investigate"||mode==="chase"||mode==="search";
+      if(mode==="investigate")events.add(t,g.name+" heard "+why+" and is investigating.");
+      if(mode==="search")events.add(t,g.name+" is searching "+why+".");
+      if(mode==="return")events.add(t,g.name+" lost the trail and is returning to the post.");
+      if(mode==="post")events.add(t,g.name+" resumed the stationary watch.");
+    }
+chimera: []
+demos:
+- gilded-lock
+- reedwater
+- relay-siege

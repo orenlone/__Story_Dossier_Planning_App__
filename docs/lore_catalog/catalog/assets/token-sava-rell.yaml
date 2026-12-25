@@ -1,0 +1,85 @@
+schema_version: 2
+id: asset.severed-valleys.token-sava-rell
+record_type: asset
+title: Token — Sava Rell
+aliases:
+- SV_063_Master_Sava_Rell_Lantern_Bearer.png
+- 57_Master_Sava_Rell_Lantern_Bearer.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Sava Rell. Visual evidence:
+  A light-skinned dwarf woman with long red braids, heavy gold-and-steel armor, and
+  a bright route lantern.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Sava Rell
+- lantern-bearers-caravans-and-traders
+- graphic token
+- SV_063_Master_Sava_Rell_Lantern_Bearer.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-lantern-bearers-and-caravans
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.sava-rell
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/57_Master_Sava_Rell_Lantern_Bearer.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 75d19067d8200c8bbfbf2d0c03c40ab97dcfd1c7e1695848b96abd6e8dcc8aac'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/57_Master_Sava_Rell_Lantern_Bearer.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 57_Master_Sava_Rell_Lantern_Bearer.jpg. Original intake
+    SHA-256: 75d19067d8200c8bbfbf2d0c03c40ab97dcfd1c7e1695848b96abd6e8dcc8aac.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_063_Master_Sava_Rell_Lantern_Bearer.png
+  media_type: image/jpeg
+  sha256: 75d19067d8200c8bbfbf2d0c03c40ab97dcfd1c7e1695848b96abd6e8dcc8aac
+  byte_size: 826639
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.sava-rell
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

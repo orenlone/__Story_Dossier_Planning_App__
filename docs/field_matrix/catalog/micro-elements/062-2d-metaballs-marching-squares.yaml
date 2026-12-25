@@ -1,0 +1,48 @@
+id: 62
+name: Merge slime blobs into one hazard
+technicalName: 2D Metaballs / Marching Squares
+tier: B
+domain: shaders-visuals
+track: pixi-renderer
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/062-2d-metaballs-marching-squares.md
+aliases:
+- metaballs
+- iso-field
+- merging goo
+description: 'Draws organic merging fluid blobs, slime bosses, or toxic swamp puddles via Marching Squares.
+  Pattern: Merging liquid slimes & creeping fog.'
+howToUse: Cross the center of the map to see the slime blobs merge. A raster iso-field clips the visible
+  goo, and a related threshold checks contact damage.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (062-2d-metaballs-marching-squares.md)
+  workspacePath: catalog/elements/062-2d-metaballs-marching-squares.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function drawFluid(ctx) {
+      if (lastFluid !== frame && frame % 5 === 0) {
+        lastFluid = frame;
+        const out = fluidPixels.data;
+        for (let i = 0; i < out.length; i += 4) {
+          const x = (i / 4 % 144) * 6, y = (i / 4 / 144 | 0) * 6;
+          let value = 0;
+          if (x > 370 && x < 600 && y > 210 && y < 405) for (const b of slime) value += b.r ** 2 / Math.max(1, (x - b.x) ** 2 + (y - b.y) ** 2);
+          out[i] = value > 1.5 ? 110 : 44; out[i + 1] = value > 1.5 ? 173 : 117; out[i + 2] = 67;
+          out[i + 3] = value > 1.2 ? clamp((value - 1.1) * 245, 0, 232) : 0;
+        }
+        fc.putImageData(fluidPixels, 0, 0);
+      }
+      ctx.drawImage(fluid, 0, 0, W, H);
+    }
+chimera: []
+demos: []

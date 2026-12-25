@@ -1,0 +1,88 @@
+schema_version: 2
+id: npc.severed-valleys.nella-reed
+record_type: npc
+title: Abeni Adesina
+aliases:
+- Nella Reed
+status: canon
+visibility: gm-only
+summary: Human child who discovered the wounded Snarf.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Abeni Adesina
+- Nella Reed
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_134_Abeni_Adesina.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-nella-reed
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 12: The Orphan’s Mercy > NPCs and Factions > Abeni Adesina'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: child rescuer
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Human girl with deep brown skin, beaded braids, patched blue coat, muddy boots, a bandage roll, and a basket sheltering a wounded young Snarf.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Human girl with deep brown skin, beaded braids, patched blue coat, muddy boots, a bandage roll, and a basket sheltering a wounded young Snarf.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Commoner / child rescuer. Token source: SV_134_Abeni_Adesina.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

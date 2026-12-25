@@ -1,0 +1,61 @@
+schema_version: 2
+id: npc.severed-valleys.naelia-caelith
+record_type: npc
+title: Naelia Caelith
+aliases:
+- Naelia Caelith
+status: canon
+visibility: internal
+summary: Naelia Caelith — Pack-mule and draft-beast wrangler, harness repair specialist.
+  in Outpost Stables & Paddock.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Naelia Caelith
+- SV_167_Naelia_Caelith.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-naelia-caelith
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-naelia-caelith
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Naelia Caelith
+  lineage: High Elf Woman (she/her)
+  occupation: Pack-mule and draft-beast wrangler, harness repair specialist.
+  location: Outpost Stables & Paddock
+  ancestry_or_species: High Elf
+  pronouns: she/her
+appearance:
+  visual_description: Pack-mule and draft-beast wrangler, harness repair specialist.
+    (High Elf Woman (she/her), warm golden-bronze complexion, jet-black hair bound
+    with hammered copper rings and burgundy leather cord, warm amber-gold eyes,
+    deep burgundy-and-tan quilted riding tunic under a chestnut leather stable vest).
+    Depicted in token SV_167_Naelia_Caelith.png.
+personality:
+  traits: Quiet, poised, and calm around skittish pack beasts; sharp High Elf hearing
+    picks up approaching riders and harness bells miles before the watchtower bells ring.
+background:
+  history: Formerly managed alpine courier remounts for High Elf trade houses along
+    the high passes until a chasm collapse stranded her at Talon Outpost. Now runs
+    the waystation stables with meticulous care.
+voice:
+  model_id: a8d66238c0bf4d739aa6e32f5e29b1a3
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

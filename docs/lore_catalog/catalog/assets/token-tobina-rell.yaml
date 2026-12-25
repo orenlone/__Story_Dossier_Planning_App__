@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-tobina-rell
+record_type: asset
+title: Token — Tobina Rell
+aliases:
+- SV_175_Tobina_Rell.png
+status: canon
+visibility: internal
+summary: Accepted canonical NPC token for Tobina Rell (Fast dispatch runner carrying sealed packets between Eagle's Nest and the valley outposts.).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Tobina Rell
+- SV_175_Tobina_Rell.png
+- graphic token
+- Set 1 Vey Fortress
+- Talon Outpost
+- The Vael Chronicles
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.tobina-rell
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_175_Tobina_Rell.png
+  ingestion_batch_ids:
+  - ingest-20261111-batch-4-vael-chronicles-1
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Ingested into tektos-lite and Lore Catalog token libraries for The Vael Chronicles #1.
+  notes: 'Authoritative runtime filename: SV_175_Tobina_Rell.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_175_Tobina_Rell.png
+  media_type: image/png
+  sha256: 0b144ef859d5734597d109667a1fc23ca57ebfa88b99bea7775ff0977c948da4
+  byte_size: 6210976
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.tobina-rell
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

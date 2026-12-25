@@ -1,0 +1,33 @@
+id: 103
+name: Render an ordered click-first 6-slot powerup belt with active timer pills
+technicalName: 6-Slot Click-First Consumable Powerup Relic Belt
+tier: A
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/103-6-slot-click-first-consumable-powerup-relic.md
+overlapsWith:
+- 90
+- 99
+- 100
+- 110
+- 111
+overlapGuide: 'UI belt half of #90 headless pickups. Sits immediately to the right of #111 Actions tray
+  and reads optional custom key labels from #110.'
+description: Ordered top-right HUD tray (`#powerups-tray`) rendering each powerup with icon, count (`0`/`1`),
+  visual state (`empty` / `ready` / `active` / `spent`), click activation without default `1`–`6` key
+  labels, and paired upper-right active duration pills (`ActivePowerupTimers.tsx`).
+howToUse: 'Bind `#powerups-tray` to `HudState.panel.powerups`, render optional corner key badges ONLY
+  when bound via #110, and show live countdowns in `ActivePowerupTimers.tsx`.'
+code:
+- label: 2.0 reference (TopArcadeBezel.tsx)
+  workspacePath: src/styles/gilded-lock/TopArcadeBezel.tsx
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

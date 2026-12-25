@@ -1,0 +1,31 @@
+id: 57
+name: Make a ghost's eyes glow in darkness
+technicalName: Fog-Bypass Glowing Monster Eyes Shader
+tier: B
+domain: shaders-visuals
+track: pixi-renderer
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/057-fog-bypass-glowing-monster-eyes-shader.md
+aliases:
+- emissive eyes
+- fog bypass
+- monster visibility
+description: 'Fragment shader shortcut that makes monster eyes glow ominously through pitch darkness and
+  swamp fog. Pattern: Pure-red pixels ignore fog/lighting.'
+howToUse: Wake the ghost. Its glowing eye markers are drawn through nearby occluding walls as a separate
+  overlay.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (057-fog-bypass-glowing-monster-eyes-shader.md)
+  workspacePath: catalog/elements/057-fog-bypass-glowing-monster-eyes-shader.md
+  entryPoints: []
+chimera: []
+demos: []

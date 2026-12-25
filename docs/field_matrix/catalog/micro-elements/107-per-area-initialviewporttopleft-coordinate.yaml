@@ -1,0 +1,32 @@
+id: 107
+name: Frame the viewport on a room's starting coordinates on load
+technicalName: Per-Area initialViewportTopLeft Coordinate Anchor
+tier: A
+domain: vtt-presentation
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/107-per-area-initialviewporttopleft-coordinate-anchor.md
+overlapsWith:
+- 81
+- 106
+- 108
+overlapGuide: 'Starting-frame companion to #81 Follow Cam inside a #106 fixed viewport, authored per room
+  inside #108 area manifests.'
+description: Lets each room/area manifest specify the exact grid/world coordinate mapped to viewport `(0,
+  0)` on load (including on the Title screen) so large maps open framed on the player's starting area
+  rather than forcing a zoomed-out whole-map fit, then smoothly hand off to Follow Cam when the player
+  moves.
+howToUse: Return `{ x, y }` from `game.getInitialViewportTopLeft(state)` and pass it into `camera.reset("follow",
+  focus, initialTopLeft)`.
+code:
+- label: 2.0 reference (camera.ts)
+  workspacePath: src/core/camera.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

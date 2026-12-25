@@ -1,0 +1,65 @@
+id: 3
+name: Reuse sparks and tracers
+technicalName: Zero-Alloc Pooled GPU Particles
+tier: A
+domain: foundry-core
+track: native-foundry
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/003-zero-alloc-pooled-gpu-particles.md
+overlapsWith:
+- 65
+overlapGuide: 'Use #3 pooled CPU/PIXI particles on Foundry and Owlbear; #65 WebGL2/WebGPU GPU particles
+  is Standalone-only.'
+aliases:
+- particle pool
+- effects budget
+- impact sparks
+description: 'Spawns bullet tracers, sparks, fireflies, and shatter bursts on canvas.primary with zero
+  sprite churn. Pattern: Native SpriteMesh object pool.'
+howToUse: Shoot a hostile or a barricade to recycle Canvas spark slots. GPU particles is the separate
+  WebGL2 path.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Pooled particle burst (ParticlePool)
+  workspacePath: src/core/feel.ts
+  entryPoints:
+  - ParticlePool
+  language: typescript
+  snippet: |
+    export class ParticlePool {
+      public readonly items: Particle[];
+      private cursor = 0;
+
+      constructor(capacity = 256) {
+        this.items = Array.from({ length: capacity }, () => ({
+          x: 0,
+          y: 0,
+          vx: 0,
+          vy: 0,
+          life: 0,
+          maxLife: 0.4,
+          size: 3,
+          color: '#f5d799',
+        }));
+      }
+
+      public burst(x: number, y: number, count: number, color: string, speed = 110, rng?: SeededRng): void {
+        const len = this.items.length;
+        for (let i = 0; i < count; i++) {
+          const p = this.items[this.cursor];
+          this.cursor = (this.cursor + 1) % len;
+          const r1 = rng ? rng.next() : ((i * 0.6180339887) % 1);
+          const r2 = rng ? rng.next() : (((i * 0.381966) + 0.25) % 1);
+    // ...
+chimera: []
+demos:
+- relay-siege
+- briarwatch

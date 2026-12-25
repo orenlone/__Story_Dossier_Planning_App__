@@ -1,0 +1,83 @@
+schema_version: 2
+id: creature.severed-valleys.white-stag
+record_type: creature
+title: The White Stag
+aliases: []
+status: draft
+visibility: gm-only
+summary: A rare white stag used in a recurring settlement ritual; the source supplies no evidence of sapience and leaves its magical significance unresolved.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- The White Stag
+- rare white stag
+- beast
+- annual ritual
+tags:
+- creature
+- beast
+- adventure-creature
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 14: The Sacrifice of the Stags > NPCs and Factions > The White Stag'
+  evidence_kind: direct
+  notes: The annual tradition implies different animals over generations. The source supplies no evidence of sapience and explicitly leaves magical significance unresolved.
+- source_path: docs/logs/canon-decisions/decision-20260809-deity-record-model-and-classifications.md
+  ingestion_batch_id: null
+  locator: Decision
+  evidence_kind: operator-ruling
+  notes: Confirms that the White Stag remains only a beast and has no NPC record.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  - docs/logs/canon-decisions/decision-20260809-deity-record-model-and-classifications.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Corrected from a unique supernatural spirit-beast interpretation to a non-sapient beast with unresolved magical significance.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  creature_kind: species
+  parent_creature_id: null
+  classification: beast
+  sapience_notes: No evidence of sapience or personhood appears in the current source; the featured stag behaves as a rare animal.
+  distinguishing_features:
+  - White coloration
+  - Rare within the adventure's setting
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags: []
+  diet: ''
+  behavior: The featured animal responds near old Silver Stag markers; whether that response is magical or natural remains unresolved.
+  society: ''
+  corruption_notes: ''
+  harvested_material_item_ids: []
+mechanics:
+  system: None
+  dossier_status: draft
+  stat_block_references: []
+  tactical_roles: []
+  abilities: []
+  weaknesses: []

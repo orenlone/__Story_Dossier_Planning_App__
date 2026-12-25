@@ -1,0 +1,32 @@
+id: 92
+name: Silence player footsteps with a tight non-expanding step pulse
+technicalName: Footstep Silence Override & Non-Expanding Pulse Ring
+tier: A
+domain: powerups
+track: headless-ai
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/092-footstep-silence-override-non-expanding-pulse-ring.md
+overlapsWith:
+- 47
+- 98
+- 99
+overlapGuide: 'Both #92 (Silent Step) and #98 (Thunder Masking) zero out #47 footstep noise. #92 is a
+  dedicated self-stealth buff with tight foot rings; #98 is a secondary ambient side-effect of #97 lightning
+  with wide thunder ripples.'
+description: Clamps emitted player footstep sound budgets to `0` during a timed window (`silentStepTimer
+  > 0`) while pulsing a tight, fixed-radius illuminated acoustic ring around the actor's feet on each
+  step so stealth feels responsive without visual ripple expansion.
+howToUse: Short-circuit sound emission budget to `0` while `silentStepTimer > 0` and trigger a fixed-radius
+  foot ring pulse per step cadence.
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

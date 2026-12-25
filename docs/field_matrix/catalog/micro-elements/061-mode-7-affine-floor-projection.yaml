@@ -1,0 +1,36 @@
+id: 61
+name: Draw a receding floor from scanlines
+technicalName: Mode 7 Affine Floor Projection
+tier: C
+domain: shaders-visuals
+track: standalone-renderer
+coverage: Implemented
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+- owlbear
+sourceDoc: catalog/elements/061-mode-7-affine-floor-projection.md
+foundryNote: SNES Mode 7 horizon scanline floor projection breaks top-down Foundry grid alignment, token
+  coordinates, and Foundry lighting.
+overlapsWith:
+- 58
+- 60
+overlapGuide: 'Pseudo-3D horizon floor for Standalone racing/flying minigames (or isolated Owlbear popover
+  minigames). For top-down depth inside Foundry, use #60 sprite stacking or #58 pop-out raycaster.'
+aliases:
+- Mode 7
+- affine projection
+- racing floor
+description: 'Projects a flat texture into a rotating perspective-correct racing or flying floor via scanline
+  transforms. Pattern: SNES-style scanline horizon plane.'''
+howToUse: Do not select for Foundry VTT builds (SNES Mode 7 horizon scanline floor projection breaks top-down
+  Foundry grid alignment, token coordinates, and Foundry lighting.). Use in standalone / owlbear builds
+  when appropriate.
+portabilityNotes: SNES Mode 7 horizon scanline floor projection breaks top-down Foundry grid alignment,
+  token coordinates, and Foundry lighting.
+code:
+- label: Catalog spec (061-mode-7-affine-floor-projection.md)
+  workspacePath: catalog/elements/061-mode-7-affine-floor-projection.md
+  entryPoints: []
+chimera: []
+demos: []

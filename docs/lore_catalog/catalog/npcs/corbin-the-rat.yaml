@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.corbin-the-rat
+record_type: npc
+title: Corbin The Rat
+aliases:
+- Corbin The Rat
+status: canon
+visibility: internal
+summary: 'Corbin The Rat — Secret agent sent by the Mayor of Eagle''s Nest to document the Syndicate''s illegal weapon-hoarding. in Map 1G-v1 (Sub-Basement Armory Approach & Abandoned Excavation Camp, Room G02).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Corbin The Rat
+- SV_161_Corbin_the_Rat.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-corbin-the-rat
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-corbin-the-rat
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Corbin The Rat
+  lineage: 'Human Man (he/him), lean, dark cowl, twitching mustache'
+  occupation: 'Secret agent sent by the Mayor of Eagle''s Nest to document the Syndicate''s illegal weapon-hoarding.'
+  location: 'Map 1G-v1 (Sub-Basement Armory Approach & Abandoned Excavation Camp, Room G02)'
+appearance:
+  visual_description: 'Secret agent sent by the Mayor of Eagle''s Nest to document the Syndicate''s illegal weapon-hoarding. (Human Man (he/him), lean, dark cowl, twitching mustache). Depicted in token SV_161_Corbin_the_Rat.png.'
+personality:
+  traits: 'Skittish, razor-sharp reflexes, speaks in rapid whispers; smells of damp stone and dried tallow. Always has an escape route planned.'
+background:
+  history: 'Former burglar recruited by Eagle''s Nest municipal magistrate. Infiltrated Sula Vahn''s workforce as a tunnel digger to discover why star-iron was being cached in the sealed 1G armory.'
+voice:
+  model_id: '02527e49754248b4b45d24fd2dd41f25'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.deren-cole
+record_type: npc
+title: Deren Cole
+aliases:
+- Deren Cole
+status: canon
+visibility: internal
+summary: 'Deren Cole — Cook, brewer of small ale, cellar manager. in The Wayfarer''s Rest Kitchen & Root Cellar (Talon Outpost).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Deren Cole
+- SV_166_Deren_Cole.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-deren-cole
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-deren-cole
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Deren Cole
+  lineage: 'Stout Halfling Man (he/him)'
+  occupation: 'Cook, brewer of small ale, cellar manager.'
+  location: 'The Wayfarer''s Rest Kitchen & Root Cellar (Talon Outpost)'
+appearance:
+  visual_description: 'Cook, brewer of small ale, cellar manager. (Stout Halfling Man (he/him)). Depicted in token SV_166_Deren_Cole.png.'
+personality:
+  traits: 'Constantly busy, mutters recipes under his breath, observes everything through the kitchen hatch.'
+background:
+  history: 'Migrated up from the lower valleys when the sour blight ruined his orchard. Keeps the root cellar barricaded against cold drafts and nocturnal burrowers.'
+voice:
+  model_id: 'f1f4e068f2a646939a898e2b0377b511'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

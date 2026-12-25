@@ -1,0 +1,47 @@
+id: 10
+name: Animate glow and distortion on an object
+technicalName: GPU-Cached Placeable Shaders & Uniform Loops
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- standalone
+sourceDoc: catalog/elements/010-gpu-cached-placeable-shaders-uniform.md
+foundryNote: PIXI placeable filter loop for Foundry/Standalone.
+aliases:
+- cached shader
+- warp
+- uniform
+- token glow
+description: 'Applies animated bloom, shockwave, glow, twist, and old-film filters to tokens/tiles without
+  hitching. Pattern: Pre-compile shaders at world load.'
+howToUse: Enable Glow / warp. Compiled WebGL programs are reused and uniforms drive glow and distortion
+  across the viewport.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catalog spec (010-gpu-cached-placeable-shaders-uniform.md)
+  workspacePath: catalog/elements/010-gpu-cached-placeable-shaders-uniform.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function program(gl, vs, fs, feedback) {
+      const result = gl.createProgram();
+      for (const [type, source] of [[gl.VERTEX_SHADER, vs], [gl.FRAGMENT_SHADER, fs]]) {
+        const shader = gl.createShader(type);
+        gl.shaderSource(shader, source); gl.compileShader(shader);
+        if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(shader));
+        gl.attachShader(result, shader); gl.deleteShader(shader);
+      }
+      if (feedback) gl.transformFeedbackVaryings(result, feedback, gl.INTERLEAVED_ATTRIBS);
+      gl.linkProgram(result);
+      if (!gl.getProgramParameter(result, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(result));
+      return result;
+    }
+chimera: []
+demos: []

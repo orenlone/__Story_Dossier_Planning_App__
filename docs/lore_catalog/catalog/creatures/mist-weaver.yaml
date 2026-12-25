@@ -1,0 +1,120 @@
+schema_version: 2
+id: creature.severed-valleys.mist-weaver
+record_type: creature
+title: Mist-Weaver
+aliases:
+- Mist-Weaver Cultist
+status: canon
+visibility: gm-only
+summary: A hooded Shroud-touched cult ritualist with luminous purple eyes and a bird-skull
+  staff who uses necromancy and fog magic to obscure battlefields and trap victims.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Mist-Weaver
+- Mist-Weaver Cultist
+- humanoid spellcaster
+- fog magic
+- bird-skull staff
+- 5N_009_Mist_Weaver_Cultist.png
+- Blackwood Basin Volume 1
+tags:
+- creature
+- cult
+- five-nights-of-horror
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids:
+- faction.severed-valleys.false-harvest-cult
+- npc.severed-valleys.elara-vane
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-mist-weaver-cultist
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Mist-Weaver
+  evidence_kind: direct
+  notes: ''
+- source_path: assets/tokens/beasts/5N_009_Mist_Weaver_Cultist.png
+  ingestion_batch_id: ingest-20260910-blackwood-basin-volume-1-reconciliation
+  locator: 5N_009_Mist_Weaver_Cultist.png
+  evidence_kind: direct
+  notes: Authoritative Agro 5e Volume 1 token image.
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - assets/tokens/beasts/5N_009_Mist_Weaver_Cultist.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Agro 5e Blackwood Basin Volume 1 token and Severed Valleys bestiary compilation
+  created_or_acquired: '2026-09-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: asset.severed-valleys.token-mist-weaver-cultist
+  transformations:
+  - Merged generic cult spellcaster record from catalog/npcs/mist-weaver-cultist.yaml
+    into catalog/creatures/mist-weaver.yaml per operator ruling separating generic
+    mob/cult adversaries from named NPCs.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Generic cult spellcaster adversary classified under creatures/beasts rather
+  than named NPCs.
+identity:
+  creature_kind: variant
+  parent_creature_id: null
+  classification: humanoid spellcaster
+  sapience_notes: Sapient human cultist attuned to Shroud fog and necromantic rites.
+  distinguishing_features:
+  - A hooded human ritualist with gray-violet skin cast, luminous purple eyes, dark
+    robes, a bird-skull staff, and a ring of violet fog runes.
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - forest
+  - marsh
+  - ritual-site
+  diet: Omnivorous human.
+  behavior: Shrouds battlefields in oppressive violet mist while restraining and draining
+    intruders from range.
+  society: Serves as arcane support within False Harvest and Shroud-aligned cult cells
+    in Blackwood Basin.
+  corruption_notes: Skin and eyes show visible gray-violet Shroud saturation.
+  harvested_material_item_ids: []
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  stat_block_references:
+  - 'Source comparison: cult sorcerer / Shadow Sorcerer-Cult Fanatic hybrid (CR 3;
+    AC 13 or 16 with mage armor; HP 49; speed 30 ft.; PB +2; STR 9, DEX 14, CON 14,
+    INT 13, WIS 12, CHA 16; Saves Con +4, Cha +5; Skills Arcana +3, Deception +5,
+    Perception +3, Religion +3, Stealth +4; Mist Sight 60 ft.; Shroud Step bonus action
+    30 ft. teleport in fog/dim light; 5th-level Charisma spellcaster DC 13, +5 to
+    hit: chill touch, minor illusion, prestidigitation, ray of frost, fog cloud, mage
+    armor, ray of sickness, sleep, blindness/deafness, hold person, misty step, bestow
+    curse, fear, gaseous form; Bird-Skull Staff +1 to hit or +5 spell, 1d6-1 bludgeoning
+    plus 2d8 necrotic; Coiling Mist Bolt +5 to hit, 3d8 cold/necrotic and speed -10
+    ft. Token source: 5N_009_Mist_Weaver_Cultist.png).'
+  tactical_roles:
+  - battlefield controller
+  - ranged artillery
+  abilities:
+  - Mist Sight
+  - Shroud Step
+  - Spellcasting (5th-level sorcerer)
+  - Bird-Skull Staff
+  - Coiling Mist Bolt
+  weaknesses: []

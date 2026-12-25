@@ -1,0 +1,75 @@
+schema_version: 2
+id: asset.severed-valleys.token-elara-thorne-lucid
+record_type: asset
+title: Token — Elara Thorne (Lucid Form)
+aliases:
+- 5N_001_Elara_Lucid.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Elara Thorne — Lucid Form. Visual
+  evidence: A young light-skinned human woman with dark hair, gray eyes, pale or mud-stained
+  dress, and a protective pendant; her second token shows possession with red-black
+  corruption and fiery light.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Elara Thorne (Lucid Form)
+- graphic token
+- five-nights-of-horror
+- Elara Thorne
+- 5N_001_Elara_Lucid.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- five-nights-of-horror
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.elara-thorne
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/5N_001_Elara_Lucid.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: 5N_001_Elara_Lucid.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/5N_001_Elara_Lucid.png
+  media_type: image/png
+  sha256: ff5f191bf4fa726c2d04900411867dc59572c63aafaeda4beead13063dda61d1
+  byte_size: 2377778
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.elara-thorne
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

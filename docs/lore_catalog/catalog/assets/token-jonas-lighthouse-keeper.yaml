@@ -1,0 +1,80 @@
+schema_version: 2
+id: asset.severed-valleys.token-jonas-lighthouse-keeper
+record_type: asset
+title: Token — Jorrak the Lighthouse Keeper
+aliases:
+- SV_055_Jorrak_Lighthouse_Keeper.png
+- SV_034_Keeper.png
+status: canon
+visibility: internal
+summary: 'Accepted token for Jorrak the Lighthouse Keeper.
+  Visual evidence: A blue-scaled Locathah man with a finned crest, yellow raincoat,
+  heavy sea boots, and a brass lantern.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Jorrak the Lighthouse Keeper
+- coastal-ashen-and-fiend-antagonists
+- graphic token
+- SV_055_Jorrak_Lighthouse_Keeper.png
+tags:
+- asset
+- token
+- group-coastal-ashen-and-antagonists
+- unassigned
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.jonas-lighthouse-keeper
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_034_Keeper.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 20b3850ca58d4ec58a98d74eafa5eaa57b32576f2b2535ec36bcd54542788bcd'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/npcs/SV_055_Jorrak_Lighthouse_Keeper.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_034_Keeper.png. Original intake SHA-256: 20b3850ca58d4ec58a98d74eafa5eaa57b32576f2b2535ec36bcd54542788bcd.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_055_Jorrak_Lighthouse_Keeper.png
+  media_type: image/png
+  sha256: 20b3850ca58d4ec58a98d74eafa5eaa57b32576f2b2535ec36bcd54542788bcd
+  byte_size: 7538389
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.jonas-lighthouse-keeper
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

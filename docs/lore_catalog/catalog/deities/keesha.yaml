@@ -1,0 +1,61 @@
+schema_version: 2
+id: deity.severed-valleys.keesha
+record_type: deity
+title: Keesha
+aliases: []
+status: draft
+visibility: gm-only
+summary: A deity identified by the operator; no further lore, domains, affiliations,
+  or manifestation rules are currently established.
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- Keesha
+- deity
+tags:
+- deity
+- non-actor
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: docs/logs/canon-decisions/decision-20260809-deity-record-model-and-classifications.md
+  ingestion_batch_id: null
+  locator: Decision
+  evidence_kind: operator-ruling
+  notes: Establishes only that Keesha is a deity; no additional lore is inferred.
+claims: []
+deity:
+  deity_kind: deity
+  epithets: []
+  domains: []
+  symbols: []
+  tenets: []
+  associated_faction_ids: []
+  associated_location_ids: []
+  associated_concept_ids: []
+  direct_play_presence: unknown
+  interaction_notes: Only Keesha's classification as a deity is currently established.
+    Direct-play presence and all other deity-specific lore remain unknown until supported
+    by source material or an operator ruling.
+provenance:
+  source_type: operator-ruling
+  source_paths:
+  - docs/logs/canon-decisions/decision-20260809-deity-record-model-and-classifications.md
+  ingestion_batch_ids: []
+  creator: david
+  source: Operator classification ruling
+  created_or_acquired: '2026-08-09'
+  ownership_or_license: operator-authored
+  source_asset_id: null
+  transformations: []
+  notes: No repository source previously mentioned Keesha, so this record intentionally
+    contains no inferred lore.
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''

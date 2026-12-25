@@ -1,0 +1,84 @@
+schema_version: 2
+id: asset.severed-valleys.token-father-lucian
+record_type: asset
+title: Token — Father Lucian
+aliases:
+- SV_061_Father_Lucian_Parish_Priest.png
+- SV_040_Priest.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Father Lucian. Visual evidence:
+  A dark-skinned tiefling man with curved horns, gray beard, ornate blue vestments,
+  and a silver incense or healing vessel.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Father Lucian
+- parish-and-oakhaven-governance
+- graphic token
+- SV_061_Father_Lucian_Parish_Priest.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-oakhaven-governance-and-parish
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.father-lucian
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_040_Priest.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 823b2c63a3658baa910f4d78860f16e4f677b3fad35ac0dec434b7f0cdcc0ecd'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_040_Priest.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_040_Priest.png. Original intake SHA-256: 823b2c63a3658baa910f4d78860f16e4f677b3fad35ac0dec434b7f0cdcc0ecd.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_061_Father_Lucian_Parish_Priest.png
+  media_type: image/jpeg
+  sha256: 823b2c63a3658baa910f4d78860f16e4f677b3fad35ac0dec434b7f0cdcc0ecd
+  byte_size: 858704
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.father-lucian
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

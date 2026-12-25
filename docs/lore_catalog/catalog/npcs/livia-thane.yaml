@@ -1,0 +1,86 @@
+﻿schema_version: 2
+id: npc.severed-valleys.livia-thane
+record_type: npc
+title: Elyndra Saelovar
+aliases:
+- Livia Thane
+status: canon
+visibility: gm-only
+summary: Historical inhabitant visible through the mirror.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Elyndra Saelovar
+- Livia Thane
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_120_Elyndra_Saelovar.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-livia-thane
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 34: The Mirror of Stasis > NPCs and Factions > Elyndra Saelovar'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: High Elf
+  species_id: null
+  occupation: historical noble
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Pre-Shattering High Elf with luminous golden-ivory skin, long sun-gold hair, emerald eyes, cloth-of-gold gown, and a crystalline rose.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Pre-Shattering High Elf with luminous golden-ivory skin, long sun-gold hair, emerald eyes, cloth-of-gold gown, and a crystalline rose.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Sorcerer / historical noble. Token source: SV_120_Elyndra_Saelovar.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

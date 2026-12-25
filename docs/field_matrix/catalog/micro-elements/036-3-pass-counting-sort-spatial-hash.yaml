@@ -1,0 +1,66 @@
+id: 36
+name: Find nearby targets using bucket counts
+technicalName: 3-Pass Counting-Sort Spatial Hash
+tier: A
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/036-3-pass-counting-sort-spatial-hash.md
+overlapsWith:
+- 37
+- 38
+- 39
+overlapGuide: 'Canonical parameterized spatial hash for all platforms (51×33+ safe). Supersedes #37 and
+  #38; optionally pair with #39 visual bucket overlay during debugging.'
+aliases:
+- counting sort
+- broad phase
+- spatial hash
+description: 'Rebuilds a flat TypedArray hash every tick with prefix sums over occupied buckets only.
+  Pattern: 600 enemies + 900 bullets, 0 allocs.'
+howToUse: Turn on Spatial hash. Enemy counts, prefix offsets and scatter fill a flat TypedArray index
+  for swept queries.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Parameterized SpatialHash
+  workspacePath: src/core/feel.ts
+  entryPoints:
+  - SpatialHash
+  language: typescript
+  snippet: |
+    export class SpatialHash {
+      public readonly cols: number;
+      public readonly rows: number;
+      public readonly cellSize: number;
+      public readonly cellCount: number;
+      public readonly capacity: number;
+      private readonly counts: Uint16Array;
+      private readonly starts: Uint16Array;
+      private readonly cursor: Uint16Array;
+      private readonly entries: Uint16Array;
+      private readonly itemCell: Int32Array;
+
+      constructor(worldWidth: number, worldHeight: number, cellSize = 64, capacity = 512) {
+        this.cellSize = cellSize;
+        this.cols = Math.max(1, Math.ceil(worldWidth / cellSize));
+        this.rows = Math.max(1, Math.ceil(worldHeight / cellSize));
+        this.cellCount = this.cols * this.rows;
+        this.capacity = capacity;
+        this.counts = new Uint16Array(this.cellCount);
+        this.starts = new Uint16Array(this.cellCount + 1);
+        this.cursor = new Uint16Array(this.cellCount);
+        this.entries = new Uint16Array(capacity);
+        this.itemCell = new Int32Array(capacity);
+      }
+    // ...
+chimera: []
+demos:
+- relay-siege

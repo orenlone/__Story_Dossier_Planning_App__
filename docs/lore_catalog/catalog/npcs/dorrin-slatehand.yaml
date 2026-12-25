@@ -1,0 +1,107 @@
+schema_version: 2
+id: npc.severed-valleys.dorrin-slatehand
+record_type: npc
+title: Dorrin Slatehand
+aliases:
+- Master Stonemason Dorrin Slatehand
+- Bharum Khordal
+status: canon
+visibility: gm-only
+summary: Master stonemason of the High Scarp Quarry Guild in the Eagle's Nest mountain territory, kidnapped by deserters and chained to the megalithic tomb lintel in Blackthorne Hollow to chisel open the barrow door.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Dorrin Slatehand
+- Bharum Khordal
+- Master Stonemason
+- High Scarp Quarry Guild
+- Eagle's Nest
+- Blackthorne Hollow
+- First Cairn Oath
+- Veteran
+- SV_068_Kest_Rall_Half_Orc_Miner.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+- SV_104_Bharum_Khordal.png
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.witch-elara-morn
+- npc.severed-valleys.brannic-cole
+- npc.severed-valleys.lord-vaelen
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-dorrin-slatehand
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Master Stonemason Dorrin Slatehand (WT-05)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest regional reassignment
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reassigned from legacy draft stub to authoritative canonical master stonemason of High Scarp in Eagle's Nest.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Token SV_068_Kest_Rall_Half_Orc_Miner.png registered. Voiceover audio suite fully generated in C:/Work/DungeonDraft/Maps/2/witch-tree/audio/Dorrin_Slatehand.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Half-Orc
+  species_id: null
+  occupation: Master quarryman, stone-cutter, guild archivist
+  narrative_roles:
+  - captive
+  - quest objective
+  - lore key / appeasement custodian
+  distinguishing_features:
+  - Heavyset, muscular half-orc with gray-speckled braided hair, heavy stone-dust across his brow and leather apron, calloused hands, ankle shackled by cold-iron chain to a stone eyebolt.
+continuity:
+  current_status: captive
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Traveling between the High Scarp granite quarries and Eagle's Nest when abducted by Brannic Cole's highwaymen and sold to Witch Elara Morn to force the tomb door.
+knowledge:
+  public_facts:
+  - Chained to the southern megalithic tomb lintel; forced to chip through the ancient mortar under threat of death.
+  - Known across the Eagle's Nest mountain district for building bridges, arches, and high-altitude fortifications.
+  gm_only_facts:
+  - Has intentionally slowed his chisel work because he knows the restless barrow spirit inside is scraping bronze against the stone slab.
+  - "Secretly transcribed the **First Cairn Oath** carved in ancient runes on the lintel: *By root unpierced and basin clear, we keep the watch of Vaelen's spear.*"
+  secrets:
+  - Knows that pulling the three iron taps from the tree above will cause the blood-roots over the door to wither and release the stone.
+presentation:
+  personality: Stolid, principled, deeply respectful of stonecraft and ancestral burial rights, defiant under pressure.
+  motivations:
+  - Prevent the desecration of the ancient tomb, protect his fellow craftsmen, and regain his freedom.
+  voice_notes: Deep, gravelly baritone; speaks with deliberate rhythm matching his steady chisel strokes.
+  appearance: Stocky half-orc mason in heavy leather breeches and smith's apron, soot and limestone powder caked on his arms.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Veteran (CR 3, AC 12 [currently unarmored], HP 35 [exhausted/battered captive], Stonecunning, Warhammer/Chisel).
+  stat_block_ids: []
+voice:
+  model_id: '7a18a1851d2649108c48ec9f2c80eb2c'

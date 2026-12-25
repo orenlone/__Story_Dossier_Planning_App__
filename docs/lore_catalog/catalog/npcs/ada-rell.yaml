@@ -1,0 +1,91 @@
+﻿schema_version: 2
+id: npc.severed-valleys.ada-rell
+record_type: npc
+title: Nymara Vaelith
+aliases:
+- Ada Rell
+status: canon
+visibility: gm-only
+summary: Half-elf owner of the manor.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Nymara Vaelith
+- Ada Rell
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_087_Nymara_Vaelith.png
+- SV_087_Nymara_Vaelith.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-ada-rell
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 34: The Mirror of Stasis > NPCs and Factions > Nymara Vaelith'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Moon Elf
+  species_id: null
+  occupation: noble property owner
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - dark bronze-olive skin
+  - silver-streaked raven hair in an elaborate braided crown
+  - luminescent amber eyes
+  - midnight-indigo aristocratic attire with silver agromantic embroidery
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: A mature Moon Elf noblewoman with dark bronze-olive skin, silver-streaked raven hair in an elaborate braided crown, luminescent amber eyes, and midnight-indigo aristocratic attire with silver agromantic embroidery and brass ornament.
+mechanics:
+  system: None
+  dossier_status: draft
+  actor_notes: Planned 5e archetype is Bard (College of Eloquence); final NPC actor mechanics remain to be authored.
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

@@ -1,0 +1,60 @@
+schema_version: 2
+id: concept.severed-valleys.mathematical-structure-of-consciousness
+record_type: concept
+title: Mathematical Structure of Consciousness
+aliases: []
+status: draft
+visibility: gm-only
+summary: The Agromancer discovery that consciousness and its relationships to manifestation
+  can be understood mathematically.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Mathematical Structure of Consciousness
+tags:
+- lore-concept
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.severed-valleys-core-lore-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: The Agromancers
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/severed-valleys-core-lore-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+concept:
+  concept_kind: world-rule
+  definition: Consciousness has mathematical structure, allowing some relationships
+    among mind, information, energy, matter, perception, and manifestation to be understood
+    and altered.
+  preferred_term: Mathematical Structure of Consciousness
+  deprecated_terms: []
+  scope_ids:
+  - concept.severed-valleys.agromancy
+  examples: []
+  exceptions: []

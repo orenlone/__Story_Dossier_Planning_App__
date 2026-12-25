@@ -1,0 +1,178 @@
+schema_version: 2
+id: map.severed-valleys.1d-v1
+record_type: map
+title: 1D-v1
+aliases: []
+status: canon
+visibility: gm-only
+summary: "High rear mountain pass behind Vey's Fortress in a 68x44 widescreen layout where the Syndicate conducts its covert smuggling hoist operations, with a smuggler tunnel into 1C-v1, a scenic overlook into the sunken elven valley ruins of Elen-Solaar, and a southern descent toward the Harrowed Verge and Vael-Solaar."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- 1D-v1
+- "Vey's Dungeon"
+- "Vey's Fortress"
+- "Elen-Solaar"
+- "Harrowed Verge"
+tags:
+- map
+- maps
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.elen-solaar
+- location.severed-valleys.harrowed-verge
+- location.severed-valleys.vael-solaar
+- faction.severed-valleys.veys-dungeon-syndicate
+- npc.severed-valleys.broker-kael
+- map.severed-valleys.1a-v3
+- map.severed-valleys.1c-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/1/D/v1/1D-v1.synopsis
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Entire locked synopsis
+  evidence_kind: direct
+  notes: Reconciled with operator lore rulings removing Crag Griffons and anachronistic firearms/western terminology, and linking Elen-Solaar and the southern route to the Harrowed Verge.
+- source_path: C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Map 1D-v1
+  evidence_kind: direct
+  notes: Reconciled with operator lore rulings removing gryphons.
+- source_path: docs/logs/canon-decisions/decision-20261101-veys-dungeon-maps.md
+  ingestion_batch_id: ingest-20261101-veys-dungeon-maps
+  locator: Owner approval and controlling corrections
+  evidence_kind: operator-ruling
+  notes: Locks the supplied map information and records the owner's naming and connection decisions.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/1/D/v1/1D-v1.synopsis
+  - C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator-approved DungeonDraft map documents and lore rulings
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reconciled with operator lore rulings: removed Crag Griffons completely; replaced anachronistic firearms/western tropes with high-fantasy medieval ranged combat; linked Elen-Solaar and the southern pass to the Harrowed Verge and Vael-Solaar.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Operator ruling: No Crag Griffons appear on 1D-v1, and anachronistic firearm/western terminology is replaced with medieval fantasy equivalents. The Syndicate conducts most of its covert smuggling operations through this rear mountain pass (1D-v1 / 1D+), which connects south via cliff switchbacks and a gorge curtain wall (Set-1D-K--Set-2-Final-b) toward the undead-blighted Harrowed Verge and the ancient ruins of Vael-Solaar."
+map_data:
+  backstory: "Stonecutters originally cut these rear cliff paths and installed hoists to move stone behind Vey's Fortress. Because Talon Outpost guards the main western road, the low-profile Syndicate now conducts most of its operations through this back pass, hauling contraband up the cliffside hoist and slipping it into the subterranean cavern (1C-v1). Guarded breastworks, crossbow lookouts, and heavy loot caches make the exposed route a perilous daylight engagement overlooking the sunken valley ruins of Elen-Solaar."
+  synopsis: |
+    # STORY AND MAP SYNOPSIS: 1D-v1
+    ================================================================================
+    Map Identifier: 1D-v1
+    Working Title:  The High Mountain Pass & The Overlook of Elen-Solaar
+    Project:        The Fallen Fortress of Wizard Vey (One-Shot Suite)
+    Canvas Scale:   68 tiles wide × 44 tiles high (340 × 220 ft)
+    Pixel Scale:    6800 × 4400 px (100 ppi reference) / 17408 × 11264 px (256 ppi master)
+    Palette:        Blinding Mountain Daylight, Sheer Granite Precipices, Subalpine Conifers,
+                    Fortified Timber Breastworks, Deep Mist-Choked Valley, Ancient Elven Marble
+    Status:         Approved Widescreen Specification (68×44)
+
+    --------------------------------------------------------------------------------
+    1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
+    --------------------------------------------------------------------------------
+    High along the rear bluffs of Mount Vey, behind the front gatehouse of Map 1A-v3,
+    lies an exposed, windswept mountain pass. Because **Talon Outpost** polices the
+    main approach road from **Eagle's Nest**, the low-profile **Syndicate** conducts
+    most of its smuggling and occult operations through the back of the fortress along
+    this pass (`1D-v1` / `1D+`).
+
+    The map is built in an expansive **68 × 44 widescreen format**, divided into two
+    starkly contrasting zones:
+
+    1. **The West Half: The Sunlit Pass & Syndicate Redoubt:**
+       A windswept rocky defile bathed in harsh mountain sunlight. The Syndicate
+       detachment (commanded by Warlord Gorak and Broker Kael) has fortified the pass
+       with log breastworks, cantilevered derrick cranes, weapon caches, and locked
+       chests packed with plundered bullion and contraband. Crossbowmen and archers
+       hold the high ridges in a tactical daylight ranged engagement.
+
+       Nestled into the inner western granite rockface is a wide natural **Smuggler
+       Cave Tunnel Opening** (mouth opening West, leading East), allowing the Syndicate
+       to move heavy crates and contraband directly into the subterranean caverns of
+       Map 1C-v1.
+
+    2. **The East Half: The Overlook of Elen-Solaar ("Sunken Halls of the Star-Weavers"):**
+       The entire eastern flank of the map terminates in a vertiginous, 1,000-foot
+       sheer granite cliff face dropping away into the misty valley floor.
+
+       Far below in the emerald depths of the valley lie the half-submerged ancient
+       elven ruins of **Elen-Solaar** ("The Sunken Halls of the Star-Weavers")—concentric
+       marble plazas, submerged astronomical spires, and colossal elven stonework built
+       before the Shattering. Direct descent from the cliffs of Map 1D is impossible;
+       the eastern half of the map serves as a dramatic vista and overlook.
+
+    Core Objectives & Adventure Hooks:
+    1. **The Tactical High-Ground Assault:** Infiltrate or assault the high-altitude
+       Syndicate redoubt under glaring midday sun, neutralizing the crossbow lookouts
+       and marksmen.
+    2. **Plundering the Syndicate Hoard:** Seize the Syndicate's mountain loot caches,
+       weapon crates, and smuggling manifests at the cliffside hoist.
+    3. **The Subterranean Infiltration Route:** Enter Vey's Fortress covertly through
+       the smuggler cave opening, bypassing the front gatehouse of 1A-v3 to reach the
+       overgrown depths of Map 1C-v1.
+
+    --------------------------------------------------------------------------------
+    2. SPATIAL TOPOLOGY & WIDESCREEN WIREFRAME (68 × 44 TILES)
+    --------------------------------------------------------------------------------
+    Scale: 1 tile = 5 ft. Canvas Bounds: 68 × 44 tiles (17408 × 11264 px at 256 ppi).
+
+    ```text
+    [0,0]                                    [34,0]                                   [68,0]
+    +------------------------------------------+------------------------------------------+
+    | WEST: TACTICAL SUNLIT PASS & REDOUBT     | EAST: COSMETIC VALLEY OVERLOOK           |
+    |                                          |                                          |
+    |  [D01: Western Scree Approach]           |  [D05: The Sheer 1,000-ft Abyss]         |
+    |   - Steep ascending mountain track       |   - Vertical cliff drop-off              |
+    |   - Boulders, subalpine pines            |   - Drifting valley clouds and mist      |
+    |                                          |                                          |
+    |  [D02: The Syndicate Firing Line]        |  [D06: The Vista of Elen-Solaar]         |
+    |   - Timber breastworks, log barricades   |   - Visible far below in the valley:     |
+    |   - Daylight ranged ambush arena         |   - "The Sunken Halls of Star-Weavers"   |
+    |   - Heavy weapon racks & archer nests    |   - Flooded marble colonnades, spires    |
+    |                                          |   - IMPOSSIBLE TO DESCEND FROM MOUNTAIN  |
+    |  [D03: The Contraband Depot]             |                                          |
+    |   - Derrick crane & winch hoist          |                                          |
+    |   - Locked bullion & contraband chests   |                                          |
+    |                                          |                                          |
+    |  [D04: Smuggler Cave Tunnel Opening]     |                                          |
+    |   - Wide natural rock entrance           |                                          |
+    |   - Mouth opens West, leads East         |                                          |
+    |   - CONNECTS DIRECTLY TO MAP 1C-v1       |                                          |
+    +------------------------------------------+------------------------------------------+
+    [0,44]                                   [34,44]                                  [68,44]
+    ```
+
+    --------------------------------------------------------------------------------
+    3. ONE-SHOT SUITE INTEGRATION & CROSS-MAP CONNECTIVITY
+    --------------------------------------------------------------------------------
+    - **Mountain Spur (West Approach):** Branches off the road from Talon Outpost
+      before the 1A-v3 front gatehouse, climbing the scree slopes into D01.
+    - **Cave Tunnel to Map 1C-v1:** The cavern mouth provides direct access into the
+      northeastern cavern mouth of Map 1C-v1.
+    - **Southern Descent (Regional Composite `Set-1D-K--Set-2-Final-b`):** Continuing
+      south down the cliff switchbacks and through the ancient fortified curtain wall
+      and gatehouse (`1J`/`1K`) leads down into the undead-blighted **Harrowed Verge**
+      and the nearby ancient elven ruins of **Vael-Solaar**.
+  map_kind: tactical-grid
+  areas: []
+  transit_nexus_ids: []
+  wireframe_ascii: ''
+  cartographic_notes: The upper trail connects to the Talon Outpost spur and 1A-v3. The cavern mouth opens into 1C-v1. The southern switchback descends through the gorge curtain wall toward the Harrowed Verge and Vael-Solaar.

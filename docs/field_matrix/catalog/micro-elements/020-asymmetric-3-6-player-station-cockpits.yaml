@@ -1,0 +1,44 @@
+id: 20
+name: Give players different cockpit jobs
+technicalName: Asymmetric 3–6 Player Station Cockpits
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/020-asymmetric-3-6-player-station-cockpits.md
+aliases:
+- gunner
+- radar
+- engineer
+- seats
+- stations
+description: 'Splits 3–6 players into distinct real-time roles (gunners, radar, shields, engineering)
+  with asymmetric info. Pattern: Parallel role minigames, zero waiting.'
+howToUse: Use 1, 2 and 3 to switch gunner, radar and engineering on one keyboard. Radar reveals cloakers,
+  Q shields the relay and the engineering sequence heals it.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Relay Siege stations (radar/shield/hack)
+  workspacePath: src/games/relay-siege/sim.ts
+  entryPoints:
+  - triggerRadar
+  - triggerShield
+  - startHack
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/020-asymmetric-3-6-player-station-cockpits.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function setStation(n) { station = n; if (n === 3 && hack < 0) hack = 0; }
+chimera: []
+demos:
+- relay-siege
+- briarwatch

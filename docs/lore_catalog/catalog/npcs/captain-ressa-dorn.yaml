@@ -1,0 +1,102 @@
+schema_version: 2
+id: npc.severed-valleys.captain-ressa-dorn
+record_type: npc
+title: Captain Ressa Dorn
+aliases: []
+status: canon
+visibility: gm-only
+summary: Ressa captains a shallow-draft salvage boat on Blackwood's river and ferries goods when mud closes the roads.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Captain Ressa Dorn
+- captain
+- river captain and salvage pilot
+- Water Genasi
+- SV_095_Captain_Ressa_Dorn.png
+- Blackwood Basin Volume 1
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-captain-ressa-dorn
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 51: The Drowned Coast Echo > NPCs and Factions > Captain Ressa Dorn'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled to the rendered Agro 5e token on 2026-09-09.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Water Genasi
+  species_id: null
+  occupation: river captain and salvage pilot
+  narrative_roles:
+  - adventure NPC
+  - river captain and salvage pilot
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A Water Genasi woman with sea-green skin, flowing dark-teal hair, blue eyes, chainmail under a weathered navy coat, and a brass spyglass.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Ressa captains a shallow-draft salvage boat on Blackwood's river and ferries goods when mud closes the roads.
+knowledge:
+  public_facts:
+  - She knows submerged ruins, flood channels, and where river fog behaves like sea mist.
+  gm_only_facts:
+  - 'Ressa captains a shallow-draft salvage boat on Blackwood''s river and ferries goods when mud closes the roads. Tiller Turn: shift a vessel or adjacent allies 10 feet and grant advantage against falling or forced movement.'
+  secrets:
+  - She once followed Jonas's answering light and returned with barnacles from an ocean no map places nearby.
+presentation:
+  personality: Bold, practical, and uneasy on dry land for too long.
+  motivations:
+  - Fulfill the obligations of river captain and salvage pilot without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Brisk nautical commands; tells stories by landmarks and changes in water.
+  appearance: A Water Genasi woman with sea-green skin, flowing dark-teal hair, blue eyes, chainmail under a weathered navy coat, and a brass spyglass.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Water Genasi. Class/archetype: Fighter (Battle Master) / Rogue. CR 4; AC 18; HP 76; speed 30 ft.; PB +2. STR 18, DEX 12, CON 16, INT 11, WIS 14, CHA 12. Saves: Str +6, Con +5. Skills: Athletics +6, Intimidation +3, Perception +4. Traits: Second Wind; Action Surge (1/rest); Formation Fighter. Actions: Multiattack (2); martial weapon +6 (1d8+4); heavy crossbow +4 (1d10+2). Signature feature: Tiller Turn: shift a vessel or adjacent allies 10 feet and grant advantage against falling or forced movement. Languages: Common, Primordial. Token source: SV_095_Captain_Ressa_Dorn.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

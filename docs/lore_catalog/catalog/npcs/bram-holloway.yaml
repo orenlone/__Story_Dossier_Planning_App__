@@ -1,0 +1,98 @@
+schema_version: 2
+id: npc.severed-valleys.bram-holloway
+record_type: npc
+title: Bram Holloway
+aliases:
+- Waystation Thug Bram
+- Bram
+status: canon
+visibility: gm-only
+summary: Waystation highwayman and wagon barricade guard serving Toll-Boss Brannic Cole at the burned Old High Scarp Coach House in Blackthorne Hollow, Eagle's Nest frontier.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Bram Holloway
+- Bram
+- Waystation Thug
+- Eagle's Nest
+- Blackthorne Hollow
+- Thug
+- SV_080_Bram_Holloway_Wagon_Guard.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.brannic-cole
+- npc.severed-valleys.sergeant-vane
+- npc.severed-valleys.night-courier-nix
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Waystation Highwaymen (WT-02)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest supporting NPC addition
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical supporting NPC record for Bram Holloway.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Token SV_080_Bram_Holloway_Wagon_Guard.png backed. Voice model ID: 4d2d5e9f4bc143fead1901e892237fb8. Stationed at the WT-02 wagon barricades.'
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Highwayman, toll enforcer, barricade guard
+  narrative_roles:
+  - thug
+  - toll enforcer
+  - combatant
+  distinguishing_features:
+  - Rugged human thug in studded leather and fur-lined collar, scarred nose, carrying a heavy spiked mace and heavy crossbow.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Former high-pass wagon guard who deserted when trade convoys halted; joined Brannic Cole's crew to enforce tolls at Blackthorne Hollow.
+knowledge:
+  public_facts:
+  - Mans the overturned wagon barricade; levels his crossbow at travelers who hesitate to pay the 50 gp toll.
+  gm_only_facts:
+  - Assigned the duty of pulling the release pin on the gibbet winch if combat erupts, dropping Courier Nix into the mire.
+presentation:
+  personality: Cruel, opportunistic, easily frightened by powerful magic or heavy armor.
+  motivations:
+  - Squeeze travelers for easy coin and avoid getting posted to night cliff watch.
+  appearance: Burly mercenary leaning against an overturned freight cart, chewing tobacco and grinning maliciously.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Thug (CR 1/2, AC 11, HP 32, Pack Tactics, Multiattack with Mace, Heavy Crossbow).
+  stat_block_ids: []
+voice:
+  model_id: '4d2d5e9f4bc143fead1901e892237fb8'

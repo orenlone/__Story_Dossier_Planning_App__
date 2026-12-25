@@ -1,0 +1,64 @@
+schema_version: 2
+id: asset.severed-valleys.token-electric-rock-golem
+record_type: asset
+title: Token — Electric Rock Golem
+aliases:
+- SVB_026_Electric_Rock_Golem.png
+status: canon
+visibility: internal
+summary: A massive construct of fractured granite and agromantic slate surging with
+  crackling blue planar electricity.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Electric Rock Golem
+- Token — Electric Rock Golem
+- graphic token
+tags:
+- asset
+- token
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.electric-rock-golem
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_026_Electric_Rock_Golem.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Ingested into canonical Lore Catalog asset registry with solid black background.
+  notes: 'Original filename: Rock_Gollem.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_026_Electric_Rock_Golem.png
+  media_type: image/png
+  sha256: 7ddde792f38997c4ea19b72b12f0443857a6bc217bc3075e91d55182c134b759
+  byte_size: 1591904
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.electric-rock-golem
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

@@ -1,0 +1,128 @@
+schema_version: 2
+id: npc.severed-valleys.seraphina-veyl
+record_type: npc
+title: Seraphina Veyl
+aliases:
+- The Azure Censer
+status: canon
+visibility: gm-only
+summary: A stern, middle-aged human mystic in a pointed deep-indigo hood and silver-filigree
+  vestments who channels crackling pale-blue arcane mist from an ornate brass censer-jar.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Seraphina Veyl
+- The Azure Censer
+- mystic
+- censer-bearer
+- tempest mage
+- mist arcanist
+- SV_157_Seraphina_Veyl.png
+- unassigned
+tags:
+- npc
+- arcanist
+- mystic
+- token-backed
+- unassigned
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-seraphina-veyl
+conflict_ids: []
+source_references:
+- source_path: assets/tokens/npcs/SV_157_Seraphina_Veyl.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: SV_157_Seraphina_Veyl.png
+  evidence_kind: direct
+  notes: Canonical NPC token reassigned from duplicate Mist-Weaver token per operator
+    instruction.
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_157_Seraphina_Veyl.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: david
+  source: Operator-directed creation of an unassigned High Fantasy NPC for the second
+    Mist-Weaver token (renamed from SVB_018_Mist_Weaver.png to SV_157_Seraphina_Veyl.png)
+  created_or_acquired: '2026-10-12'
+  ownership_or_license: operator-authored setting material
+  source_asset_id: asset.severed-valleys.token-seraphina-veyl
+  transformations:
+  - Created as a canonical unassigned NPC record backed by SV_157_Seraphina_Veyl.png
+    (formerly SVB_018_Mist_Weaver.png) per operator instruction.
+  notes: Reserved in location.severed-valleys.unassigned for the operator's upcoming
+    High Fantasy region.
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Unassigned canonical NPC reserved for future High Fantasy region placement.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: High Fantasy mist-arcanist and storm-censer mystic
+  narrative_roles:
+  - arcane mystic
+  - ritualist and storm-mist channeler
+  - unassigned High Fantasy NPC
+  distinguishing_features:
+  - Stern, weathered face framed by a pointed deep-indigo hood and silver-filigree
+    academic robes.
+  - Luminous, pupil-less pale-blue eyes glowing with arcane stormlight.
+  - Carries an ornate smoking brass censer-jar in her right hand while weaving crackling
+    pale-blue mist and lightning in her left.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Currently held in the unassigned pool for placement in the upcoming
+    High Fantasy region.
+knowledge:
+  public_facts:
+  - She is a disciplined practitioner of condensed mist and storm-censer arcana.
+  - Her brass censer-jar stores pressurized aetheric vapor that she shapes into protective
+    wards or lightning-threaded fog.
+  gm_only_facts:
+  - Her sight is attuned to atmospheric ley-currents rather than ordinary light, allowing
+    her to perceive hidden bindings and invisible intruders within her censer's smoke.
+  secrets: []
+presentation:
+  personality: Severe, exacting, observant, and formal; speaks only after weighing
+    every word like measured incense.
+  motivations:
+  - Preserve ancient storm-and-vapor rites against reckless misuse.
+  - Chart unstable aetheric currents in the high sanctuaries.
+  voice_notes: Cool, resonant alto with the faint metallic chime of a swinging brass
+    censer.
+  appearance: A middle-aged human woman in a pointed deep-indigo hood and silver-embroidered
+    robes, with glowing pale-blue eyes, holding a smoking ornate brass censer-jar
+    in one hand and crackling blue arcane mist in the other.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Canonical Unassigned NPC dossier. Gender: woman; pronouns she/her.
+    Ancestry/species: Human. Class/archetype: Wizard / Sorcerer (Storm & Mist Arcanist).
+    CR 5; AC 15 (mage armor); HP 78; speed 30 ft.; PB +3. STR 10, DEX 14, CON 14,
+    INT 18, WIS 15, CHA 13. Saves: Int +7, Wis +5. Skills: Arcana +7, History +7,
+    Insight +5, Perception +5. Traits: Aetheric Sight (sees normally through fog,
+    smoke, and magical mist up to 60 ft.); Censer Ward (creatures of her choice within
+    10 ft. have resistance to lightning and thunder damage). Actions: Multiattack
+    (two Storm-Mist Bolts +7 to hit, range 120 ft., 3d8 lightning plus 1d8 cold damage);
+    Azure Censer Cloud (Recharge 5-6, 20-ft.-radius sphere of electrically charged
+    silver-blue mist within 60 ft., heavily obscured, hostile creatures starting turn
+    inside make DC 15 Con save or take 3d10 lightning damage and cannot take reactions).
+    Token source: SV_157_Seraphina_Veyl.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

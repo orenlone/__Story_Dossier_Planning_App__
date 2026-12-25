@@ -1,0 +1,207 @@
+schema_version: 2
+id: map.severed-valleys.1a-v3
+record_type: map
+title: 1A-v3
+aliases: []
+status: canon
+visibility: gm-only
+summary: "Guarded front gatehouse and intake chambers of Vey's Fortress, operated by hirelings of Vey's corrupt former friend alongside a concealed Syndicate specimen laboratory (Room 3), prison cells (Room 4), and routes to 1B-v1, 1C-v1, and 1D-v1."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.veys-dungeon
+area_ids: []
+keywords:
+- 1A-v3
+- "Vey's Dungeon"
+- "Vey's Fortress"
+- "Talon Outpost"
+tags:
+- map
+- maps
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.talon-outpost
+- faction.severed-valleys.veys-dungeon-syndicate
+- npc.severed-valleys.clerk-factor-orin
+- npc.severed-valleys.vespera-the-fox
+- npc.severed-valleys.scholar-lyra-vance
+- map.severed-valleys.1b-v1
+- map.severed-valleys.1c-v1
+- map.severed-valleys.1d-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/1/A/v3/1A-v3.synopsis
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Entire locked synopsis
+  evidence_kind: direct
+  notes: Reconciled with operator lore rulings on Vey's corrupt former friend upstairs and the covert Syndicate specimen lab.
+- source_path: C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
+  ingestion_batch_id: ingest-20261102-veys-fortress-and-idea-group
+  locator: Map 1A-v3
+  evidence_kind: direct
+  notes: Reconciled with operator lore rulings.
+- source_path: docs/logs/canon-decisions/decision-20261101-veys-dungeon-maps.md
+  ingestion_batch_id: ingest-20261101-veys-dungeon-maps
+  locator: Owner approval and controlling corrections
+  evidence_kind: operator-ruling
+  notes: Locks the supplied map information and records the owner's naming and connection decisions.
+claims: []
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/1/A/v3/1A-v3.synopsis
+  - C:/Work/DungeonDraft/Maps/docs/MAP_BACKSTORIES.md
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator-approved DungeonDraft map documents and lore rulings
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reconciled with operator lore rulings: upper business run by Vey's corrupt former friend; covert Syndicate specimen lab behind the barracks.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "The public map name is 1A-v3. Vey allowed one former friend to run a business out of the upper levels (1A-v3, 1B-v1) so long as they stayed upstairs; over the years the friend became corrupt and hired local thieves and mercenaries, while a few operatives of the low-profile Syndicate established a covert specimen lab in Room 3."
+map_data:
+  backstory: "Magister Aurel Vey allowed one former friend to run a trading business out of the upper chambers of Vey's Fortress beside the mountain road from Talon Outpost, so long as they stayed upstairs. Over the years, the friend became corrupt and hired local thieves and guards who now intercept valuable cargo and hold captives in the cells. Meanwhile, the covert Syndicate maintains a hidden specimen laboratory behind the barracks. Rescuing a captive or infiltrating the corrupt upstairs operation provides an immediate reason to enter."
+  synopsis: |
+    # STORY AND MAP SYNOPSIS: 1A-v3
+    ================================================================================
+    Map Identifier: 1A-v3
+    Working Title:  The Fortified Mountain Ingress & Under-Sanctum
+                    (Main Level — Intake Gate & VIP Rescue)
+    Project:        The Fallen Fortress of Wizard Vey (One-Shot Suite)
+    Canvas Scale:   35 tiles wide × 26 tiles high (175 × 130 ft)
+    Pixel Scale:    3500 × 2600 px (100 ppi reference) / 8960 × 6656 px (256 ppi master)
+    Palette:        Mountain Slate Masonry, Ashen Timber, Rusted Iron, Blood & Sludge
+    Status:         Completed Production Benchmark / Working Reference
+
+    --------------------------------------------------------------------------------
+    1. EXECUTIVE STORY & NARRATIVE SYNOPSIS
+    --------------------------------------------------------------------------------
+    High atop the Mount Vey spur east of Talon Outpost, Magister Aurel Vey allowed
+    one former friend to run a commercial enterprise out of the upper halls of Vey's
+    Fortress, provided they stayed upstairs. Over the years, that former friend grew
+    corrupt and hired local thieves and mercenaries, while a few operatives of a
+    low-profile criminal and occult Syndicate infiltrated the complex through the
+    rear pass (Map 1D-v1) and established a covert foothold behind the barracks.
+
+    The introductory adventure begins at nearby **Talon Outpost** (in *The Wayfarer's
+    Rest* inn and tavern). A hireling associate proposes an audacious heist: the
+    fortress upstairs operation is hiring perimeter guards, offering the perfect
+    pretext to gain authorized entry and rob the corrupt upper halls blind.
+
+    Ingress & Infiltration Vectors:
+    1. **The Formal Business Gate:** Total frontal aggression fails against the portcullis
+       and murder holes. Guards shout 'Go away!' to uninvited travelers, admitting only
+       those answering the security hiring call. Hired guards receive patrol tokens
+       granting freedom to explore common compound areas.
+    2. **The Guard Delivery Gate:** A merchant at Talon Outpost sells heavy carts of
+       smoked meats and high-proof mountain rum. Delivering these allows the party to
+       bribe, intoxicate, or bypass the delivery guards, entering through the service wing.
+    3. **The Prisoner Extraction & Escalation:** An important captive (Scholar Lyra Vance)
+       is locked in Room 4 (Holding Cells). Attempting an extraction breaks security cover,
+       triggers alarm bells, and summons garrison reinforcements.
+    4. **Fortress Lockdown Risk:** Severe alarms or violence eventually trip a lockdown,
+       slamming iron bulkheads shut and forcing intruders to descend into the deeper
+       subterranean levels (1C-v1) or fight through waves of guards.
+
+    Beyond the immediate hostage rescue, the fortress conceals deeper layers:
+    - Behind a concealed rotating stone door in Room 2 lies a hidden Syndicate research
+      laboratory (Room 3) containing an alchemical dissection slab and a glowing blue
+      Ceremorph Brain Jar, revealing covert trafficking in forbidden aberrations.
+    - Further south, a natural subterranean cavern breaks through the stone
+      masonry floor, where double stone doors pulse with cerulean light—the subterranean
+      ingress leading into the deeper sanctum of Magister Aurel Vey (Map 1C-v1).
+    - At the eastern end of the complex, a flight of broad stone stairs ascends
+      directly toward the upper trading halls and elemental boiler works (Map 1B-v1).
+
+    --------------------------------------------------------------------------------
+    2. SPATIAL TOPOLOGY & ARCHITECTURAL OVERVIEW
+    --------------------------------------------------------------------------------
+    Scale: 1 tile = 5 ft = 100 pixels (woxels: 256 per tile).
+    Canvas Bounds: x: 0..35 tiles (0..8960 woxels), y: 0..26 tiles (0..6656 woxels).
+
+    Spatial Flow:
+      [Exterior Canyon Trail / Zone 0] (North)
+                     │
+                     ▼
+      [Room 1: Guard Airlock & Armory] (Intake Checkpoint)
+                     │ (Iron Portcullis)
+                     ▼
+      [Room 2: Living Quarters & Mess] ──(Secret Seam)──> [Room 3: Specimen Lab]
+                     │                                           │
+                     ├────────────────(Hallway)──────────────────┘
+                     │
+             ┌───────┴────────────────────────┐
+             ▼                                ▼
+      [Room 4: Holding Cells]       [Room 5: Eastern Steps]
+             │ (Trapdoor / Passage)          │ (Stairs Ascending)
+             ▼                               ▼
+      [Subterranean Cave & Portal]  [To Map 1B-v1 (Upper Level)]
+             │
+             ▼
+      [To Map 1C-v1 (Overgrown Threshold)]
+
+    Key Chambers:
+    - Zone 0: Exterior Canyon Approach Gorge (y: 0..1536 woxels)
+      Sunlit alpine gorge carved between sheer granite bedrock, framed by pine trees
+      and mountain scrub. Stone stairs ascend south toward the fortified
+      entrance to Vey's Fortress. Tactical connection to exterior cliff trails (Map 1D-v1).
+
+    - Room 1: Fortified Guard Airlock & Armory (x: 2816..6144, y: 1536..2816 woxels)
+      Primary security checkpoint. Features a sentry desk with lanterns, armor stands,
+      stacked shields, leaning spears, wall-mounted weapon racks, water kegs, and an
+      eastern armory alcove. A heavy iron portcullis at the south wall controls access.
+
+    - Room 2: Living Quarters, Barracks & Mess/Larder (x: 1792..6144, y: 2816..4352 woxels)
+      The domestic garrison core. Divided into three distinct functional bays:
+      * Western Barracks: 5 single wooden bunks with matching dark footlockers.
+      * Central Mess: Heavy stone dining table, stools, bowls, and brass lantern.
+      * Eastern Larder & Kitchen: 6-person dining table, food preparation table with
+        hot stew pots, bread and vegetable baskets, grain sacks, and ale casks.
+      * Secret: A DC 15 Investigation check on the eastern wall reveals a concealed
+        stone door seam opening into Room 3.
+
+    - Room 3: Secret Specimen Archive & Laboratory (x: 6144..8192, y: 2816..4352 woxels)
+      A clandestine Syndicate occult workshop hidden from ordinary garrison guards.
+      Contains carved libram shelves, scattered research notes on Agromantic and planar
+      anatomy, an alchemical dissection slab with stained glassware, and a glowing blue
+      Ceremorph Brain Jar emitting an eerie bioluminescent radiance.
+
+    - Room 4: Holding Cells & Sump (x: 1024..3584, y: 4352..5888 woxels)
+      Reinforced detention wing. Contains 3 heavy iron cage cells with rusted bars,
+      manacles, skeletal remains, and the living VIP captive (Scholar Lyra Vance).
+
+    - Room 5: Eastern Steps / Upstairs Exit (x: 6144..8192, y: 4352..5000 woxels)
+      A wide corridor finished in dressed stone masonry with steps ascending eastward
+      toward an open landing leading directly into the upper trade halls of Map 1B-v1.
+
+    - Subterranean Cave & Ceremorph Portal (y: 5888..6656 woxels)
+      A dark natural limestone cavern reached via a curved southern corridor. Bedrock
+      walls open onto a threshold where heavy stone double doors radiate a
+      pulsing blue planar light, marking the gateway into Map 1C-v1.
+
+    --------------------------------------------------------------------------------
+    3. ONE-SHOT SUITE INTEGRATION & CROSS-MAP CONNECTIVITY
+    --------------------------------------------------------------------------------
+    - Exterior Ingress (Zone 0): Connects to the spur from Talon Outpost and the rear
+      cliff trail (Map 1D-v1).
+    - Upstairs Ascent (Room 5): Broad stone stairs connect to the western receiving
+      hall of Map 1B-v1 (Upper Level).
+    - Downstairs Descent (Cave Portal): Double stone doors connect directly into the
+      upper threshold (C01/C02) of Map 1C-v1.
+  map_kind: tactical-grid
+  areas: []
+  transit_nexus_ids: []
+  wireframe_ascii: ''
+  cartographic_notes: The eastern stairs ascend to 1B-v1. The southern cave portal leads to 1C-v1. The exterior approach connects to Talon Outpost and 1D-v1.

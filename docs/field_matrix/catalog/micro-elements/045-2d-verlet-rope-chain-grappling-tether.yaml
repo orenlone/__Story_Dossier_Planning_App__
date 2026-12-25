@@ -1,0 +1,55 @@
+id: 45
+name: Grab a rope and carry your swing
+technicalName: 2D Verlet Rope, Chain, Grappling & Tether Physics
+tier: B
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/045-2d-verlet-rope-chain-grappling-tether.md
+aliases:
+- grapple
+- momentum
+- Verlet
+- release
+description: 'Simulates grappling hooks, swamp vines, lassos, swinging chains, and boss tentacles rendered
+  on PIXI.SimpleRope. Pattern: 100-line constraint chain + SimpleRope.'
+howToUse: Choose Rope practice in Signal Runner. Enter the 293 px grab ring, swing right, and release
+  on cue. Compare speed before and after release.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Signal Runner pendulum rope grapple
+  workspacePath: src/games/signal-runner/sim.ts
+  entryPoints:
+  - toggleRope
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/045-2d-verlet-rope-chain-grappling-tether.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function ropeAdvance(s, input) {
+      for (let i=1;i<rope.length;i++) {
+        const r=rope[i], vx=(r.x-r.px)*.996, vy=(r.y-r.py)*.996;
+        r.px=r.x; r.py=r.y;
+        r.x+=vx+(i===rope.length-1?input*.72:0); r.y+=vy+1000*s*s;
+      }
+      for (let j=0;j<10;j++) for (let i=1;i<rope.length;i++) {
+        const a=rope[i-1], b=rope[i], dx=b.x-a.x, dy=b.y-a.y, d=Math.hypot(dx,dy);
+        const k=(d-rest)/Math.max(.01,d)*(i===1?1:.5);
+        if (i!==1) { a.x+=dx*k; a.y+=dy*k; }
+        b.x-=dx*k; b.y-=dy*k;
+      }
+      const r=rope.at(-1);
+      p.vx=clamp((r.x-p.x)/s,-420,420); p.vy=clamp((r.y-p.y)/s,-500,500);
+      p.x=r.x; p.y=r.y;
+    }
+chimera: []
+demos:
+- signal-runner

@@ -1,0 +1,67 @@
+schema_version: 2
+id: relationship.severed-valleys.1g-v1-connected-to-1h-v1
+record_type: relationship
+title: 1G-v1 ↔ 1H-v1
+aliases: []
+status: deprecated
+visibility: gm-only
+summary: G07's eastern threshold connects to H01. The source describes it as sealed;
+  Gatebreaker opens the route. This remains an intentional egress point.
+collection_ids:
+- severed-valleys
+location_ids: []
+area_ids: []
+keywords:
+- 1G-v1 ↔ 1H-v1
+tags:
+- deprecated-relationship
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: catalog/maps/1g-v1.yaml
+  ingestion_batch_id: ingest-20261101-veys-dungeon-maps
+  locator: map_data.synopsis and notes
+  evidence_kind: direct
+  notes: Maintained map connections include the owner's controlling C-G-H correction.
+- source_path: catalog/maps/1h-v1.yaml
+  ingestion_batch_id: ingest-20261101-veys-dungeon-maps
+  locator: map_data.synopsis and notes
+  evidence_kind: direct
+  notes: Maintained map connections include the owner's controlling C-G-H correction.
+claims: []
+relationship_type: connected-to
+subject_ids:
+- map.severed-valleys.1g-v1
+object_ids:
+- map.severed-valleys.1h-v1
+reciprocal: true
+reciprocal_type: connected-to
+start_event_id: null
+end_event_id: null
+point_of_view_id: null
+epistemic_status: objective
+details: G07's eastern threshold connects to H01. The source describes it as sealed;
+  Gatebreaker opens the route. This remains an intentional egress point.
+provenance:
+  source_type: operator-approved-source
+  source_paths:
+  - catalog/maps/1g-v1.yaml
+  - catalog/maps/1h-v1.yaml
+  ingestion_batch_ids:
+  - ingest-20261101-veys-dungeon-maps
+  creator: ''
+  source: Owner-approved map definitions and connection corrections
+  created_or_acquired: '2026-11-01'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Represented the supported connection using the existing relationship record type.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Superseded: 1G''s eastern portal is permanently sealed as a blast bulkhead;
+  dragon bone cave exit is unmapped and unused; 1H is no longer connected to 1G.'

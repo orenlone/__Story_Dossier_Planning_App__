@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-corbin-the-rat
+record_type: asset
+title: Token — Corbin The Rat
+aliases:
+- SV_161_Corbin_the_Rat.png
+status: canon
+visibility: internal
+summary: Accepted canonical NPC token for Corbin The Rat (Secret agent sent by the Mayor of Eagle's Nest to document the Syndicate's illegal weapon-hoarding.).
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Corbin The Rat
+- SV_161_Corbin_the_Rat.png
+- graphic token
+- Set 1 Vey Fortress
+- Talon Outpost
+- The Vael Chronicles
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.corbin-the-rat
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_161_Corbin_the_Rat.png
+  ingestion_batch_ids:
+  - ingest-20261111-batch-4-vael-chronicles-1
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Ingested into tektos-lite and Lore Catalog token libraries for The Vael Chronicles #1.
+  notes: 'Authoritative runtime filename: SV_161_Corbin_the_Rat.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_161_Corbin_the_Rat.png
+  media_type: image/png
+  sha256: 43de856ed1f64c59f6f0b8bc50f696ffe19b8a3c259bc593c8ffa868030fa6c4
+  byte_size: 6504433
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.corbin-the-rat
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

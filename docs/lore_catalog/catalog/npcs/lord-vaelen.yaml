@@ -1,0 +1,108 @@
+schema_version: 2
+id: npc.severed-valleys.lord-vaelen
+record_type: npc
+title: Lord Vaelen of the First Cairn
+aliases:
+- The Barrow Chieftain
+- Vaelen of the Heights
+- Lord Vaelen
+status: canon
+visibility: gm-only
+summary: Ancient First Age hero-chieftain who united the alpine peaks of Eagle's Nest; his sacred tumulus in Blackthorne Hollow anchors the mountain watershed and slumbers beneath the Bleeding Witching Tree.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Lord Vaelen of the First Cairn
+- Lord Vaelen
+- Barrow Chieftain
+- Eagle's Nest
+- Blackthorne Hollow
+- First Cairn
+- Bleeding Witching Tree
+- Ghost
+- Wight
+- SV_034_Arch_Agromancer_Ghost.png
+- SRD_007_Barrow_Wight.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.witch-elara-morn
+- npc.severed-valleys.dorrin-slatehand
+- npc.severed-valleys.brannic-cole
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Lord Vaelen of the First Cairn (WT-05B)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest regional reassignment
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical NPC record for Lord Vaelen of the First Cairn, alpine barrow spirit in Eagle's Nest.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Token SV_034_Arch_Agromancer_Ghost.png / SRD_007_Barrow_Wight.png backed. Voiceover audio suite fully generated in C:/Work/DungeonDraft/Maps/2/witch-tree/audio/Lord_Vaelen.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Undead / Ancient Alpine Human
+  species_id: null
+  occupation: First Age Clan Chieftain, Cairn-Guardian
+  narrative_roles:
+  - barrow boss
+  - ancestral patron / quest climax
+  - supernatural arbiter
+  distinguishing_features:
+  - Towering spectral figure in tarnished First Age bronze scale armor, bronze horned circlet, glowing pale eyes, carrying a notched bronze spear wrapped in silver mist.
+continuity:
+  current_status: undead
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Entombed millennia ago with the white acorn that took root in his breastplate and grew into the Bleeding Witching Tree. Awakened by iron taps piercing the wood and chisels striking the tomb lintel.
+knowledge:
+  public_facts:
+  - Entombed in the subterranean megalithic vault beneath the stone-ringed barrow mound in Blackthorne Hollow.
+  - Ancient legends in Eagle's Nest speak of the First Cairn that protects the mountain springs.
+  gm_only_facts:
+  - If appeased (taps drawn, bowls cleansed with pure spring water/silver, and oath spoken), bestows the *Cairn-Warden's Bronze Longspear*, his gold torque, and the *Heart-Amber*.
+  - Can command ancestral spectral mist to sweep across the hollow and eliminate surviving hostile bandits or cultists.
+  secrets:
+  - If the barrow is defiled or breached with iron and greed, his curse withers the alpine watershed for a century.
+presentation:
+  personality: Majestic, severe, ancient, bound by archaic honor codes; honors the First Cairn Oath immediately, but utterly ruthless to defilers.
+  motivations:
+  - Guard the sacred watershed of the mountain heights and return to undisturbed slumber once the barrow is cleansed.
+  voice_notes: Resonant, hollow, echoing sepulchral timbre; layered with reverberating ancestral authority.
+  appearance: Spectral chieftain hovering above a bronze-inlaid stone sarcophagus, surrounded by swirling pale green-silver mist.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Ghost (CR 4, AC 11, HP 45, Horrifying Visage DC 13, Possession DC 13) or Wight (CR 3, AC 14, HP 45, Life Drain, accompanied by 2 Barrow Skeletons).
+  stat_block_ids: []
+voice:
+  model_id: '61e2412d42f347a592ed8c514900c146'

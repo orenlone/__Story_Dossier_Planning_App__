@@ -1,0 +1,78 @@
+schema_version: 2
+id: creature.severed-valleys.static-shadow
+record_type: creature
+title: Static Shadow
+aliases:
+- Static Shadow
+status: canon
+visibility: gm-only
+summary: A shadow wraith that crackles with cold electric static, disrupting magical
+  lights and draining strength.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Static Shadow
+- undead
+- bestiary
+- SRD_008_Static_Shadow.png
+tags:
+- creature
+- undead
+- token-backed
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-static-shadow
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: authoring
+  source_paths: []
+  ingestion_batch_ids: []
+  creator: ''
+  source: Severed Valleys Bestiary
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations: []
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Token source: SRD_008_Static_Shadow.png (assets/tokens/beasts/SRD_008_Static_Shadow.png).'
+identity:
+  creature_kind: species
+  parent_creature_id: null
+  classification: undead
+  sapience_notes: Instinctual predator
+  distinguishing_features:
+  - Silhouette surrounded by blue sparks
+  - Distorts shadows
+  - Freezing touch
+ecology:
+  habitat_location_ids:
+  - location.severed-valleys.blackwood-basin
+  biome_tags:
+  - forest
+  - swamp
+  diet: Physical strength and heat.
+  behavior: Glides silently across floors, extinguishing torches and chilling blood.
+  society: Solitary
+  corruption_notes: Warped by necrotic fog.
+  harvested_material_item_ids: []
+mechanics:
+  system: dnd5e
+  dossier_status: complete
+  stat_block_references:
+  - 5e Core SRD
+  tactical_roles:
+  - striker
+  abilities:
+  - Darkvision 60ft
+  weaknesses:
+  - Radiant damage

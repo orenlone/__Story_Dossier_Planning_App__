@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-mara-vey
+record_type: asset
+title: Token — Sylvara Aeshyn
+aliases:
+- SV_125_Sylvara_Aeshyn.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Sylvara Aeshyn (Blackwood Basin — unrendered NPC). Visual evidence: Adult Wood Elf with deep umber skin, cropped silver-black curls, weathered search cloak, climbing rope, signal lantern, and a map marked with missing-person trails.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Sylvara Aeshyn
+- SV_125_Sylvara_Aeshyn.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.mara-vey
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_125_Sylvara_Aeshyn.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_125_Sylvara_Aeshyn.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_125_Sylvara_Aeshyn.png
+  media_type: image/png
+  sha256: 0c0dd536c4e7cfaf45d501de5cfb877523cea9c9a75afcbf946f57ae4bf4e257
+  byte_size: 5829402
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.mara-vey
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

@@ -1,0 +1,90 @@
+schema_version: 2
+id: location.severed-valleys.talon-outpost
+record_type: location
+title: "Talon Outpost"
+aliases:
+- "Eagle's Nest Outpost"
+- "Vael Outpost"
+- "The Outpost"
+status: canon
+visibility: gm-only
+summary: "A fortified frontier outpost governed by Eagle's Nest on the High Alpine road near Vey's Fortress, comprising a guardhouse, the Wayfarer's Rest inn and tavern, a smithy, and merchant stalls."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- "Talon Outpost"
+- "Eagle's Nest Outpost"
+- "Vael Outpost"
+- "The Wayfarer's Rest"
+tags:
+- settlement
+- alpine
+- veys-dungeon
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- location.severed-valleys.needlewash-gorge
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.elen-solaar
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator lore rulings naming Talon Outpost and defining its relation to Eagle's Nest and Vey's Fortress
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical location record for Talon Outpost (formerly Eagle's Nest Outpost / Vael Outpost) per operator ruling.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Named 'Talon Outpost' by operator ruling, replacing the working placeholder 'Eagle's Nest Outpost' / 'Vael Outpost'. It is one of several frontier outposts maintained by the regional government of Eagle's Nest and appears in the first Alpine products (51 x 34 map) as the primary staging settlement near Vey's Fortress. Because Talon Outpost's garrison patrols the main approach road, the Syndicate conducts most of its smuggling and occult operations through the back cliff pass (1D-v1) behind Vey's Fortress."
+geography:
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.eagles-nest
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.eagles-nest
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.veys-dungeon
+  - location.severed-valleys.elen-solaar
+  biomes:
+  - name: sub-alpine timberline shelf
+    role: primary
+    notes: Positioned below the high crags of Mount Vey along the road from Eagle's Nest.
+  access_notes: "Reached from Eagle's Nest via the High Alpine road across Needlewash Gorge; connects eastward past The Crossroads Stone to the front gatehouse of Vey's Fortress (1A-v3)."
+  spatial_notes: "Near Vey's Fortress and the deep valley of Elen-Solaar; hundreds of miles removed from Blackwood Basin."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids:
+  - concept.severed-valleys.shroud
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Active frontier outpost of Eagle's Nest with a guardhouse, inn and tavern (The Wayfarer's Rest), smithy, and merchants serving travelers near Vey's Fortress."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

@@ -1,0 +1,94 @@
+schema_version: 2
+id: npc-hireling.severed-valleys.malakor-cinder-vane
+record_type: npc-hireling
+title: Malakor Cinder Vane
+aliases:
+- Vane
+status: canon
+visibility: public
+summary: Tiefling infiltrator and arcane mechanic from the Basin's Vane line, specializing in precision clockwork calibrations, rapid spline dashes, and elemental neutralization.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Hireling
+- Tiefling
+- Rogue
+- Malakor Cinder Vane
+- companion hireling
+- SV_HIR_002_Malakor_Cinder_Vane.png
+tags:
+- npc-hireling
+- companion
+- hireling
+- token-backed
+- oakhaven
+- blackwood-basin
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-malakor-cinder-vane
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  pronouns: he/him
+  ancestry_or_species: Tiefling
+  species_id: null
+  occupation: Rogue (Thief) / Evoker Specialist
+  narrative_roles:
+  - Companion Hireling
+  - Expedition Specialist
+  distinguishing_features:
+  - "Crimson-bronze skin with subtle ember-glow vein tracery along his neck and forearms."
+  - "Swept-back obsidian horns tipped in worked bronze caps, sharp amber eyes."
+  - "Fitted dark leather duster lined with concealed lockpicks, calibrating spanners, and copper grounding wires."
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: 'Available for expedition contracts originating from Oakhaven and the Basin frontiers.'
+knowledge:
+  public_facts:
+  - "Known in Oakhaven as a reliable expedition companion available for contract."
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: "Cynical pragmatist with dry humor, laser-focused under pressure when disarming mechanical death-traps."
+  motivations:
+  - "Fulfilling expeditionary contracts with professional distinction."
+  - "Surviving the supernatural hazards of the Severed Valleys."
+  voice_notes: "Low, rapid tactical callouts, technical mechanical banter, stealth warnings."
+  appearance: "Slender, agile tiefling with dark swept horns and leather gear studded with precision brass instruments."
+mechanics:
+  system: 5e
+  dossier_status: complete
+  actor_notes: "Infiltrator and mobility specialist. Spline dashes across hazards, executes high-DC Sleight of Hand for calibrating gears and thrown knife switches, cargo line tethering, and ranged elemental shunts."
+  stat_block_ids: []
+provenance:
+  source_type: operator-authored
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261111-hireling-tokens-and-dossiers
+  creator: ''
+  source: Severed Valleys Companion Hirelings Dossier Register
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Fully articulated into canonical Lore Catalog npc-hireling schema with complete visual and behavioral dossiers.
+  notes: 'Canonical companion hireling record backed by token SV_HIR_002_Malakor_Cinder_Vane.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+
+voice:
+  model_id: 'NA'

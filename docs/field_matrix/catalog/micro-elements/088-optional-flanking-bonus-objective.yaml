@@ -1,0 +1,28 @@
+id: 88
+name: Add an optional high-risk flanking bonus objective
+technicalName: Optional Flanking Bonus Objective
+tier: B
+domain: game-flow
+track: headless-sim-sync
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/088-optional-flanking-bonus-objective.md
+overlapsWith:
+- 85
+overlapGuide: 'Feeds bonus score into #85 rank thresholds without gating main win conditions.'
+description: Secondary high-risk collectible (`Guild Signet +350` in the south `SERVICE PASSAGE`) tracked
+  separately in the recovered-items checklist so it rewards exploration and S-rank chasing without blocking
+  main extraction win conditions.
+howToUse: 'Flag bonus loot entries with `optional: true` so extraction readiness checks only mandatory
+  objectives while score and UI checklist display the bonus clearly.'
+code:
+- label: 2.0 reference (index.ts)
+  workspacePath: src/games/gilded-lock/areas/vault-room/index.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

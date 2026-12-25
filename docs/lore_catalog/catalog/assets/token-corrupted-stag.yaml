@@ -1,0 +1,63 @@
+schema_version: 2
+id: asset.severed-valleys.token-corrupted-stag
+record_type: asset
+title: Token — Corrupted Stag
+aliases:
+- SVB_003_Corrupted_Stag.png
+status: canon
+visibility: internal
+summary: Graphic token depicting an antlered valley stag warped by dark mist.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Token — Corrupted Stag
+- graphic token
+- severed-valleys-beasts
+tags:
+- asset
+- token
+- severed-valleys-beasts
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.corrupted-stag
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/beasts/SVB_003_Corrupted_Stag.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Standardized naming and ingested into canonical Lore Catalog asset registry.
+  notes: 'Original filename: SVB_003_Corrupted_Stag.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_003_Corrupted_Stag.png
+  media_type: image/png
+  sha256: 553106441b903e71f73d995fb9187d3eeb4915efc5088bbcb3f946c3b98b71a1
+  byte_size: 696894
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.corrupted-stag
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

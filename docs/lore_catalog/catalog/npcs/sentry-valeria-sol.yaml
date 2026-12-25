@@ -1,0 +1,56 @@
+schema_version: 2
+id: npc.severed-valleys.sentry-valeria-sol
+record_type: npc
+title: Sentry Valeria Sol
+aliases:
+- Sentry Valeria Sol
+status: canon
+visibility: internal
+summary: Sentry Valeria Sol — Sentry, checkpoint challenger, gate bar operator. in
+  Talon Outpost Southern Timber Gate.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Sentry Valeria Sol
+- SV_172_Sentry_Valeria_Sol.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-sentry-valeria-sol
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-sentry-valeria-sol
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Sentry Valeria Sol
+  lineage: Human Woman (she/her), valley recruit
+  occupation: Sentry, checkpoint challenger, gate bar operator.
+  location: Talon Outpost Southern Timber Gate
+  ancestry_or_species: Human (Latina)
+  pronouns: she/her
+appearance:
+  visual_description: Sentry, checkpoint challenger, gate bar operator. (Human Woman
+    (she/her), valley recruit). Depicted in token SV_172_Sentry_Valeria_Sol.png.
+personality:
+  traits: Watchful, nervous during fog, strictly obeys Sergeant Holt's standing orders.
+background:
+  history: Daughter of a sheep-farmer from the lower vales; joined the regional watch
+    for regular pay and warm rations.
+voice:
+  model_id: 27e9d5f4f44747d994bff6981fe1673e
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

@@ -1,0 +1,61 @@
+id: 27
+name: Queue hits and apply them in order
+technicalName: Staged Mutation Barriers & Declarative DAG Rules
+tier: B
+domain: engine-sync
+track: headless-sim-sync
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/027-staged-mutation-barriers-declarative.md
+aliases:
+- damage batching
+- staged mutation
+- rule graph
+- DAG
+description: 'Prevents double-hit bullet bugs and race conditions via staged queues, sync barriers, and
+  JSON rule DAGs. Pattern: Deferred vs immediate lifecycle sync.'
+howToUse: Shoot a power core and blast a wave. Sweep and hit marking run before the damage commit, then
+  drops and scores update in a fixed rule order. The order is hand-wired.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Relay Siege simulation step
+  workspacePath: src/games/relay-siege/sim.ts
+  entryPoints:
+  - stepRelaySiege
+  language: typescript
+  snippet: |
+    export function stepRelaySiege(state: RelaySiegeState, dt: number): SimEvent[] {
+      const events: SimEvent[] = [];
+      if (state.finished) {
+        state.particles.step(dt);
+        return events;
+      }
+
+      state.particles.step(dt);
+      if (state.feel.step(dt)) return events;
+
+      state.t += dt;
+      state.tickCount++;
+
+      if (state.drill.active) {
+        stepRollbackDrill(state, dt, events);
+        return events;
+      }
+
+      // Cooldowns & timers
+      state.turret.fireCooldown = Math.max(0, state.turret.fireCooldown - dt);
+      state.turret.overdriveTimer = Math.max(0, state.turret.overdriveTimer - dt);
+      state.turret.shieldTimer = Math.max(0, state.turret.shieldTimer - dt);
+      state.turret.shieldCooldown = Math.max(0, state.turret.shieldCooldown - dt);
+      state.turret.radarCooldown = Math.max(0, state.turret.radarCooldown - dt);
+    // ...
+chimera: []
+demos:
+- relay-siege

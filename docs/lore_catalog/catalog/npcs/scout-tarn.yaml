@@ -1,0 +1,95 @@
+schema_version: 2
+id: npc.severed-valleys.scout-tarn
+record_type: npc
+title: Scout Tarn
+aliases:
+- Tarn
+- Cliff Scout Tarn
+status: canon
+visibility: gm-only
+summary: Mountain cliff lookout serving Toll-Boss Brannic Cole, perched on the northern limestone crags above Blackthorne Hollow in the Eagle's Nest frontier.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Scout Tarn
+- Tarn
+- Eagle's Nest
+- Blackthorne Hollow
+- Cliff Lookout
+- Scout
+tags:
+- npc
+- eagles-nest
+- witch-tree
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.brannic-cole
+- npc.severed-valleys.sergeant-vane
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Cliff Lookouts (WT-06)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest supporting NPC addition
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical supporting NPC record for Scout Tarn.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: 'Stationed on the northern limestone bluff (+20 ft elevation) at WT-06. Voice model ID: e525e8bbd93e49d9bcdaae8987068037.'
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Mountain scout, cliff sharpshooter, early warning lookout
+  narrative_roles:
+  - scout
+  - sentry
+  - combatant
+  distinguishing_features:
+  - Wire-thin human man in mottled gray alpine camouflage cloak, hooded, eagle-feather fletched arrows in his quiver, longbow always nocked.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Former alpine sheep-tracker from the heights of Eagle's Nest recruited by Brannic Cole to provide early warning of approaching merchant caravans or magistrate patrols.
+knowledge:
+  public_facts:
+  - Spots travelers entering the northwest canyon gap long before they reach the waystation barricade.
+  gm_only_facts:
+  - Carries a brass signaling horn to alert the waystation if heavily armed parties attempt to bypass the toll-gate.
+presentation:
+  personality: Silent, observant, patient, reluctant to enter close-quarters melee.
+  motivations:
+  - Keep high ground, earn his share of toll silver, and avoid getting sniped.
+  appearance: Perched silently on a narrow limestone outcrop, blending seamlessly into the pale mountain rock.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Scout (CR 1/2, AC 13 with leather, HP 16, Longbow +4 to hit, 1d8+2 piercing, Shortsword).
+  stat_block_ids: []
+voice:
+  model_id: 'e525e8bbd93e49d9bcdaae8987068037'

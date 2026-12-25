@@ -1,0 +1,66 @@
+schema_version: 2
+id: asset.severed-valleys.token-shroud-warped-greatbeast
+record_type: asset
+title: Token — Shroud-Warped Greatbeast
+aliases:
+- SVB_023_Shroud_Warped_Greatbeast.png
+status: draft
+visibility: internal
+summary: Graphic token depicting Shroud-Warped Greatbeast in the Blackwood Basin token
+  set.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Shroud-Warped Greatbeast
+- Blackwood Basin token
+- graphic token
+tags:
+- asset
+- token
+- token-backed
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.shroud-warped-greatbeast
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - assets/tokens/SVB_023_Shroud_Warped_Greatbeast.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Agro 5e authoritative Blackwood Basin token library
+  created_or_acquired: null
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Copied byte-for-byte from the Agro 5e authoritative runtime token library; no
+    image transformation performed.
+  notes: 'Authoritative runtime filename: SVB_023_Shroud_Warped_Greatbeast.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SVB_023_Shroud_Warped_Greatbeast.png
+  media_type: image/png
+  sha256: 7403c3856a174d5c1906fdb7aac24817dd55da5aed0dcb1e40ec422d5bcb4a5e
+  byte_size: 1797102
+  width: 1024
+  height: 1024
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.shroud-warped-greatbeast
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

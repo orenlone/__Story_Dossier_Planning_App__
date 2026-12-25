@@ -1,0 +1,88 @@
+schema_version: 2
+id: asset.severed-valleys.token-pellin-quade
+record_type: asset
+title: Token — Pellin Quade
+aliases:
+- SV_067_Pellin_Quade_DFA_Gnome_Engineer.png
+- 61_Pellin_Quade_DFA_Gnome_Engineer.jpg
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Pellin Quade. Visual evidence:
+  A copper-brown rock gnome woman with a compact build, expressive rounded face, dark
+  curly hair, pointed gnome ears, white field shirt, leather harness, DFA medallion,
+  calipers, and an actively calibrated brass survey instrument.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Pellin Quade
+- department-of-forbidden-archaeology
+- graphic token
+- SV_067_Pellin_Quade_DFA_Gnome_Engineer.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-department-of-forbidden-archaeology
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.pellin-quade
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/61_Pellin_Quade_DFA_Gnome_Engineer.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 1c15b462110351a323de1612f7c556452b84591b19c59e9ff5579add8857119b'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/61_Pellin_Quade_DFA_Gnome_Engineer.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  - Replaced by an operator-rendered graphic matching the established gnome instrument
+    engineer; the superseded mismatched graphic is preserved externally as 102.png.
+  notes: 'Original filename: 61_Pellin_Quade_DFA_Gnome_Engineer.jpg. Original intake
+    SHA-256: 1c15b462110351a323de1612f7c556452b84591b19c59e9ff5579add8857119b.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_067_Pellin_Quade_DFA_Gnome_Engineer.png
+  media_type: image/png
+  sha256: 7c9b38fb2033dcd9d70029cd7a04e2e004e7fcb60b56a6acf68e5df157777284
+  byte_size: 5200476
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.pellin-quade
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

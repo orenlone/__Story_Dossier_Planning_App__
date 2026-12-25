@@ -1,0 +1,30 @@
+id: 120
+name: Open locked gates without mutating the underlying floor terrain
+technicalName: Dynamic Gate Overlay Cells (Separate from Base Floor)
+tier: A
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/120-dynamic-gate-overlay-cells-separate-from-base.md
+overlapsWith:
+- 89
+- 116
+overlapGuide: 'Dynamic barrier layer atop #116 base footprints; #89 secret doors extend this pattern with
+  1-square proximity discovery.'
+description: Stores closed gate cells in a separate overlay state from the permanent floor/wall grid.
+  Unlocking clears the gate overlay so movement, pathfinding, and sight raycasts immediately see an open
+  passage while preserving underlying floor acoustics.
+howToUse: 'Check `isGateBlocking(gx, gy)` inside movement/sight queries (with optional `ignoreGates` flag
+  for faction guards in #95).'
+code:
+- label: 2.0 reference (sim.ts)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

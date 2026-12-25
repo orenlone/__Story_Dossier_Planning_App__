@@ -1,0 +1,123 @@
+schema_version: 2
+id: npc.severed-valleys.della-voss
+record_type: npc
+title: Della Voss
+aliases:
+- Quartermaster Della Voss
+status: canon
+visibility: gm-only
+summary: Della controls Blackwood's reserve of Grave-Wax, route rope, lamp glass, food tins, and emergency trade goods.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Della Voss
+- Quartermaster Della Voss
+- quartermaster
+- Lantern quartermaster
+- Human
+- Blackwood Basin Volume 1
+- SV_079_Quartermaster_Della_Voss.png
+tags:
+- npc
+- group-oakhaven-governance-and-parish
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-della-voss
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Della Voss
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 6: The Arithmetic of Charity > NPCs and Factions > Della Voss'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 19: The Merchant of Memories > NPCs and Factions > Della Voss'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 66: The Manifestation of Bread > NPCs and Factions > Della Voss'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Lantern quartermaster
+  narrative_roles:
+  - quartermaster
+  - Lantern quartermaster
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A Black human woman with long braids, dark green-black cloak, work jewelry, and a calm, appraising gaze.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.lantern-bearers
+  relationship_ids:
+  - relationship.severed-valleys.voss-sisters
+  - relationship.severed-valleys.sava-and-lantern-team
+  event_ids: []
+  chronology_notes: Della controls Blackwood's reserve of Grave-Wax, route rope, lamp glass, food tins, and emergency trade goods.
+knowledge:
+  public_facts:
+  - Her issue records can reconstruct who truly traveled on a supposedly secret caravan.
+  gm_only_facts:
+  - 'Della controls Blackwood''s reserve of Grave-Wax, route rope, lamp glass, food tins, and emergency trade goods. Reserve Authority: produce one needed mundane expedition item or replace a broken lantern component once per scene.'
+  secrets:
+  - A sealed reserve contains wax collected from a death that has not yet happened.
+presentation:
+  personality: Private, exact, and fiercely fair about allocation.
+  motivations:
+  - Fulfill the obligations of Lantern quartermaster without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Quiet inventory language; asks who needs a thing before who requested it.
+  appearance: A Black human woman with long braids, dark green-black cloak, work jewelry, and a calm, appraising gaze.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Human. Class/archetype: Expert Sidekick. CR 1; AC 13; HP 27; speed 30 ft.; PB +2. STR 10, DEX 14, CON 12, INT 14, WIS 14, CHA 13. Saves: Dex +4, Wis +4. Skills: Insight +4, Investigation +4, Perception +4, one occupation skill +6. Traits: Canny Professional: expertise with the tools of the NPC''s occupation. Actions: Shortsword or staff +4 (1d6+2); Helpful Direction (bonus action, ally gains 1d4 on next check). Signature feature: Reserve Authority: produce one needed mundane expedition item or replace a broken lantern component once per scene. Languages: Common plus one language appropriate to family or profession. Token source: SV_079_Quartermaster_Della_Voss.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

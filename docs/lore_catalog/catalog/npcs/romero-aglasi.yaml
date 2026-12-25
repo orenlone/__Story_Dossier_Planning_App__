@@ -1,0 +1,111 @@
+schema_version: 2
+id: npc.severed-valleys.romero-aglasi
+record_type: npc
+title: Romero Aglasi
+aliases:
+- Living Ranger
+status: canon
+visibility: gm-only
+summary: Romero is an Ironwood Watch hunter who keeps the southern farms connected when washed-out roads isolate them.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Romero Aglasi
+- Living Ranger
+- ranger
+- living forest ranger
+- Human
+- Blackwood Basin Volume 1
+- SV_004_Romero_Aglasi.png
+tags:
+- npc
+- group-boundary-rangers-and-outskirts
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-romero-aglasi
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Romero Aglasi
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 26: The Predator’s Finger > NPCs and Factions > Romero Aglasi'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: living forest ranger
+  narrative_roles:
+  - ranger
+  - living forest ranger
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A tan, weathered man with long black hair and beard, green leathers, fur mantle, longbow, quiver, and practical forest gear.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.ironwood-watch
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Romero is an Ironwood Watch hunter who keeps the southern farms connected when washed-out roads isolate them.
+knowledge:
+  public_facts:
+  - He knows which farm families leave food caches for patrols and which tracks belong to desperate people rather than monsters.
+  gm_only_facts:
+  - 'Romero is an Ironwood Watch hunter who keeps the southern farms connected when washed-out roads isolate them. Rainline Shot: a marked target gains no cover from rain, foliage, or ordinary fog.'
+  secrets:
+  - He has quietly rerouted Watch patrols around an undocumented Shroud refugee camp.
+presentation:
+  personality: Dryly humorous, self-reliant, and suspicious of grand plans that ignore weather.
+  motivations:
+  - Fulfill the obligations of living forest ranger without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Warm low voice; tells short hunting stories instead of giving abstract advice.
+  appearance: A tan, weathered man with long black hair and beard, green leathers, fur mantle, longbow, quiver, and practical forest gear.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species: Human. Class/archetype: Ranger (Hunter). CR 4; AC 16; HP 68; speed 30 ft.; PB +2. STR 12, DEX 18, CON 14, INT 12, WIS 16, CHA 11. Saves: Dex +6, Wis +5. Skills: Nature +3, Perception +5, Stealth +6, Survival +7. Traits: Favored Terrain (Blackwood); Fogwise; Hunter''s Mark (3/day). Actions: Multiattack; longbow +6 (1d8+4); paired blades +6 (1d6+4). Signature feature: Rainline Shot: a marked target gains no cover from rain, foliage, or ordinary fog. Languages: Common plus one language appropriate to family or profession. Token source: SV_004_Romero_Aglasi.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

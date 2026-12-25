@@ -1,0 +1,80 @@
+schema_version: 2
+id: location.severed-valleys.needlewash-gorge
+record_type: location
+title: "Needlewash Gorge"
+aliases:
+- "The Needlewash"
+status: canon
+visibility: gm-only
+summary: "A deep, wind-scoured chasm in the massive Alpine mountain range below Eagle's Nest, spanned by the High Alpine road leading toward Talon Outpost and Vey's Fortress."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- "Needlewash Gorge"
+- "Eagle's Nest"
+- "Alpine"
+tags:
+- area
+- alpine
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- location.severed-valleys.talon-outpost
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator lore rulings on Needlewash Gorge and the Eagle's Nest road network
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical location record for Needlewash Gorge per operator ruling.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "A major gorge in the Alpine mountain range between Eagle's Nest and Talon Outpost."
+geography:
+  location_kind: area
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.eagles-nest
+  - location.severed-valleys.talon-outpost
+  biomes:
+  - name: alpine chasm
+    role: primary
+    notes: Deep mountain gorge below Eagle's Nest.
+  access_notes: "Crossed by the High Alpine road descending from Eagle's Nest to Talon Outpost."
+  spatial_notes: "Situated in the Alpine range between Eagle's Nest and Talon Outpost."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids: []
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Deep mountain gorge traversed by the high road between Eagle's Nest and Talon Outpost."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

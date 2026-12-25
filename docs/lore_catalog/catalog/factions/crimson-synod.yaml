@@ -1,0 +1,90 @@
+schema_version: 2
+id: faction.severed-valleys.crimson-synod
+record_type: faction
+title: The Crimson Synod
+aliases: []
+status: canon
+visibility: gm-only
+summary: A coercive anti-magic religious movement operating cells and checkpoints
+  in Blackwood Basin while seeking legal authority it does not currently possess in
+  Oakhaven.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- The Crimson Synod
+tags:
+- faction
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.blackwood-basin-world-setting-source
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+- manuscript.severed-valleys.hemingway-severed-valleys
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: THE FACTIONS
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Crimson Synod Inquisitors & Zealots
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire supporting manuscript
+  evidence_kind: direct
+  notes: Supporting or comparison evidence; higher-authority reconciled lore controls
+    the structured summary.
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/blackwood-basin-world-setting-source.md
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  - manuscripts/sources/adventures/hemingway-severed-valleys.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Organization completed for Blackwood Basin Volume 1 on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  faction_kind: religious order
+  public_description: A coercive anti-magic religious movement operating cells and
+    checkpoints in Blackwood Basin while seeking legal authority it does not currently
+    possess in Oakhaven.
+  symbols: []
+organization:
+  leader_ids:
+  - npc.severed-valleys.crimson-synod-high-inquisitor
+  parent_faction_id: null
+  branch_faction_ids: []
+  territory_location_ids:
+  - location.severed-valleys.blackwood-basin
+  goals: []
+  doctrines:
+  - The Shroud is divine judgment.
+  methods:
+  - Inquisition
+  - Witch-hunting
+  - Destruction of forbidden excavations
+  organization_notes: ''

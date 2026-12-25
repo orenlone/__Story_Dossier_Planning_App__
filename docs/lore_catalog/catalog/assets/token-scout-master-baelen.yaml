@@ -1,0 +1,83 @@
+schema_version: 2
+id: asset.severed-valleys.token-scout-master-baelen
+record_type: asset
+title: Token — Scout Master Baelen
+aliases:
+- SV_042_Scout_Master_Baelen_Outskirt_Boundary_Rangers.png
+- SV_030_Rangers.png
+status: canon
+visibility: internal
+summary: 'Accepted Blackwood Basin Volume 1 token for Scout Master Baelen. Visual
+  evidence: A Black human man with close-cropped hair and beard, a deep green hood,
+  layered ranger leathers, and a longbow.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Scout Master Baelen
+- boundary-rangers-trappers-and-outskirts
+- graphic token
+- SV_042_Scout_Master_Baelen_Outskirt_Boundary_Rangers.png
+- Blackwood Basin Volume 1
+tags:
+- asset
+- token
+- group-boundary-rangers-and-outskirts
+- blackwood-basin
+- volume-1
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.scout-master-baelen
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/SV_030_Rangers.png
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: e565be5b16c683194638e2ab2f8d99ae88101afada808fd142bc247b4cd494cc'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/SV_030_Rangers.png
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  - Visual subject description and authoritative checksum reconciled on 2026-09-10;
+    image bytes were not altered.
+  notes: 'Original filename: SV_030_Rangers.png. Original intake SHA-256: e565be5b16c683194638e2ab2f8d99ae88101afada808fd142bc247b4cd494cc.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_042_Scout_Master_Baelen_Outskirt_Boundary_Rangers.png
+  media_type: image/png
+  sha256: e565be5b16c683194638e2ab2f8d99ae88101afada808fd142bc247b4cd494cc
+  byte_size: 1794907
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.scout-master-baelen
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

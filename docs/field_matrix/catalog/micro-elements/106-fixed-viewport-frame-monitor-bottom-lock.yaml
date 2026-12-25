@@ -1,0 +1,33 @@
+id: 106
+name: Lock a borderless viewport 10px from menus and 100px above monitor bottom
+technicalName: Fixed Viewport Frame & Monitor-Bottom Lock (10px Pad / 100px Reserve)
+tier: A
+domain: vtt-presentation
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/106-fixed-viewport-frame-monitor-bottom-lock-10px.md
+overlapsWith:
+- 76
+- 81
+- 107
+- 112
+overlapGuide: 'Exact viewport box geometry inside #76 safe-zone layout. Decouples monitor viewport size
+  from map dimensions so #81 Follow Cam, #107 initial framing, and #112 wheel zoom always stay inside
+  zero-scroll bounds.'
+description: Pins the borderless viewport top and left edges `10px` away from the fixed top and left menus
+  and locks its bottom edge `100px` above the bottom of the monitor (`h-screen overflow-hidden pb-[100px]`),
+  eliminating full-page scrollbars regardless of active map dimensions or zoom level.
+howToUse: Wrap the shell in `h-screen overflow-hidden`, give the stage wrapper `pt-[10px] pl-[10px] pb-[100px]`,
+  and size the canvas backing buffer to that container via `ResizeObserver`.
+code:
+- label: 2.0 reference (ArcadeShell.tsx)
+  workspacePath: src/shell/ArcadeShell.tsx
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

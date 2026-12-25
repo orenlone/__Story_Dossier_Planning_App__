@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.vault-warden-berren-voss
+record_type: npc
+title: Vault Warden Berren Voss
+aliases:
+- Vault Warden Berren Voss
+status: canon
+visibility: internal
+summary: 'Vault Warden Berren Voss — Chief guardian of Sula Vahn''s gold vault and star-iron lockboxes. in Map 1B-v1, Room B02 (Vault Antechamber & Iron Door).'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Vault Warden Berren Voss
+- SV_181_Vault_Warden_Berren_Voss.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-vault-warden-berren-voss
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-vault-warden-berren-voss
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Vault Warden Berren Voss
+  lineage: 'Mountain Dwarf Man (he/him), plate armor & iron tower shield'
+  occupation: 'Chief guardian of Sula Vahn''s gold vault and star-iron lockboxes.'
+  location: 'Map 1B-v1, Room B02 (Vault Antechamber & Iron Door)'
+appearance:
+  visual_description: 'Chief guardian of Sula Vahn''s gold vault and star-iron lockboxes. (Mountain Dwarf Man (he/him), plate armor & iron tower shield). Depicted in token SV_181_Vault_Warden_Berren_Voss.png.'
+personality:
+  traits: 'Taciturn, unbribable, immovable as stone; treats the vault key hanging from his gorget as an extension of his own pulse.'
+background:
+  history: 'Hired directly by Sula Vahn ten years ago with an ironclad contract. Believes honor lies in keeping the vault door shut against everyone, regardless of who rules upstairs.'
+voice:
+  model_id: '7a18a1851d2649108c48ec9f2c80eb2c'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

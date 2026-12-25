@@ -1,0 +1,84 @@
+schema_version: 2
+id: location.severed-valleys.elen-solaar
+record_type: location
+title: "Elen-Solaar"
+aliases:
+- "The Sunken Halls of the Star-Weavers"
+- "Ruins of Elen-Solaar"
+status: canon
+visibility: gm-only
+summary: "Ancient sunken elven ruins ('The Sunken Halls of the Star-Weavers') lying in the deep, mist-shrouded valley floor below the cliffs of Vey's Fortress."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.severed-valleys
+area_ids: []
+keywords:
+- "Elen-Solaar"
+- "Sunken Halls of the Star-Weavers"
+- "elven ruins"
+tags:
+- location
+- alpine
+- elven-ruins
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.veys-dungeon
+- location.severed-valleys.talon-outpost
+- location.severed-valleys.vael-solaar
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator lore rulings on Elen-Solaar and the Alpine elven ruins
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical location record for the ancient elven valley ruins of Elen-Solaar per operator ruling.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Elen-Solaar ('The Sunken Halls of the Star-Weavers') is an ancient elven ruin complex situated in the deep valley below Vey's Fortress."
+geography:
+  location_kind: location
+  parent_location_id: location.severed-valleys.severed-valleys
+  child_location_ids: []
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.veys-dungeon
+  - location.severed-valleys.talon-outpost
+  biomes:
+  - name: mist-choked mountain valley
+    role: primary
+    notes: Deep chasm floor beneath the high crags of Mount Vey.
+  access_notes: "Overlooked by the western cliffs and bridge-spans approaching Vey's Fortress."
+  spatial_notes: "Located in the deep valley below Vey's Fortress."
+population:
+  resident_ids: []
+  creature_ids: []
+  faction_ids: []
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids:
+  - concept.severed-valleys.shroud
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Sunken, mist-shrouded ancient elven ruins in the deep valley below Vey's Fortress."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

@@ -1,0 +1,35 @@
+id: 65
+name: Move thousands of particles on the GPU
+technicalName: Massive GPU Particle Pipelines (WebGPU / WebGL2)
+tier: C
+domain: shaders-visuals
+track: standalone-shader
+coverage: Conditional
+foundryCompat: not-compatible-with-foundry
+platforms:
+- standalone
+sourceDoc: catalog/elements/065-massive-gpu-particle-pipelines-webgpu.md
+foundryNote: WebGL2 Transform Feedback / WebGPU compute particle pipelines bypass Foundry's PIXI renderer
+  and have inconsistent browser/GPU support in VTT tables.
+overlapsWith:
+- 3
+- 12
+overlapGuide: 'For 100k+ GPU-simulated particles in Standalone builds. On Foundry and Owlbear, use #3
+  pooled particles and #12 region-masked scene particles.'
+aliases:
+- WebGL2
+- transform feedback
+- GPU compute
+description: 'Updates particles purely on GPU via WebGL2 Transform Feedback / ping-pong float textures
+  or WebGPU compute. Pattern: 1M+ colliding particles, 0 CPU readback.'''
+howToUse: Do not select for Foundry VTT builds (WebGL2 Transform Feedback / WebGPU compute particle pipelines
+  bypass Foundry's PIXI renderer and have inconsistent browser/GPU support in VTT tables.). Use in standalone
+  builds when appropriate.
+portabilityNotes: WebGL2 Transform Feedback / WebGPU compute particle pipelines bypass Foundry's PIXI
+  renderer and have inconsistent browser/GPU support in VTT tables.
+code:
+- label: Catalog spec (065-massive-gpu-particle-pipelines-webgpu.md)
+  workspacePath: catalog/elements/065-massive-gpu-particle-pipelines-webgpu.md
+  entryPoints: []
+chimera: []
+demos: []

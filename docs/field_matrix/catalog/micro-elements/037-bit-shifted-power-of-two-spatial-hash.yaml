@@ -1,0 +1,37 @@
+id: 37
+name: Put moving objects in power-of-two cells
+technicalName: Bit-Shifted Power-of-Two Spatial Hash
+tier: C
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: superseded
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/037-bit-shifted-power-of-two-spatial-hash.md
+foundryNote: 'Compatible with Foundry, but superseded by #36 which parameterizes arbitrary cell sizes
+  and world dimensions (51×33+ safe) without fixed bit-shift ceilings.'
+overlapsWith:
+- 36
+- 38
+- 39
+overlapGuide: 'Shares 2D spatial hashing with #36 and #38. Always default to #36 in new games; only consult
+  #37 if hand-tuning power-of-two (64px) bit-shift hot paths.'
+aliases:
+- bit shift
+- broad phase
+- 64 pixel cells
+description: 'Fast O(1) 2D spatial lookup using power-of-two bit shifts and non-discarded bucket pools.
+  Pattern: Bit-shift cell math + pooled buckets.'''
+howToUse: 'Prefer #36 for new builds. Shares 2D spatial hashing with #36 and #38. Always default to #36
+  in new games; only consult #37 if hand-tuning power-of-two (64px) bit-shift hot paths.'
+portabilityNotes: 'Compatible with Foundry, but superseded by #36 which parameterizes arbitrary cell sizes
+  and world dimensions (51×33+ safe) without fixed bit-shift ceilings.'
+code:
+- label: Catalog spec (037-bit-shifted-power-of-two-spatial-hash.md)
+  workspacePath: catalog/elements/037-bit-shifted-power-of-two-spatial-hash.md
+  entryPoints: []
+chimera: []
+demos: []

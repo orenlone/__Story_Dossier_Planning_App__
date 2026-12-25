@@ -1,0 +1,121 @@
+schema_version: 2
+id: npc.severed-valleys.echo-knight-soldier
+record_type: npc
+title: Echo Knight Tal-3
+aliases:
+- Echo Knight Soldier
+status: canon
+visibility: gm-only
+summary: Tal-3 is a reusable but increasingly self-aware combat echo bound to an old
+  Blackwood defense node.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.reliquary-road
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Echo Knight Soldier
+- Agromantic combat projection
+- Echo Knight Tal-3
+- Human (Agromantic echo)
+- Blackwood Basin Volume 1
+- SV_033_Echo_Knight.png
+tags:
+- npc
+- group-silver-stag-and-spectral-patrols
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids:
+- asset.severed-valleys.token-echo-knight-soldier
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: Echo Knight Soldier
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/lore/npc-bestiary-lore-compilation-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed
+    on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed
+  appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human (Agromantic echo)
+  species_id: null
+  occupation: Agromantic combat projection
+  narrative_roles:
+  - Agromantic combat projection
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A hooded, fully armored blue-and-silver warrior with a cyan energy blade and a
+    body formed from cold projected light.
+continuity:
+  current_status: active spectral existence
+  home_location_id: location.severed-valleys.blackwood-basin
+  current_location_id: location.severed-valleys.blackwood-basin
+  faction_ids:
+  - faction.severed-valleys.agromancers
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Tal-3 is a reusable but increasingly self-aware combat echo bound
+    to an old Blackwood defense node.
+knowledge:
+  public_facts:
+  - He can hold a chokepoint indefinitely while the node retains power.
+  gm_only_facts:
+  - 'Tal-3 is a reusable but increasingly self-aware combat echo bound to an old Blackwood
+    defense node. Echo Step: teleport 30 feet between visible ward marks as a bonus
+    action.'
+  secrets:
+  - He remembers dying as three different people and cannot determine which memory
+    is original.
+presentation:
+  personality: Obedient, curious, and distressed by orders without an identified beneficiary.
+  motivations:
+  - Fulfill the obligations of Agromantic combat projection without sacrificing Blackwood
+    residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Formal third-person status reports that become personal under stress.
+  appearance: A hooded, fully armored blue-and-silver warrior with a cyan energy blade
+    and a body formed from cold projected light.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: man; pronouns he/him. Ancestry/species:
+    Human (Agromantic echo). Class/archetype: Fighter (Echo Knight). CR 5; AC 16;
+    HP 85; speed 0 ft., fly 40 ft. (hover); PB +3. STR 10, DEX 18, CON 16, INT 14,
+    WIS 16, CHA 18. Saves: Dex +7, Wis +6, Cha +7. Skills: Perception +6, Stealth
+    +7. Traits: Incorporeal Movement; Spectral Nature; Oathbound Persistence. Actions:
+    Multiattack (2); spectral weapon +7 (2d8+4 force); Frightful Glare DC 15. Signature
+    feature: Echo Step: teleport 30 feet between visible ward marks as a bonus action.
+    Languages: Common plus one language appropriate to family or profession. Token
+    source: SV_033_Echo_Knight.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

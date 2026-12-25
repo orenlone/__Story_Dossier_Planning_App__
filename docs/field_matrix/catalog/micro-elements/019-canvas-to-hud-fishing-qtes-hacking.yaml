@@ -1,0 +1,55 @@
+id: 19
+name: Run a catch bar or button sequence
+technicalName: Canvas-to-HUD Fishing, QTEs, Hacking & Highscores
+tier: B
+domain: foundry-modules
+track: foundry-pattern
+coverage: Stand-in
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/019-canvas-to-hud-fishing-qtes-hacking.md
+aliases:
+- fishing
+- hacking
+- high scores
+- timing minigame
+description: 'Pairs board interaction with timed catch bars, competitive QTEs, GM-vs-player hacking, and
+  leaderboards. Pattern: Canvas click launches reflex HUD.'
+howToUse: Try Catch bar for three timed catches or Beat strip for QTEs. Relay Siege has the engineering
+  arrow hack. Completed runs save local best scores when storage is available.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Catch bar timing trigger
+  workspacePath: src/games/signal-runner/sim.ts
+  entryPoints:
+  - triggerCatch
+- label: Reference snippet (from catalog spec)
+  workspacePath: catalog/elements/019-canvas-to-hud-fishing-qtes-hacking.md
+  entryPoints: []
+  language: javascript
+  snippet: |
+    function music() {
+      if (mode === "course") return;
+      if (api.sound.enabled) {
+        const now=api.sound.ac.currentTime;
+        if (source!==api.sound.ac) {
+          source=api.sound.ac;
+          beatEpoch=now+beatOrigin-t;
+          scheduled=Math.max(0,Math.ceil((t-beatOrigin)/tempo));
+        }
+        while (scheduled<tune.length && beatEpoch+scheduled*tempo < now+.13) {
+          const when=beatEpoch+scheduled*tempo;
+          if (when>=now) api.sound.tracker(scheduled,when,tempo);
+          scheduled++;
+        }
+      } else if (beatEpoch!==null) { beatEpoch=null; source=null; }
+    }
+chimera: []
+demos:
+- signal-runner

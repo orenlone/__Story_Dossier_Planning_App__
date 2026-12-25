@@ -1,0 +1,73 @@
+schema_version: 2
+id: asset.severed-valleys.token-ash-ghost-remnant
+record_type: asset
+title: Token — Ash-Ghost Remnant
+aliases:
+- SV_058_Ash_Ghost_Remnant.png
+- 52_Ash_Ghost_Remnant.jpg
+status: draft
+visibility: internal
+summary: Graphic token depicting Ash-Ghost Remnant.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.ashen-wastes
+area_ids: []
+keywords:
+- Ash-Ghost Remnant
+- coastal-ashen-and-fiend-antagonists
+- graphic token
+tags:
+- asset
+- token
+- group-coastal-ashen-and-antagonists
+canon_dependencies: []
+related_ids:
+- creature.severed-valleys.ash-ghost-remnant
+source_manuscripts:
+- manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: dump/npc-tokens-workspace/tokens/52_Ash_Ghost_Remnant.jpg
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: entire image
+  evidence_kind: direct
+  notes: 'Original intake SHA-256: 2bbbd3a1ad742c909d134707032c800a397a58bc50bf8403f76a22470bca317d'
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - dump/npc-tokens-workspace/tokens/52_Ash_Ghost_Remnant.jpg
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied graphic-token intake
+  created_or_acquired: null
+  ownership_or_license: unknown
+  source_asset_id: null
+  transformations:
+  - Renamed descriptively and moved into a semantic lore-group folder; image bytes
+    were not altered.
+  notes: 'Original filename: 52_Ash_Ghost_Remnant.jpg. Original intake SHA-256: 2bbbd3a1ad742c909d134707032c800a397a58bc50bf8403f76a22470bca317d.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/beasts/SV_058_Ash_Ghost_Remnant.png
+  media_type: image/jpeg
+  sha256: 2bbbd3a1ad742c909d134707032c800a397a58bc50bf8403f76a22470bca317d
+  byte_size: 968607
+  width: 1088
+  height: 1088
+  duration_seconds: null
+usage:
+  subject_ids:
+  - creature.severed-valleys.ash-ghost-remnant
+  manuscript_ids:
+  - manuscript.severed-valleys.npc-bestiary-lore-compilation-source
+  allowed_transformations: []
+  publication_restrictions:
+  - No runtime or publication target is currently assigned.
+  derivative_asset_ids: []

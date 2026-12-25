@@ -1,0 +1,103 @@
+schema_version: 2
+id: npc.severed-valleys.sergeant-vane
+record_type: npc
+title: Sergeant Vane
+aliases:
+- Vane
+- Sergeant Vane the Deserter
+status: canon
+visibility: gm-only
+summary: Grizzled veteran heavy infantryman and deserter from the Eagle's Nest 3rd Frontier Garrison, guarding the cellar steps and wagon barricades at the burned coaching inn in Blackthorne Hollow.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Sergeant Vane
+- Vane
+- Eagle's Nest
+- Blackthorne Hollow
+- 3rd Frontier Garrison
+- Veteran
+- SV_042_Quartermaster_Hobb.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.brannic-cole
+- npc.severed-valleys.oren-dask
+- npc.severed-valleys.dorrin-slatehand
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Sergeant Vane (WT-02)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest regional reassignment
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical NPC record for Sergeant Vane, deserter guard in Blackthorne Hollow.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Token SV_042_Quartermaster_Hobb.png (or SV_190) backed. Voiceover audio suite fully generated in C:/Work/DungeonDraft/Maps/2/witch-tree/audio/Sergeant_Vane.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Deserter heavy infantryman, cellar stairs sentinel
+  narrative_roles:
+  - veteran guard
+  - combatant
+  - tactical informant
+  distinguishing_features:
+  - Broad-shouldered human soldier with heavy gray stubble, scarred left cheek, and a pronounced limp from an old musket-ball wound in his knee.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Marched fourteen winters under the Eagle's Nest Frontier Banner before deserting with Brannic Cole's cohort to claim the toll-gate at Blackthorne Hollow.
+knowledge:
+  public_facts:
+  - Guards the southeast stone stairwell leading into the waystation root cellar; prevents unauthorized access.
+  - Warns travelers about the treacherous purple peat bog and the water-vipers lurking within it.
+  gm_only_facts:
+  - Helped kidnap Dorrin Slatehand from the High Scarp quarry road on Witch Elara's behalf.
+  - Senses oncoming weather and occult surges through the lead ball embedded in his shattered knee.
+  secrets:
+  - Deeply uneasy about the knocking heard from the barrow mound across the hollow at midnight.
+presentation:
+  personality: Gruff, vigilant, disciplined despite his deserter status, weary of high-pass warfare.
+  motivations:
+  - Protect the cellar loot and survive without having to face another high-altitude military campaign.
+  voice_notes: Deep, raspy military drill cadence; guttural and unyielding when challenged.
+  appearance: Wears battered splint-and-chain armor, heavy iron round shield, and notched longsword.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Veteran (CR 3, AC 17 with splint, HP 58, Multiattack with Longsword and Shortsword, Heavy Crossbow).
+  stat_block_ids: []
+voice:
+  model_id: '55ffecccde054d6fab29d18966d152dc'

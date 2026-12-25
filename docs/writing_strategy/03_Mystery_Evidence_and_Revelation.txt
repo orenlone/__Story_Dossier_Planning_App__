@@ -1,0 +1,32 @@
+WHITE PAPER 03 — MYSTERY, EVIDENCE, AND REVELATION
+Reconstructed working draft | 2026-11-01
+
+ROLE
+Make investigation and discovery credible and playable when they are relevant to an adventure. This paper does not require mysteries or twists in every concept.
+
+INSTRUCTIONS
+1. Keep distinct: (a) what can be observed; (b) what NPCs or PCs believe it means; (c) evidence they can obtain; (d) conclusions the evidence supports; (e) facts the GM knows; and (f) questions still open. An NPC's theory is not canon merely because it is stated.
+2. Attach important evidence to actions PCs can take: examine, question, explore, experiment, track, compare, or use relevant abilities. A discovery should clarify the situation or change possible actions, not exist solely as a lore lecture.
+3. Do not depend on one fragile roll or one exact question for information essential to progress. Provide another reasonable way forward, or allow the situation to develop in a way the GM can adjudicate. Do not mandate a fixed number of clues.
+4. Use reveals only when supported by evidence. A false first impression, secret antagonist, or reversal is optional. Sometimes the apparent danger really is the danger.
+5. Resolve enough of the immediate problem for the adventure to function while preserving any intentionally open setting-level questions. State conclusions at the scope the evidence supports; local observations do not prove universal origins or purposes.
+
+HOW TO APPLY THE MODEL TO WHITE PAPER 01
+- Current Premise: the observable problem and initial framing.
+- Adventure Structure: how information becomes accessible through play.
+- Mystery and Reveals: any progression from belief to supported understanding.
+- Player-Facing Discoveries: what PCs could reasonably establish.
+- GM-Only Underlying Truth: facts needed to adjudicate the incident.
+- Unresolved Mysteries: meaningful unanswered questions, not missing basic scenario logic.
+
+EXAMPLE — NOT AN INSTRUCTION
+Observation: travelers disappear crossing a bridge.
+Interpretation: villagers call it a curse.
+Evidence: voices are audible below the bridge and a damaged marker reacts to proximity.
+Supported conclusion: the crossing makes some travelers temporarily inaccessible.
+GM truth: the marker stabilizes the local passage.
+Open question: who originally built the marker network.
+Players can repair, avoid, or deliberately disable the crossing without learning the network's full history.
+
+COMPLETION STANDARD
+The PCs can gain decision-relevant information by playing, and the final explanation does not claim more than the established evidence or approved lore permits.

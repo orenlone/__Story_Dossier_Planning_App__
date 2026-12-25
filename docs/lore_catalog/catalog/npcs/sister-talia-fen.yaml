@@ -1,0 +1,104 @@
+schema_version: 2
+id: npc.severed-valleys.sister-talia-fen
+record_type: npc
+title: Sister Talia Fen
+aliases: []
+status: canon
+visibility: gm-only
+summary: Talia maps patient journeys, emotional crises, and Shroud events to test whether the Parish's suppression doctrine causes harm.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Sister Talia Fen
+- sister
+- Parish healer and cartographer
+- Human
+- Blackwood Basin Volume 1
+- SV_146_Sister_Talia_Fen.png
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-sister-talia-fen
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 17: The Silent Monastery > NPCs and Factions > Sister Talia Fen'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  - Visual identity reconciled against accepted Agro 5e token art and dossier completed on 2026-09-10.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity locked by operator-authorized reconciliation. Adventure-seed appearances are non-binding unless the Scourge role is stated in mechanics.actor_notes.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Parish healer and cartographer
+  narrative_roles:
+  - adventure NPC
+  - Parish healer and cartographer
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A light-skinned human woman with a long auburn side braid, brown field vest, knit cowl, and an open atlas of survey and celestial diagrams.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.parish-of-the-dawn
+  relationship_ids:
+  - relationship.severed-valleys.fen-foster-family
+  - relationship.severed-valleys.zara-and-parish-team
+  event_ids: []
+  chronology_notes: Talia maps patient journeys, emotional crises, and Shroud events to test whether the Parish's suppression doctrine causes harm.
+knowledge:
+  public_facts:
+  - She teaches healers to record relationships and grief rather than treating memory symptoms in isolation.
+  gm_only_facts:
+  - 'Talia maps patient journeys, emotional crises, and Shroud events to test whether the Parish''s suppression doctrine causes harm. Map the Hurt: after 1 minute of conversation, grant advantage on one save against charm, fear, or memory loss.'
+  secrets:
+  - Her maps show the strongest ward failures cluster around secrets enforced by respected institutions.
+presentation:
+  personality: Perceptive, compassionate, and professionally stubborn.
+  motivations:
+  - Fulfill the obligations of Parish healer and cartographer without sacrificing Blackwood residents.
+  - Resolve or protect the hidden matter stated in this dossier.
+  voice_notes: Gentle questions organized like a route from symptom to cause.
+  appearance: A light-skinned human woman with a long auburn side braid, brown field vest, knit cowl, and an open atlas of survey and celestial diagrams.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her. Ancestry/species: Human. Class/archetype: Cleric (Knowledge Domain). CR 4; AC 16; HP 65; speed 30 ft.; PB +2. STR 12, DEX 12, CON 14, INT 13, WIS 18, CHA 15. Saves: Wis +6, Cha +4. Skills: Insight +6, Medicine +6, Religion +3. Traits: Spellcasting (5th-level cleric); Turn Undead; Healing Word. Actions: Mace +3 (1d6+1); Sacred Flame DC 14; spells prepared to role. Signature feature: Map the Hurt: after 1 minute of conversation, grant advantage on one save against charm, fear, or memory loss. Languages: Common plus one language appropriate to family or profession. Token source: SV_146_Sister_Talia_Fen.png (assets/tokens/npcs/SV_146_Sister_Talia_Fen.png).'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'

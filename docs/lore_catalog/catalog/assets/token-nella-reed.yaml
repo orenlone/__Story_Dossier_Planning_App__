@@ -1,0 +1,67 @@
+schema_version: 2
+id: asset.severed-valleys.token-nella-reed
+record_type: asset
+title: Token — Abeni Adesina
+aliases:
+- SV_134_Abeni_Adesina.png
+status: canon
+visibility: internal
+summary: 'Accepted canonical NPC token for Abeni Adesina (Blackwood Basin — unrendered NPC). Visual evidence: Human girl with deep brown skin, beaded braids, patched blue coat, muddy boots, a bandage roll, and a basket sheltering a wounded young Snarf.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Abeni Adesina
+- SV_134_Abeni_Adesina.png
+- graphic token
+- Blackwood Basin Volume 2
+tags:
+- asset
+- token
+- token-backed
+- visual-source-of-truth
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.nella-reed
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_134_Abeni_Adesina.png
+  ingestion_batch_ids:
+  - ingest-20261111-volume-2-unrendered-batch
+  creator: ''
+  source: tektos-lite authoritative token library
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Rendered via Vertex AI image generation and ingested into tektos-lite and Lore
+    Catalog token libraries.
+  notes: 'Authoritative runtime filename: SV_134_Abeni_Adesina.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+file:
+  path: assets/tokens/npcs/SV_134_Abeni_Adesina.png
+  media_type: image/png
+  sha256: e1b61d42479e526a54d005be1475415132d095aec9585570b3987971aa069091
+  byte_size: 5220358
+  width: 2048
+  height: 2048
+  duration_seconds: null
+usage:
+  subject_ids:
+  - npc.severed-valleys.nella-reed
+  manuscript_ids: []
+  allowed_transformations: []
+  publication_restrictions: []
+  derivative_asset_ids: []

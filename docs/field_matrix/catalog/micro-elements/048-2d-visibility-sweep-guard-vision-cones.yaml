@@ -1,0 +1,70 @@
+id: 48
+name: Clip a guard's vision cone against walls
+technicalName: 2D Visibility Sweep & Guard Vision Cones
+tier: A
+domain: ai-swarms
+track: headless-ai
+coverage: Approximation
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/048-2d-visibility-sweep-guard-vision-cones.md
+overlapsWith:
+- 84
+- 93
+overlapGuide: 'Core guard vision-cone raycast. Pair with #84 for click-to-inspect sightlines and #93 for
+  temporary vision-range halving.'
+aliases:
+- flashlight
+- field of view
+- sight ray
+- stealth
+description: 'Sweeps wall endpoints to build crisp guard flashlights, searchlights, and turret radar cones.
+  Pattern: Directional wedge + stealth attenuation.'
+howToUse: Approach a patrol cone or cross behind a rock. Sampled rays clip the cone at obstacles, with
+  separate line-of-sight and concealment checks for detection.
+portabilityNotes: |-
+  - Keep state transitions pure inside `src/games/<id>/sim.ts` (zero DOM/Canvas/localStorage).
+  - Emit durable outcomes through `onMilestone(event)` (Slow Persistent Track); keep 60 Hz motion ephemeral.
+  - Parameterize grid/world coordinates for 51×33+ Foundry Scenes.
+code:
+- label: Line-of-sight cone raycast (Gilded Lock)
+  workspacePath: src/games/gilded-lock/sim.ts
+  entryPoints:
+  - stepGildedLock
+  - inspectGildedLock
+  language: typescript
+  snippet: |
+    export function inspectGildedLock(state: GildedLockState): InspectSnapshot {
+      const focused = state.focusGuard >= 0 ? state.guards[state.focusGuard] : null;
+      let sightReading = 'Click a sentry to inspect';
+      if (focused) {
+        if (focused.hp <= 0) {
+          sightReading = 'Guard down';
+        } else {
+          const d = dist(focused.x, focused.y, state.player.x, state.player.y);
+          const bearing = Math.round(
+            (Math.abs(wrapAngle(angleTo(focused.x, focused.y, state.player.x, state.player.y) - focused.a)) * 180) / Math.PI
+          );
+          sightReading = `${Math.round(d / state.scene.tileSize * 5)}/${Math.round(focused.range / state.scene.tileSize * 5)} ft · ${bearing}° · ${
+            state.grid.hasLineOfSight(focused, state.player) ? 'clear' : 'wall blocked'
+          }`;
+        }
+      }
+      return {
+        metrics: [
+          ['Active Area', `${state.area.name} (${state.areaId})`],
+          ['Scene Standard', `${state.scene.cols}×${state.scene.rows} @ ${state.scene.tileSize}px (5 ft/sq)`],
+          ['Movement & Floor', `${state.movement} · ${state.surface}`],
+          ['Last Noise', state.lastSound],
+          ...state.guards.map(
+            (g): [string, string] => [
+    // ...
+chimera: []
+demos:
+- gilded-lock
+- reedwater
+- hollow-gate
+- relay-siege

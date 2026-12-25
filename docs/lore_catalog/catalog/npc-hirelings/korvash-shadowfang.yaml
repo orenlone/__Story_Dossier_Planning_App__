@@ -1,0 +1,94 @@
+schema_version: 2
+id: npc-hireling.severed-valleys.korvash-shadowfang
+record_type: npc-hireling
+title: Korvash Shadowfang
+aliases:
+- Shadowfang
+status: canon
+visibility: public
+summary: Grizzled dwarven scout and sharpshooter whose keen senses detect hidden drainage blockages, tripwires, and environmental hazards before the party enters kill zones.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Hireling
+- Dwarf
+- Ranger
+- Korvash Shadowfang
+- companion hireling
+- SV_HIR_004_Korvash_Shadowfang.png
+tags:
+- npc-hireling
+- companion
+- hireling
+- token-backed
+- oakhaven
+- blackwood-basin
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-korvash-shadowfang
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  pronouns: he/him
+  ancestry_or_species: Dwarf
+  species_id: null
+  occupation: Ranger (Gloom Stalker) / Scout Sniper
+  narrative_roles:
+  - Companion Hireling
+  - Expedition Specialist
+  distinguishing_features:
+  - "Thick braided dark iron-grey beard threaded with bone beads and copper rings."
+  - "Deep-set piercing hazel eyes behind tinted brass optical lenses."
+  - "Camouflaged slate-grey ranger cloak over mail, armed with a heavy repeating crossbow and grappling lines."
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: 'Available for expedition contracts originating from Oakhaven and the Basin frontiers.'
+knowledge:
+  public_facts:
+  - "Known in Oakhaven as a reliable expedition companion available for contract."
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: "Gruff, taciturn veteran scout who notices every micro-tremor in stone and air current."
+  motivations:
+  - "Fulfilling expeditionary contracts with professional distinction."
+  - "Surviving the supernatural hazards of the Severed Valleys."
+  voice_notes: "Gravelly voiceover mission briefings, sharp spotter warnings, terse countdowns."
+  appearance: "Stocky mountain dwarf covered in weatherproof slate-colored leathers and optical lenses."
+mechanics:
+  system: 5e
+  dossier_status: complete
+  actor_notes: "Advance scout and spotter. High Perception scans to uncover traps and ambushes, ricochet crossbow shots, grappling line launches, and environmental hazard tracking."
+  stat_block_ids: []
+provenance:
+  source_type: operator-authored
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261111-hireling-tokens-and-dossiers
+  creator: ''
+  source: Severed Valleys Companion Hirelings Dossier Register
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Fully articulated into canonical Lore Catalog npc-hireling schema with complete visual and behavioral dossiers.
+  notes: 'Canonical companion hireling record backed by token SV_HIR_004_Korvash_Shadowfang.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+
+voice:
+  model_id: 'NA'

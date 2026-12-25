@@ -1,0 +1,36 @@
+id: 39
+name: Draw the collision buckets on screen
+technicalName: Visual-Debug Spatial Hash Grid
+tier: C
+domain: physics-spatial
+track: headless-spatial
+coverage: Implemented
+foundryCompat: superseded
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/039-visual-debug-spatial-hash-grid.md
+foundryNote: 'Compatible with Foundry, superseded as a standalone hash by #36 — keep its bucket-visualization
+  pattern as an optional debug overlay for #36.'
+overlapsWith:
+- 36
+- 37
+- 38
+overlapGuide: 'Overlaps #36 by bundling a spatial hash with debug drawing. Use #36 for simulation storage
+  and borrow #39''s occupied-bucket overlay only in Dev/Debug view.'
+aliases:
+- spatial hash overlay
+- occupied buckets
+description: 'Spatial hash implementation bundled with visual cell debugging helpers for tuning cell sizes.
+  Pattern: Built-in grid debug overlays.'''
+howToUse: 'Prefer #36 for new builds. Overlaps #36 by bundling a spatial hash with debug drawing. Use
+  #36 for simulation storage and borrow #39''s occupied-bucket overlay only in Dev/Debug view.'
+portabilityNotes: 'Compatible with Foundry, superseded as a standalone hash by #36 — keep its bucket-visualization
+  pattern as an optional debug overlay for #36.'
+code:
+- label: Catalog spec (039-visual-debug-spatial-hash-grid.md)
+  workspacePath: catalog/elements/039-visual-debug-spatial-hash-grid.md
+  entryPoints: []
+chimera: []
+demos: []

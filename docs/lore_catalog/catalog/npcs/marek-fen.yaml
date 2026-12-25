@@ -1,0 +1,88 @@
+schema_version: 2
+id: npc.severed-valleys.marek-fen
+record_type: npc
+title: Saevrin of the Briar
+aliases:
+- Marek Fen
+status: canon
+visibility: gm-only
+summary: Local witch and herbal practitioner.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Saevrin of the Briar
+- Marek Fen
+tags:
+- npc
+- dfa-lore-adventures
+- blackwood-basin
+- token-backed
+- SV_126_Saevrin_of_the_Briar.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-marek-fen
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 16: The Forbidden Romance > NPCs and Factions > Saevrin of the Briar'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: they/them
+  ancestry_or_species: Hexblood
+  species_id: null
+  occupation: local witch and herbal practitioner
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Older Hexblood with russet-brown skin, subtle bark-like markings, black-and-copper hair, layered herb robes, warding cords, and a crooked blackthorn staff.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Older Hexblood with russet-brown skin, subtle bark-like markings, black-and-copper hair, layered herb robes, warding cords, and a crooked blackthorn staff.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Druid / local witch. Token source: SV_126_Saevrin_Of_The_Briar.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

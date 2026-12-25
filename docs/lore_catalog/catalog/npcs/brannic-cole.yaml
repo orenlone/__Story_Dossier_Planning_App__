@@ -1,0 +1,106 @@
+schema_version: 2
+id: npc.severed-valleys.brannic-cole
+record_type: npc
+title: Brannic Cole
+aliases:
+- Toll-Boss Brannic Cole
+- Miller Brannic Cole
+status: canon
+visibility: gm-only
+summary: Disgraced former captain of the Eagle's Nest Municipal Road Wardens who seized the burned Old High Scarp Coach House in Blackthorne Hollow to operate an extortionate high-pass toll barricade.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.eagles-nest
+area_ids: []
+keywords:
+- Brannic Cole
+- Toll-Boss Brannic Cole
+- Eagle's Nest
+- Blackthorne Hollow
+- High Scarp Road Wardens
+- Bandit Captain
+- SV_077_Miller_Brannic_Cole.png
+tags:
+- npc
+- eagles-nest
+- witch-tree
+- token-backed
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.eagles-nest
+- npc.severed-valleys.oren-dask
+- npc.severed-valleys.sergeant-vane
+- npc.severed-valleys.night-courier-nix
+- npc.severed-valleys.witch-elara-morn
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-brannic-cole
+conflict_ids: []
+source_references:
+- source_path: C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  ingestion_batch_id: ingest-20261111-witch-tree-eagles-nest-reassignment
+  locator: Toll-Boss Brannic Cole (WT-02)
+  evidence_kind: direct
+  notes: Authoritative production sheet for Map 2 Witch Tree.
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths:
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree-production.md
+  - C:/Work/DungeonDraft/Maps/2/witch-tree/witch-tree.synopsis
+  ingestion_batch_ids:
+  - ingest-20261111-witch-tree-eagles-nest-reassignment
+  creator: ''
+  source: Operator-authorized Witch Tree Eagle's Nest regional reassignment
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Reassigned from legacy draft to canonical Eagle's Nest frontier standing as Toll-Boss of Blackthorne Hollow.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Token SV_077_Miller_Brannic_Cole.png registered. Voiceover audio suite fully generated in C:/Work/DungeonDraft/Maps/2/witch-tree/audio/Brannic_Cole.
+identity:
+  pronouns: he/him
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Road-warden captain turned toll-boss and highwayman
+  narrative_roles:
+  - bandit captain
+  - toll-boss
+  - quest obstacle and parley broker
+  distinguishing_features:
+  - A light-skinned human man with brown hair and beard, cold blue eyes, wearing gold-toned work armor and carrying an iron heavy crossbow.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.eagles-nest
+  current_location_id: location.severed-valleys.eagles-nest
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: Formerly operated a highland watermill at Red Ford before tax foreclosures forced him into the Eagle's Nest Municipal Guard. Deserted when municipal border pay ceased, seizing the burned coaching station at Blackthorne Hollow.
+knowledge:
+  public_facts:
+  - Controls the road-fork at Blackthorne Hollow, charging passing travelers a mandatory 50 gp toll.
+  - Takes a 100 gp daily retainer from Witch Elara Morn to keep outsiders off the barrow mound.
+  gm_only_facts:
+  - Carries the iron key to the hanging gibbet cage and the iron padlock key to the waystation root cellar.
+  - Has zero loyalty to Witch Elara Morn; will stand his men down for 150 gp or first pick of her baggage mules.
+  secrets:
+  - Keeps Night Courier Nix's waterproof brass dispatch cylinder hidden in Oren Dask's lockbox in the cellar.
+presentation:
+  personality: Cynical, pragmatic, blunt, and fiercely transactional; prefers extortion to bloodshed but shoots without hesitation if challenged.
+  motivations:
+  - Amass enough coin from tolls, bribes, and stolen cargo to retire across the high mountain pass.
+  voice_notes: World-weary, rough-edged highland drawl; authoritative bark when issuing combat commands.
+  appearance: Weathered soldier in patched municipal armor, greased leather boots, and crossed crossbow bolt quivers.
+mechanics:
+  system: WotC SRD 5.1
+  dossier_status: canon
+  actor_notes: Bandit Captain (CR 2, AC 15, HP 65, Multiattack with Scimitar and Dagger, Heavy Crossbow).
+  stat_block_ids: []
+voice:
+  model_id: '1f9141ff518141ff9bd8cd74e63b47a0'

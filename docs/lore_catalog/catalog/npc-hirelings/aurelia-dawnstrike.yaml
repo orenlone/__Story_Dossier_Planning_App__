@@ -1,0 +1,94 @@
+schema_version: 2
+id: npc-hireling.severed-valleys.aurelia-dawnstrike
+record_type: npc-hireling
+title: Lady Aurelia Dawnstrike
+aliases:
+- Dawnstrike
+status: canon
+visibility: public
+summary: Noble human Paladin of the Sacred Dawn who serves as the tactical anchor, vanguard protector, and moral authority for expeditionary contracts.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Hireling
+- Human
+- Paladin
+- Lady Aurelia Dawnstrike
+- companion hireling
+- SV_HIR_001_Lady_Aurelia_Dawnstrike.png
+tags:
+- npc-hireling
+- companion
+- hireling
+- token-backed
+- oakhaven
+- blackwood-basin
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-lady-aurelia-dawnstrike
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  pronouns: she/her
+  ancestry_or_species: Human
+  species_id: null
+  occupation: Paladin (Devotion) / Vanguard Commander
+  narrative_roles:
+  - Companion Hireling
+  - Expedition Specialist
+  distinguishing_features:
+  - "Flawless silver-gilded plate armor embossed with a radiant rising sunburst motif."
+  - "Long golden-blonde hair braided tight beneath a steel circlet."
+  - "Wields a luminous steel broadsword and heavy heraldic kite shield bearing the Dawnstrike crest."
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: 'Available for expedition contracts originating from Oakhaven and the Basin frontiers.'
+knowledge:
+  public_facts:
+  - "Known in Oakhaven as a reliable expedition companion available for contract."
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: "Unshakable moral conviction, measured strategic leadership, protective instinct over allies."
+  motivations:
+  - "Fulfilling expeditionary contracts with professional distinction."
+  - "Surviving the supernatural hazards of the Severed Valleys."
+  voice_notes: "Resonant, clear leadership speech, Bless framing, vanguard tactical callouts."
+  appearance: "Tall, athletic human woman of noble bearing, radiating calm authority in polished plate armor."
+mechanics:
+  system: 5e
+  dossier_status: complete
+  actor_notes: "Vanguard anchor. Casts Bless aura, channels radiant strikes, and executes heroic Athletics checks for lever bracing, structural anchors, and shielding party members."
+  stat_block_ids: []
+provenance:
+  source_type: operator-authored
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261111-hireling-tokens-and-dossiers
+  creator: ''
+  source: Severed Valleys Companion Hirelings Dossier Register
+  created_or_acquired: '2026-11-11'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Fully articulated into canonical Lore Catalog npc-hireling schema with complete visual and behavioral dossiers.
+  notes: 'Canonical companion hireling record backed by token SV_HIR_001_Lady_Aurelia_Dawnstrike.png.'
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+
+voice:
+  model_id: 'NA'

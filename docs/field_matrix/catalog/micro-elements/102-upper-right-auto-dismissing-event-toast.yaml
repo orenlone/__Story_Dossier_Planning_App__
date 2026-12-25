@@ -1,0 +1,31 @@
+id: 102
+name: Display up to 3 auto-dismissing event toasts in the upper-right viewport
+technicalName: Upper-Right Auto-Dismissing Event Toast Stack
+tier: A
+domain: ui-hud
+track: client-av-hud
+coverage: Implemented
+foundryCompat: compatible
+platforms:
+- foundry
+- owlbear
+- standalone
+sourceDoc: catalog/elements/102-upper-right-auto-dismissing-event-toast-stack.md
+overlapsWith:
+- 76
+- 79
+- 82
+overlapGuide: 'Handles transient 3-second confirmations without blocking play; complements #82 persistent
+  contextual bottom prompt and #76 safe-zone clearances.'
+description: Dedicated upper-right viewport notification zone (`MapToastZone.tsx`) showing up to 3 transient
+  event cards (key pickup, powerup collected, portal entry) for `3.0s` before auto-dismissing, keeping
+  bottom-left and bottom-right corners clear for Foundry VTT system chrome.
+howToUse: Push transient strings from `sim` events to a capped 3-item FIFO queue with `3000ms` expiry
+  anchored top-right inside the viewport.
+code:
+- label: 2.0 reference (MapToastZone.tsx)
+  workspacePath: src/styles/gilded-lock/MapToastZone.tsx
+  entryPoints: []
+chimera: []
+demos:
+- gilded-lock

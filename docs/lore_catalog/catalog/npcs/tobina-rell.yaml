@@ -1,0 +1,51 @@
+schema_version: 2
+id: npc.severed-valleys.tobina-rell
+record_type: npc
+title: Tobina Rell
+aliases:
+- Tobina Rell
+status: canon
+visibility: internal
+summary: 'Tobina Rell — Fast dispatch runner carrying sealed packets between Eagle''s Nest and the valley outposts. in Outpost Taproom & Stable Bench.'
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+area_ids: []
+keywords:
+- Tobina Rell
+- SV_175_Tobina_Rell.png
+- Set 1
+- Talon Outpost
+- Vey Fortress
+- The Vael Chronicles
+tags:
+- npc
+- canon
+- token-backed
+- set-1
+- vael-chronicles
+canon_dependencies: []
+related_ids:
+- asset.severed-valleys.token-tobina-rell
+source_manuscripts:
+- manuscripts/sources/maps-1-set1-outpost-roster.md
+asset_ids:
+- asset.severed-valleys.token-tobina-rell
+conflict_ids: []
+source_references: []
+claims: []
+identity:
+  name: Tobina Rell
+  lineage: 'Lightfoot Halfling Man (he/him)'
+  occupation: 'Fast dispatch runner carrying sealed packets between Eagle''s Nest and the valley outposts.'
+  location: 'Outpost Taproom & Stable Bench'
+appearance:
+  visual_description: 'Fast dispatch runner carrying sealed packets between Eagle''s Nest and the valley outposts. (Lightfoot Halfling Man (he/him)). Depicted in token SV_175_Tobina_Rell.png.'
+personality:
+  traits: 'High-strung, breathless, rapid-fire courier clutching sealed wax dispatches; running on tea and blizzard panic. Checks his oilskin pouch constantly.'
+background:
+  history: 'Inherited the courier route from his uncle. Known for outpacing heavy cavalry on narrow alpine switchbacks.'
+voice:
+  model_id: '711cf3ed00ab441a8f54a45058047b7a'
+notes: 'Part of The Vael Chronicles #1 (Set 1 & Talon Outpost adventure roster).'

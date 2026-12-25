@@ -1,0 +1,106 @@
+﻿schema_version: 2
+id: npc.severed-valleys.vessa-quill
+record_type: npc
+title: Sable Seven-Seals
+aliases:
+- Vessa Quill
+status: canon
+visibility: gm-only
+summary: Has a buyer seeking evidence that a lost inheritance or alternate claim once existed.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.unassigned
+area_ids: []
+keywords:
+- Sable Seven-Seals
+- Vessa Quill
+tags:
+- npc
+- dfa-lore-adventures
+- token-backed
+- SV_151_Sable_Seven_Seals.png
+canon_dependencies: []
+related_ids: []
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-vessa-quill
+conflict_ids: []
+source_references:
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 19: The Merchant of Memories > NPCs and Factions > Sable Seven-Seals'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 29: The Snarf-King’s Crown > NPCs and Factions > Sable Seven-Seals'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 40: The Library of the Unmade > NPCs and Factions > Sable Seven-Seals'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 53: The Mud-Market Monopoly > NPCs and Factions > Sable Seven-Seals'
+  evidence_kind: direct
+  notes: ''
+- source_path: manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_id: ingest-20260809-main-lore-npcs-tokens
+  locator: 'Adventure 85: The Funding of the DFA > NPCs and Factions > Sable Seven-Seals'
+  evidence_kind: direct
+  notes: ''
+claims: []
+provenance:
+  source_type: source-extraction
+  source_paths:
+  - manuscripts/sources/adventures/ninety-two-dfa-lore-adventures-source.md
+  ingestion_batch_ids:
+  - ingest-20260809-main-lore-npcs-tokens
+  creator: ''
+  source: Operator-supplied Severed Valleys source manuscripts
+  created_or_acquired: null
+  ownership_or_license: operator-supplied; rights metadata not yet recorded
+  source_asset_id: null
+  transformations:
+  - Extracted and reconciled into a schema-version-2 draft catalog record.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: ''
+identity:
+  pronouns: she/her
+  ancestry_or_species: Changeling
+  species_id: null
+  occupation: inheritance broker
+  narrative_roles:
+  - adventure NPC
+  distinguishing_features:
+  - Changeling woman with pearl-gray skin, white hair, ink-dark eyes, tailored broker’s coat, signet samples, sealed inheritance papers, and guarded poise.
+continuity:
+  current_status: unknown
+  home_location_id: location.severed-valleys.unassigned
+  current_location_id: location.severed-valleys.unassigned
+  faction_ids: []
+  relationship_ids: []
+  event_ids: []
+  chronology_notes: ''
+knowledge:
+  public_facts: []
+  gm_only_facts: []
+  secrets: []
+presentation:
+  personality: ''
+  motivations: []
+  voice_notes: ''
+  appearance: Changeling woman with pearl-gray skin, white hair, ink-dark eyes, tailored broker’s coat, signet samples, sealed inheritance papers, and guarded poise.
+mechanics:
+  system: D&D 5e
+  dossier_status: draft
+  actor_notes: 'Rogue / inheritance broker. Token source: SV_151_Sable_Seven_Seals.png.'
+  stat_block_ids: []
+voice:
+  model_id: 'NA'

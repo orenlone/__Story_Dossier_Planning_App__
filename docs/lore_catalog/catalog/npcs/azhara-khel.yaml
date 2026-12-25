@@ -1,0 +1,134 @@
+schema_version: 2
+id: npc.severed-valleys.azhara-khel
+record_type: npc
+title: Azhara Khel
+aliases:
+- Tiefling Coachwoman
+status: canon
+visibility: gm-only
+summary: Azhara Khel is a tiefling coachwoman based in Oakhaven who specializes in
+  Blackwood Basin logging roads, winter supply runs, and getting a coach through terrain
+  other drivers refuse; she is separate from Old Barnaby and has no locked Scourge
+  role.
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.oakhaven
+- location.severed-valleys.blackwood-basin
+area_ids: []
+keywords:
+- Azhara Khel
+- tiefling coachwoman
+- logging-road driver
+- Lantern-Bearer route contractor
+- Rogue Scout
+- SV_030_Driver_Coachman.png
+- Blackwood Basin Volume 1
+tags:
+- npc
+- independent
+- coachwoman
+- token-backed
+- blackwood-basin
+- volume-1
+canon_dependencies: []
+related_ids:
+- npc.severed-valleys.sava-rell
+- npc.severed-valleys.old-barnaby
+source_manuscripts: []
+asset_ids:
+- asset.severed-valleys.token-azhara-khel
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-directed-reconciliation
+  source_paths:
+  - assets/tokens/npcs/SV_030_Driver_Coachman.png
+  ingestion_batch_ids:
+  - ingest-20260910-blackwood-basin-volume-1-reconciliation
+  creator: ''
+  source: Operator ruling separating the rendered tiefling coachwoman from Old Barnaby
+  created_or_acquired: '2026-09-10'
+  ownership_or_license: operator-authored setting material
+  source_asset_id: asset.severed-valleys.token-azhara-khel
+  transformations:
+  - Created by splitting a false visual identity merge; no prior Old Barnaby lore
+    was discarded.
+  - Completed as a Volume 1 Actor dossier on 2026-09-10 using the accepted token,
+    Blackwood road lore, and existing Lantern-Bearer relationship structure.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: Volume 1 identity established by operator ruling. Adventure-seed use is non-binding
+  unless later approved.
+identity:
+  pronouns: she/her
+  ancestry_or_species: Tiefling
+  species_id: null
+  occupation: coachwoman, logging-road driver, and independent Lantern-Bearer route
+    contractor
+  narrative_roles:
+  - coachwoman
+  - logging-road driver
+  - Blackwood Basin resident or rooted free agent
+  distinguishing_features:
+  - A lean blue-skinned tiefling woman with enormous swept black horns, long pointed
+    ears, amber eyes, a broad burgundy road hat, and a fur-lined leather driver's
+    coat.
+continuity:
+  current_status: active
+  home_location_id: location.severed-valleys.oakhaven
+  current_location_id: location.severed-valleys.oakhaven
+  faction_ids:
+  - faction.severed-valleys.lantern-bearers
+  relationship_ids:
+  - relationship.severed-valleys.sava-and-lantern-team
+  event_ids: []
+  chronology_notes: Azhara keeps an Oakhaven base, contracts with Sava Rell's Lantern-Bearer
+    chapter, and works the Basin's steep logging roads. She is available for future
+    adventures and has not appeared in The Scourge of Blackwood Basin.
+knowledge:
+  public_facts:
+  - She is an experienced coachwoman on Blackwood Basin logging roads.
+  - She knows the upper timber spurs, safe axle loads, and every turnaround wide enough
+    for a six-wheel wagon.
+  - Sava Rell certifies her for dangerous route work, but Azhara owns her coach and
+    accepts contracts independently.
+  gm_only_facts:
+  - Azhara has found an unregistered road descending from the Mountain Ascent toward
+    Oakhaven without crossing any known bridge. She has not yet determined whether
+    it is stable, seasonal, or a Shroud-created route.
+  secrets: []
+presentation:
+  personality: Cool, self-possessed, observant, and amused by passengers who mistake
+    speed for recklessness.
+  motivations:
+  - Carry passengers and supplies safely over difficult Basin roads.
+  - Keep ownership of her coach and the freedom to refuse reckless contracts.
+  - Learn whether the unregistered mountain road is a usable route or a dangerous
+    Shroud imitation.
+  voice_notes: Low, dry humor; gives road warnings as calm statements of physics.
+  appearance: A lean blue-skinned tiefling woman with enormous swept black horns,
+    long pointed ears, amber eyes, a broad burgundy road hat, and a fur-lined leather
+    driver's coat.
+mechanics:
+  system: D&D 5e
+  dossier_status: complete
+  actor_notes: 'Volume 1 locked Actor blueprint. Gender: woman; pronouns she/her.
+    Ancestry/species: Tiefling. Class/archetype: Rogue (Scout). CR 3; AC 15; HP 52;
+    speed 30 ft.; PB +2. STR 10, DEX 18, CON 14, INT 13, WIS 15, CHA 12. Saves: Dex
+    +6, Int +3. Skills: Acrobatics +6, Animal Handling +4, Perception +4, Sleight
+    of Hand +6, Survival +4; proficiency with land vehicles. Traits: Cunning Action;
+    Sneak Attack (2d6, once per turn); Skirmisher; Roadwise Driver (advantage on checks
+    to control a coach or wagon on hazardous Blackwood roads). Actions: Multiattack;
+    shortsword +6 (1d6+4 piercing); shortbow +6 (1d6+4 piercing). Signature feature
+    — Hairpin Turn (1/short or long rest): while driving a land vehicle, Azhara may
+    turn or pivot it in its own space without spending extra movement, and each willing
+    occupant may use its reaction to move up to half its speed without provoking opportunity
+    attacks. Languages: Common, Infernal. Token source: SV_030_Driver_Coachman.png.'
+  stat_block_ids: []
+
+voice:
+  model_id: 'NA'
