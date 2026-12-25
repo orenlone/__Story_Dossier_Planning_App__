@@ -1,37 +1,25 @@
-# Page 06 — Pass 06: Technical Scene Specifications
+# Page 06 — Technical Scene Specifications
 
-## Purpose
-Pass 06 loads full Field Matrix YAML recipes and Foundry 5e feature references **on demand** exclusively for the tags approved in Pass 05, generating complete story-level technical specifications for every scene (without raw programming code) and explicit entry/exit chapter handoff states.
+## What This Page Does
+This is Step 6 of the 7-step adventure workflow. It loads the full Field Matrix YAML recipes and Foundry 5e feature documentation on demand exclusively for the tags approved in Step 5, then generates complete, story-level technical scene specifications for every scene (without programming code), tailored to each scene's assigned engine along with explicit entry and exit chapter handoff states.
 
-## Included Assets
-- `screenshot.png` — Full-page capture of Pass 06 showing both Vanilla Foundry 5e and 5-Point Agro Base Kit technical scene cards (Azure Abyss theme).
-- `hero.jpg` — Adventure hero artwork rendered in the compact top banner.
-- `page.html` — Exact rendered HTML markup (referencing `./hero.jpg` and `./styles.css`).
-- `styles.css` — Exact compiled stylesheet for Azure Abyss.
+## Buttons, Controls, and Interactive Elements
 
-## Page Sections & Visual Hierarchy
-1. **Compact Hero Banner:** Persistent atmospheric header strip from Pass 02.
-2. **Pass Header:** `Pass 06 of 07 · Active gateway`.
-3. **On-Demand Technical Docs Loaded Accordion:** Collapsible disclosure listing the exact Field Matrix YAML paths and Foundry 5e reference IDs loaded for this job.
-4. **Technical Scene Spec Cards (`N1`, `N2`, `N3`, ...):** Each card displays the Node ID, assigned engine badge, title, applied tags list, and an engine-tailored body:
-   - **Vanilla Foundry 5e Spec Layout:**
-     - Styled Read-Aloud blockquote (`.theme-quote`)
-     - The Situation narrative
-     - Two-column **Dialogue & Inquiry Beats** and **Skill Checks & Hazards**
-     - **Handout Delivery** list
-     - Optional **Tactical 5e Combat Setup** callout (`.theme-code`)
-     - Two-column **Success** vs. **Failure / Escalation** outcomes
-   - **Agro Base Kit 5-Point Spec Layout:**
-     - `1. Scene Role & Reveal Fragment`
-     - `2. Connected Areas & Environmental Cues` (areas, atmosphere/audio/VFX, silent visual cues)
-     - `3. World Catalog NPCs & Physical Roles` (lore fit + real-time patrol/behavior pattern)
-     - `4. Objectives, Handouts & Hidden Discovery` (primary goal, handouts, flanking/secret route)
-     - `5. Outcomes Back to 5e` (3-column **Clean Success**, **Messy Success**, **Caught / Retreat**)
-   - **Chapter Handoff Footer (every card):** Two-column **Entry State** and **Exit Handoff State** guaranteeing clean state handoffs between chapters.
+### Global Navigation & Job Controls
+- **Theme Switcher:** Switches the active theme across the application.
+- **Jobs (`Jobs (N)`):** Opens the saved jobs list to switch, create, or delete adventure jobs.
+- **New Adventure (`+ New Adventure`):** Starts a new empty adventure job at Step 1.
+- **7-Pass Navigation Steps (`01` through `07`):** Steps `01` through `05` are marked complete and clickable for read-only review. Step `06` is active. Step `07` remains locked until Step `06` is approved.
 
-## Interactive Controls & Buttons
-- **Generate Technical Scene Specs (Empty state CTA, before generation):** Loads full approved recipe YAMLs and generates Pass 06 scene specifications.
-- **On-Demand Technical Docs Loaded Toggle (`On-Demand Technical Docs Loaded (N approved references) ▾`):** Expands or collapses the monospace list of hydrated recipe and Foundry reference identifiers.
-- **Re-roll Scene Specs (`Re-roll Scene Specs`, secondary button):** Regenerates the technical scene specifications while keeping locked Pass 5 routing and tags intact.
-- **Approve & Lock Pass 6 (`Approve & Lock Pass 6`, success CTA):** Permanently locks the technical specifications and unlocks Pass 07 (Archival Export).
-- **Left Rail Steps `01`–`05`:** Completed with checkmarks and clickable for read-only review.
+### Persistent Adventure Context
+- **Adventure Hero Banner:** Displays the adventure's hero artwork, working title, and caption carried over from Step 2.
+
+### Technical Documentation & Scene Specs
+- **On-Demand Technical Docs Loaded (`On-Demand Technical Docs Loaded (N approved references)` toggle button):** Expands or collapses the list of exact Field Matrix recipe files and Foundry 5e references loaded specifically for this job's approved Step 5 tags.
+- **Vanilla Foundry 5e Scene Specifications:** Displays read-aloud text, situation summary, dialogue and inquiry beats, skill checks and hazards, handout delivery instructions, optional tactical 5e combat setup, success/failure outcomes, and entry/exit chapter handoff states.
+- **Agro Base Kit Scene Specifications:** Displays the 5-point technical structure—scene role and reveal fragment, connected areas and audio/visual environmental cues, world catalog NPCs and real-time physical roles, objectives/handouts/flanking or secret discovery, three-tier outcomes returning to 5e (clean success, messy success, caught/retreat), and entry/exit chapter handoff states.
+
+### Workflow Action Buttons
+- **Generate Technical Scene Specs (shown before specs exist):** Fetches full documentation for every approved Step 5 tag and generates Step 6 technical scene specifications.
+- **Re-roll Scene Specs:** Discards the current Step 6 specifications and regenerates them using the same locked Step 5 routing and tags.
+- **Approve & Lock Pass 6:** Permanently locks the technical scene specifications and unlocks Step 7 (Archival Export).

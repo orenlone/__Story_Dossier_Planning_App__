@@ -1,29 +1,25 @@
-# Page 02 — Pass 02: Linear Story Draft (The Hidden True Story)
+# Page 02 — Linear Story Draft (The Hidden True Story)
 
-## Purpose
-Pass 02 expands the locked Pass 01 premise into the complete, hidden linear reality of the adventure—hydrating full Severed Valleys world-catalog entity and relationship records—and generates the adventure's **16:9 Hero Artwork** (`hero.jpg`) that remains anchored in the UI from Pass 02 through Pass 07.
+## What This Page Does
+This is Step 2 of the 7-step adventure workflow. Using the locked Step 1 premise, the copied writing strategies, and hydrated records from the Severed Valleys lore catalog, this page generates two things: the complete hidden linear truth of the adventure (backstory, canonical entities and motives, literary and emotional arcs, key dramatic beats, and full narrative summary) and the adventure's hero artwork (`hero.jpg`), which carries forward into Steps 2 through 7.
 
-## Included Assets
-- `screenshot.png` — Full-page capture of the generated Pass 02 draft with Hero Artwork showcase (Azure Abyss theme).
-- `hero.jpg` — Generated 16:9 adventure hero image displayed at the top of the workspace.
-- `page.html` — Exact rendered HTML markup (referencing `./hero.jpg` and `./styles.css`).
-- `styles.css` — Exact compiled stylesheet for Azure Abyss.
+## Buttons, Controls, and Interactive Elements
 
-## Page Sections & Visual Hierarchy
-1. **Hero Artwork Showcase (`JobHeroBanner`, showcase variant):**
-   - Full-width 16:9 framed key-art illustration (`hero.jpg`) generated from the Pass 1 premise, with title, caption strip, and an expandable **Art Brief** toggle.
-2. **Pass Header:** Displays `Pass 02 of 07 · Active gateway` (or `Locked` badge once approved), title, and subtitle.
-3. **Locked Pass 1 Reference Accordion:** Collapsible summary bar referencing the locked Pass 1 working title, core premise, and stakes.
-4. **Deeper Truth Summary Callout (`.theme-hero`):** High-emphasis gradient card articulating the core hidden truth behind the adventure.
-5. **Causal Backstory:** Multi-paragraph chronological explanation of how events began before the party's arrival.
-6. **World Catalog Entities & Motives:** 2-column grid of canonical Severed Valleys factions, NPCs, and locations showing their catalog ID, editorial status, canonical role, and story-specific motive, plus a counter of hydrated lore records.
-7. **Literary & Emotional Architecture:** Structured cards covering Story Arc, Emotional Arc, Character Development, Audience Wants vs. Needs, Concrete Stakes, and numbered Key Dramatic Beats.
-8. **The Linear True Story:** Long-form narrative prose block summarizing the full true plot from start to climax.
+### Global Navigation & Job Controls
+- **Theme Switcher:** Switches the active theme across the application.
+- **Jobs (`Jobs (N)`):** Opens the saved job manager to switch between, create, or delete adventure jobs.
+- **New Adventure (`+ New Adventure`):** Starts a new empty adventure job at Step 1.
+- **7-Pass Navigation Steps (`01` through `07`):** Step `01` is marked complete and can be clicked for read-only review. Step `02` is active. Steps `03` through `07` remain locked until Step `02` is approved.
 
-## Interactive Controls & Buttons
-- **Art Brief Toggle (`Art Brief ▾` on the Hero Banner):** Expands or collapses the full image generation prompt stored in the job metadata.
-- **Locked Pass 1 Reference Button (`Locked Pass 1 Reference · <Title> ▾`):** Expands or collapses a read-only panel displaying the locked Pass 1 Core Premise and Stakes for quick cross-checking.
-- **Generate True Story & Hero Image (Empty state CTA, before generation):** Initiates Pass 2 lore hydration, linear story drafting, and hero image generation.
-- **Re-roll Story Draft (`Re-roll Story Draft`, secondary button):** Discards the current Pass 2 draft and generates a fresh linear story draft from the locked Pass 1 inputs.
-- **Approve & Lock Pass 2 (`Approve & Lock Pass 2`, success CTA):** Permanently locks the linear true story and canon entity motives into the job folder and unlocks Pass 03.
-- **Left Rail Step `01`:** Now shows a green checkmark and is clickable for read-only review of locked Pass 01.
+### Hero Artwork Controls
+- **Adventure Hero Image (`hero.jpg`):** Displays the generated hero artwork for this adventure along with its title and caption.
+- **Art Brief (`Art Brief` toggle button):** Expands or collapses the underlying image-generation prompt used to create the hero artwork so the user can inspect what generated it.
+
+### Reference & Content Controls
+- **Locked Pass 1 Reference (`Locked Pass 1 Reference · <Title>` toggle button):** Expands or collapses a read-only summary of the locked Step 1 core premise and stakes so the user can check continuity against Step 2 without leaving the page.
+- **Deeper Truth Summary, Causal Backstory, World Catalog Entities & Motives, Literary & Emotional Architecture, Key Dramatic Beats, and Linear True Story:** Read-only review content presenting the complete generated linear story draft and the canonical catalog entities woven into it.
+
+### Workflow Action Buttons
+- **Generate True Story & Hero Image (shown before a draft exists):** Triggers Step 2 generation to hydrate lore records, draft the linear true story, and create the adventure's hero artwork.
+- **Re-roll Story Draft:** Discards the current Step 2 draft and generates a new linear story draft from the locked Step 1 premise.
+- **Approve & Lock Pass 2:** Permanently locks the linear true story and entity motives for this job and unlocks Step 3.

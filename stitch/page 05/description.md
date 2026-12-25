@@ -1,32 +1,28 @@
-# Page 05 — Pass 05: Scene Classification & Engine Match
+# Page 05 — Scene Classification & Engine Match
 
-## Purpose
-Pass 05 classifies every locked Pass 04 story node against the Encounter Archetypes White Paper and assigns each scene strictly to a single execution engine—either **Vanilla Foundry 5e** or **Agro Base Kit** (never mixed within the same scene). The designer can interactively override engine assignments and curate approved capability/recipe tags before locking so Pass 06 loads full technical documentation exclusively for the approved tags.
+## What This Page Does
+This is Step 5 of the 7-step adventure workflow. It classifies every locked Step 4 story node by encounter archetype and assigns each scene strictly to a single play engine: either **Vanilla Foundry 5e** or **Agro Base Kit** (never both in the same scene). Before locking Step 5, the user can manually switch any scene's assigned engine and add or remove approved capability/recipe tags so Step 6 only loads full technical documentation for the exact tags approved here.
 
-## Included Assets
-- `screenshot.png` — Full-page capture of Pass 05 with live engine toggles, approved tags, and tag selector controls (Azure Abyss theme).
-- `hero.jpg` — Adventure hero artwork rendered in the compact top banner.
-- `page.html` — Exact rendered HTML markup (referencing `./hero.jpg` and `./styles.css`).
-- `styles.css` — Exact compiled stylesheet for Azure Abyss.
+## Buttons, Controls, and Form Fields
 
-## Page Sections & Visual Hierarchy
-1. **Compact Hero Banner:** Persistent atmospheric header strip from Pass 02.
-2. **Pass Header:** `Pass 05 of 07 · Active gateway`.
-3. **Routing Summary Strip:** Displays total routed scenes, count assigned to `Vanilla Foundry 5e`, count assigned to `Agro Base Kit`, and the `Strict 1-engine-per-scene rule enforced` invariant.
-4. **Scene Routing Manifest Cards (`N1`, `N2`, `N3`, ...):** One interactive card per story node containing:
-   - Node ID, Encounter Archetype label, and Scene Title
-   - Segmented Engine Switch (`Vanilla Foundry 5e` | `Agro Base Kit`)
-   - Routing Rationale paragraph
-   - Approved Capability / Recipe Tags list (`.theme-code` rows with monospace `tagId` and human label)
-   - Inline tag-addition toolbar (`select` dropdown + `+ Add Tag` button)
-5. **Handoff & Chapter Flow Summary (`.theme-hero`):** High-emphasis gradient card describing how chapter transitions cleanly pass state between Foundry 5e and Agro Base Kit scenes.
+### Global Navigation & Job Controls
+- **Theme Switcher:** Switches the active theme across the application.
+- **Jobs (`Jobs (N)`):** Opens the saved jobs list to switch, create, or delete adventure jobs.
+- **New Adventure (`+ New Adventure`):** Starts a new empty adventure job at Step 1.
+- **7-Pass Navigation Steps (`01` through `07`):** Steps `01` through `04` are marked complete and clickable for read-only review. Step `05` is active. Steps `06` and `07` remain locked until Step `05` is approved.
 
-## Interactive Controls & Form Fields
-- **Classify & Route Scenes (Empty state CTA, before generation):** Runs initial scene classification and engine/tag matching across all Pass 4 nodes.
-- **Engine Segmented Toggle (`Vanilla Foundry 5e` / `Agro Base Kit` per scene):** Switches a scene's assigned engine. To enforce the 1-engine-per-scene invariant, switching engines automatically clears tags from the previous engine and seeds a valid default tag from the newly selected engine's catalog.
-- **Remove Tag Button (`×` on each tag row):** Removes an approved tag from that scene (hidden when only 1 tag remains, ensuring every scene keeps at least one valid tag).
-- **Add Tag Dropdown (`select` per scene):** Lists only remaining valid capability or Foundry-compatible Field Matrix recipe tags belonging to that scene's currently assigned engine (cross-engine tags are strictly filtered out).
-- **Add Tag Button (`+ Add Tag`):** Appends the selected tag from the dropdown into the scene's approved tag list; disabled until a tag is chosen.
-- **Re-roll Scene Routing (`Re-roll Scene Routing`, secondary button):** Regenerates the entire scene classification and routing proposal from locked Pass 4.
-- **Approve & Lock Pass 5 (`Approve & Lock Pass 5`, success CTA):** Persists all manual engine switches and tag edits, locks Pass 5 (converting toggles into read-only engine labels), and unlocks Pass 06.
-- **Left Rail Steps `01`–`04`:** Completed with checkmarks and clickable for read-only review.
+### Persistent Adventure Context
+- **Adventure Hero Banner:** Displays the adventure's hero artwork, working title, and caption carried over from Step 2.
+
+### Scene Routing & Tag Controls
+- **Classify & Route Scenes (shown before routing exists):** Analyzes all Step 4 nodes against the encounter archetype guidelines and assigns each scene an initial engine and matching tags.
+- **Routing Summary Counts:** Live readout of how many scenes are routed in total, how many are assigned to Vanilla Foundry 5e, and how many are assigned to Agro Base Kit.
+- **Engine Toggle Buttons (`Vanilla Foundry 5e` / `Agro Base Kit` per scene):** Switches that scene between the two engines. Switching engines clears any tags from the previous engine and assigns a valid default tag from the newly selected engine so engines are never mixed within one scene.
+- **Remove Tag Button (`×` on each approved tag):** Removes that tag from the scene's approved list. Hidden whenever a scene has only 1 tag left so every scene retains at least one valid tag.
+- **Add Tag Dropdown (`Add a <Engine> recipe or capability tag...` per scene):** Lists only valid, unused tags belonging to that scene's currently selected engine (filtering out cross-engine or incompatible tags).
+- **Add Tag Button (`+ Add Tag` per scene):** Adds the currently selected dropdown tag into that scene's approved tag list. Disabled until a tag is chosen in the dropdown.
+- **Handoff & Chapter Flow Summary:** Read-only overview explaining how player state transitions cleanly between Vanilla Foundry 5e chapters and Agro Base Kit chapters.
+
+### Workflow Action Buttons
+- **Re-roll Scene Routing:** Discards the current routing manifest and generates a fresh engine classification and tag proposal.
+- **Approve & Lock Pass 5:** Saves all manual engine switches and tag edits, locks Step 5 into read-only mode, and unlocks Step 6.

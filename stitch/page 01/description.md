@@ -1,44 +1,38 @@
-# Page 01 — Pass 01: Strategy Selection & Lore-Seeded Premise
+# Page 01 — Strategy Selection & Lore-Seeded Premise
 
-## Purpose
-Pass 01 is the entry gateway of the 7-pass Adventure Dossier Builder. It lets the designer select one or more local Writing Strategy white papers (copied directly into the active job folder), optionally steer the adventure's genre, style, party level, Severed Valleys location, and concept spark, and generate a grounded 5e premise. Once generated (shown in `screenshot-result.png`), the user can iterate freely before approving and locking Pass 01 to unlock Pass 02.
+## What This Page Does
+This is Step 1 of a 7-step forward-only adventure design workflow. On this page, the user chooses one or more writing strategy reference documents, optionally fills out creative direction preferences for a Dungeons & Dragons 5e adventure set in the Severed Valleys, and generates a premise grounded in the local lore catalog. After a premise is generated, the user can iterate on it or approve and lock Step 1 to unlock Step 2.
 
-## Included Assets
-- `screenshot.png` — Primary Strategy Selection & Creative Brief Form state (Azure Abyss theme).
-- `screenshot-result.png` — Generated Premise Result state prior to locking.
-- `page.html` — Exact rendered HTML markup of the form state.
-- `styles.css` — Exact compiled stylesheet (Azure Abyss tokens, semantic roles, theme picker, Tailwind + app styles).
+## Buttons, Controls, and Form Fields
 
-## Interactive Controls & Form Fields
+### Global Navigation & Job Controls
+- **Theme Switcher (`Azure Abyss`):** Opens a dropdown of saved visual themes and changes the active theme for the app.
+- **Jobs (`Jobs (N)`):** Opens a list of all saved adventure job folders so the user can resume an existing adventure, switch between jobs, start a new one, or delete old jobs.
+- **New Adventure (`+ New Adventure`):** Creates a fresh adventure job folder and resets the workspace to Step 1 with no generated content or hero artwork yet.
+- **7-Pass Navigation Steps (`01` through `07`):** Shows progress across the 7 workflow stages. Step `01` is active; Steps `02` through `07` stay disabled until each preceding step is approved and locked. Completed steps remain clickable so the user can review earlier locked decisions.
 
-### Persistent Shell Controls (Header & Left Rail)
-- **Theme Switcher (`Azure Abyss ▾`):** Opens the 102-theme dropdown picker and switches CSS custom property themes live.
-- **Jobs (`Jobs (N)`):** Opens the saved jobs modal to switch between or delete existing adventure folders.
-- **New Adventure (`+ New Adventure`):** Starts a brand-new empty job folder at Pass 01.
-- **Left Rail Steps (`01`–`07`):** Step `01` is marked **Active**; steps `02`–`07` are disabled with padlock icons until earlier passes lock.
+### Writing Strategy Documents
+- **Filter strategies (`Filter strategies...`):** Search field that filters the list of available writing strategy documents by title, filename, or summary text.
+- **Selected Counter (`N selected`):** Displays how many strategy documents are currently checked. At least one document must be checked before generating a premise.
+- **Strategy Checkboxes:** Each strategy item has a checkbox. Checking a strategy selects it to be copied into the active job folder and used as creative guidance when generating this adventure.
 
-### Section 1: Writing Strategy Documents
-- **Filter strategies input (`type="search"`):** Real-time keyword filter narrowing the scrollable grid of bundled `.md`, `.txt`, `.docx`, and `.json` writing strategy documents.
-- **Selection counter (`N selected`):** Live tabular count of checked strategy documents. At least one document is required before submitting.
-- **Strategy checkboxes (2-column scrollable grid):** Clicking any card toggles selection (`.theme-surface-chosen` when checked). Selected files are physically copied into `jobs/<jobId>/strategies/` and fed into every downstream pass.
+### Creative Brief Preferences (Optional)
+- **Genre (`Genre`):** Optional dropdown to guide the adventure's genre (or leave blank to let the generator decide).
+- **Adventure Style / Vibe (`Adventure Style / Vibe`):** Optional dropdown to guide the core play loop, such as Investigation, Heist, Rescue, Survival, or Diplomatic Standoff.
+- **Target Party Level (`Target Party Level`):** Optional dropdown to set the 5e play tier (Tiers 1 through 4, or flexible).
+- **Filter locations (`Filter locations...`):** Search field that narrows the options in the Severed Valleys Location dropdown.
+- **Severed Valleys Location (`Severed Valleys Location`):** Optional dropdown of indexed locations from the Severed Valleys lore catalog so the user can anchor the premise to a specific place or leave it open.
+- **Concept Seed / Spark (`Concept Seed / Spark`):** Single-line text field for an optional hook, visual image, rival faction, or "what if" idea.
+- **Additional Preferences or Constraints (`Additional Preferences or Constraints`):** Multi-line text area for optional tone cues, pacing notes, specific NPCs to include, or creative constraints.
 
-### Section 2: Creative Brief Preferences (Optional)
-- **Genre (`select#brief-genre`):** Optional genre steer (`Open / Surprise me`, `Mystery`, `Political Intrigue`, `Science-Fantasy`, `Folklore Horror`, `Frontier Survival`, `Caper`, `Exploration`, `Drama`, `Arcane Investigation`).
-- **Adventure Style / Vibe (`select#brief-style`):** Optional play-loop steer (`Rescue`, `Heist`, `Investigation`, `Infiltration`, `Escort`, `Defense`, `Salvage`, `Diplomatic Standoff`, `Survival`, `Caper`).
-- **Target Party Level (`select#brief-level`):** Optional 5e play tier (`Flexible 5e tier`, Tiers 1–4).
-- **Filter locations input (`type="search"`):** Narrows the Severed Valleys catalog location dropdown.
-- **Severed Valleys Location (`select#brief-location`):** Selects a canonical location from the local Severed Valleys lore catalog (or leaves it open to any indexed location).
-- **Concept Seed / Spark (`input#brief-seed`):** Single-line hook, visual image, rival faction, or "what if" seed.
-- **Additional Preferences or Constraints (`textarea#brief-notes`):** Multi-line field for tone cues, pacing notes, or specific NPCs/constraints.
+### Form Action Buttons
+- **Reset Form:** Clears all checked strategies, search filters, and optional brief inputs, resetting Step 1 to a clean state.
+- **Back to Result (shown only when editing after a premise has already been generated):** Returns to the generated premise view without discarding it.
+- **Generate Premise:** Validates that at least one strategy is checked, copies the checked strategy files into the job folder, and requests a new lore-seeded premise.
 
-### Form Footer Actions
-- **Reset Form (`Reset Form`):** Clears all checked strategies, filters, and brief fields and resets Pass 01 draft data.
-- **Back to Result (`Back to Result`, shown only when editing after a draft exists):** Returns to the generated premise result without regenerating.
-- **Generate Premise (`Generate Premise`, primary CTA):** Validates that at least one strategy is checked, copies selected strategy files into the job folder, and triggers Pass 01 generation.
-
-### Generated Result View Actions (see `screenshot-result.png`)
-- **Re-roll:** Generates a completely different premise using the same selected strategies and brief constraints.
-- **Remix:** Keeps the general creative direction while injecting fresh twists.
-- **Fine Tune:** Reopens the form pre-filled with the current strategy selections and brief inputs for manual edits.
-- **Reset:** Clears all selections and returns to a blank Pass 01 form.
-- **Approve & Lock Pass 1 (success CTA):** Permanently locks Pass 01's premise and lore seeds, updates the job title, and unlocks Pass 02.
+### Post-Generation Iteration & Locking Buttons (Displayed Once a Premise Exists)
+- **Re-roll:** Generates a completely different premise while keeping the user's selected strategies and brief inputs.
+- **Remix:** Keeps the general creative direction of the current premise while introducing fresh twists.
+- **Fine Tune:** Returns to the form pre-filled with the current strategy selections and brief inputs so the user can adjust them and regenerate.
+- **Reset:** Clears all current Step 1 selections and returns to an empty form.
+- **Approve & Lock Pass 1:** Permanently locks the premise and selected lore seeds for this job and unlocks Step 2.

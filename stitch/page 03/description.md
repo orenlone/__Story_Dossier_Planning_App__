@@ -1,28 +1,25 @@
-# Page 03 — Pass 03: Flawed Opening Premises
+# Page 03 — Flawed Opening Premises
 
-## Purpose
-Pass 03 conceals the locked Pass 02 Hidden True Story behind a playable surface misunderstanding, rumor, or cover story. It presents 4 distinct flawed-opening candidates, allows the designer to select the strongest player-facing hook, optionally refine the opening wording before locking, and locks the chosen angle to unlock Pass 04.
+## What This Page Does
+This is Step 3 of the 7-step adventure workflow. It hides the locked Step 2 true story behind a playable surface misunderstanding, rumor, or cover story that draws the party into the adventure. The page generates 4 distinct flawed opening candidates, lets the user pick the strongest opening hook, allows optional manual wording tweaks before locking, and locks the chosen opening to unlock Step 4.
 
-## Included Assets
-- `screenshot.png` — Full-page capture of Pass 03 with 4 candidate cards and pre-lock editor (Azure Abyss theme).
-- `hero.jpg` — Adventure hero artwork rendered in the compact top banner.
-- `page.html` — Exact rendered HTML markup (referencing `./hero.jpg` and `./styles.css`).
-- `styles.css` — Exact compiled stylesheet for Azure Abyss.
+## Buttons, Controls, and Form Fields
 
-## Page Sections & Visual Hierarchy
-1. **Compact Hero Banner (`JobHeroBanner`, banner variant):** Wide cropped atmospheric strip of the Pass 2 hero artwork with working title and caption.
-2. **Pass Header:** `Pass 03 of 07 · Active gateway` title and workflow guidance.
-3. **Candidate Selection Grid (2x2 Radio Cards):** Four selectable cards (`.theme-surface-chosen` on the active card, `.theme-surface-interactive` on unselected cards), each displaying:
-   - Angle Title (e.g., *The Stalled Toll Quarantine*)
-   - Surface Premise (what the party initially believes)
-   - Party Hook, Apparent Goal, and Reveal Alignment (how the false assumption points toward the real Pass 2 truth)
-4. **Optional Tweak Before Locking Panel:** Two side-by-side editable textareas bound live to the currently selected candidate so the designer can fine-tune wording before locking.
+### Global Navigation & Job Controls
+- **Theme Switcher:** Switches the active theme across the application.
+- **Jobs (`Jobs (N)`):** Opens the saved jobs list to switch, create, or delete adventure jobs.
+- **New Adventure (`+ New Adventure`):** Starts a new empty adventure job at Step 1.
+- **7-Pass Navigation Steps (`01` through `07`):** Steps `01` and `02` are marked complete and clickable for read-only review. Step `03` is active. Steps `04` through `07` remain locked until Step `03` is approved.
 
-## Interactive Controls & Form Fields
-- **Generate Opening Candidates (Empty state CTA, before generation):** Generates 4 distinct flawed opening angles grounded in the locked Pass 2 story.
-- **Candidate Radio Cards (`input[type="radio"][name="pass3-candidate"]`):** Selects one of the 4 opening candidates as active and loads its wording into the pre-lock tweak fields below.
-- **Surface Premise (`textarea#p3-surface`):** Editable multi-line field allowing direct refinement of what the party initially believes before locking Pass 03.
-- **Party Hook & Apparent Goal (`textarea#p3-hook`):** Editable multi-line field allowing direct refinement of the party's initial call to action before locking Pass 03.
-- **Re-roll All Candidates (`Re-roll All Candidates`, secondary button):** Replaces all 4 candidates with a fresh set of opening misunderstandings.
-- **Approve & Lock Pass 3 (`Approve & Lock Pass 3`, success CTA):** Saves the selected candidate (including any manual wording tweaks), collapses Pass 03 into a locked hero summary card, and unlocks Pass 04.
-- **Left Rail Steps `01`–`02`:** Completed with checkmarks and clickable for read-only review.
+### Persistent Adventure Context
+- **Adventure Hero Banner:** Displays the adventure's hero artwork, working title, and caption carried over from Step 2.
+
+### Candidate Selection & Pre-Lock Editing
+- **Generate Opening Candidates (shown before candidates exist):** Generates 4 distinct flawed opening misunderstandings grounded in the locked Step 2 story.
+- **Flawed Opening Candidate Radio Options (4 candidates):** Radio selection allowing the user to pick exactly one candidate. Each candidate presents an Angle Title, Surface Premise (what the party initially believes), Party Hook, Apparent Goal, and Reveal Alignment (how the false assumption points toward the real truth). Selecting a candidate loads its wording into the editable fields below.
+- **Surface Premise (`Surface Premise` text area):** Editable multi-line field allowing the user to revise what the party initially believes before locking Step 3.
+- **Party Hook & Apparent Goal (`Party Hook & Apparent Goal` text area):** Editable multi-line field allowing the user to revise how the party is drawn in before locking Step 3.
+
+### Workflow Action Buttons
+- **Re-roll All Candidates:** Discards all 4 current opening candidates and generates a fresh set of 4 options.
+- **Approve & Lock Pass 3:** Saves the chosen candidate along with any manual wording tweaks, locks Step 3 into a read-only locked opening summary, and unlocks Step 4.

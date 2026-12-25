@@ -1,29 +1,26 @@
-# Page 04 — Pass 04: Non-Linear Story Nodes
+# Page 04 — Non-Linear Story Nodes
 
-## Purpose
-Pass 04 dismantles the linear Pass 02 plot into an open, non-linear web of explorable story nodes—explicitly without game mechanics yet. Each node pairs the party's surface expectation (from Pass 03) with a fragment of the hidden truth (from Pass 02), anchored by catalog NPC cues, silent environmental storytelling, physical handouts, and outbound connections leading to a decisive convergence reveal.
+## What This Page Does
+This is Step 4 of the 7-step adventure workflow. It breaks the locked Step 2 linear plot apart into an open, non-linear web of connected story nodes without introducing game mechanics yet. Each node pairs what the players expect on the surface (from Step 3) with a piece of the hidden truth (from Step 2), supported by catalog NPC behaviors, environmental cues, physical handouts, and links to other nodes leading into a final convergence and reveal.
 
-## Included Assets
-- `screenshot.png` — Full-page capture of Pass 04 showing Opening Entry Point, Node Web Connectivity, 3 detailed Story Nodes, and Convergence Reveal (Azure Abyss theme).
-- `hero.jpg` — Adventure hero artwork rendered in the compact top banner.
-- `page.html` — Exact rendered HTML markup (referencing `./hero.jpg` and `./styles.css`).
-- `styles.css` — Exact compiled stylesheet for Azure Abyss.
+## Buttons, Controls, and Interactive Elements
 
-## Page Sections & Visual Hierarchy
-1. **Compact Hero Banner:** Persistent atmospheric header strip from Pass 02.
-2. **Pass Header:** `Pass 04 of 07 · Active gateway`.
-3. **Opening Entry Point Callout (`.theme-hero`):** Highlighted gradient block showing the starting location, initial node IDs (`N1, N2`), and opening scene setup.
-4. **Node Web Connectivity Strip:** Compact horizontal graph summary (`N1 -> N2, N3`, `N2 -> N3`, `N3 -> Convergence`) showing how every node connects non-linearly.
-5. **Story Node Cards (`N1`, `N2`, `N3`, ...):** Each card structures:
-   - Node ID, Title, and outbound link list
-   - Two-column contrast: **Surface Expectation (Misunderstanding)** vs. **Hidden Truth Fragment**
-   - **Catalog Entities Present:** Canonical IDs and observable behavioral signals
-   - Three-column Discovery Channels: **NPC Cues**, **Environmental Cues**, and **Literal Handouts**
-   - **Connections & Leads:** Specific triggers pointing to linked nodes
-6. **Convergence & Reveal Trigger Callout (`.theme-hero`):** Summarizes the trigger condition, synthesis of the hidden truth, and bulleted decisive party choices.
+### Global Navigation & Job Controls
+- **Theme Switcher:** Switches the active theme across the application.
+- **Jobs (`Jobs (N)`):** Opens the saved jobs list to switch, create, or delete adventure jobs.
+- **New Adventure (`+ New Adventure`):** Starts a new empty adventure job at Step 1.
+- **7-Pass Navigation Steps (`01` through `07`):** Steps `01` through `03` are marked complete and clickable for read-only review. Step `04` is active. Steps `05` through `07` remain locked until Step `04` is approved.
 
-## Interactive Controls & Buttons
-- **Generate Story Nodes (Empty state CTA, before generation):** Fractures the locked Pass 2 story and Pass 3 opening into an interconnected node web.
-- **Re-roll Story Nodes (`Re-roll Story Nodes`, secondary button):** Generates a new non-linear node topology and clue distribution while honoring locked Passes 1–3.
-- **Approve & Lock Pass 4 (`Approve & Lock Pass 4`, success CTA):** Permanently locks the non-linear node web into the job folder and unlocks Pass 05 (Engine Routing).
-- **Left Rail Steps `01`–`03`:** Completed with checkmarks and clickable for read-only review.
+### Persistent Adventure Context
+- **Adventure Hero Banner:** Displays the adventure's hero artwork, working title, and caption carried over from Step 2.
+
+### Story Node Review Content
+- **Opening Entry Point:** Shows the starting location, opening setup summary, and which initial node IDs players can investigate first.
+- **Node Web Connectivity:** Summarizes which nodes link to which other nodes and where the web converges.
+- **Story Nodes (`N1`, `N2`, `N3`, etc.):** Each node presents its surface expectation, hidden truth fragment, catalog entities present with behavioral signals, NPC cues, environmental cues, literal handouts, and outbound connections/leads.
+- **Convergence & Reveal Trigger:** Summarizes what triggers the adventure's reveal, how the clues synthesize into the hidden truth, and the decisive choices left to the party.
+
+### Workflow Action Buttons
+- **Generate Story Nodes (shown before nodes exist):** Dismantles the locked Step 2 story and Step 3 opening into a non-linear node web.
+- **Re-roll Story Nodes:** Discards the current node web and generates an alternative non-linear structure and clue distribution.
+- **Approve & Lock Pass 4:** Permanently locks the non-linear story nodes for this job and unlocks Step 5.
