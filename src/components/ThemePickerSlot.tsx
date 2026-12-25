@@ -33,9 +33,20 @@ const STARSEED_THEME: ThemeOption = {
   name: 'Starseed',
   group: 'Featured',
   icon: '✦',
-  mood: 'Deep cosmic indigo, cobalt vaults, luminous teal & seafoam',
+  mood: 'Stitch cosmic indigo, obsidian cards, cobalt & seafoam',
+  swatches: ['#10022A', '#000000', '#00C6BF', '#69F0C7'],
+};
+
+const ABYSSAL_HALO_THEME: ThemeOption = {
+  id: 'abyssal-halo',
+  name: 'Abyssal Halo',
+  group: 'Featured',
+  icon: '🌊',
+  mood: 'Cosmic indigo with luminous teal top wash & cobalt vaults',
   swatches: ['#10022a', '#041b5c', '#00c6bf', '#69f0c7'],
 };
+
+const FEATURED_THEMES: ThemeOption[] = [STARSEED_THEME, ABYSSAL_HALO_THEME];
 
 export function ThemePickerSlot() {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -52,9 +63,10 @@ export function ThemePickerSlot() {
       .then((mod: ThemePickerModule) => {
         if (cancelled || !mountEl) return;
         const baseThemes = Array.isArray(mod.THEMES) ? mod.THEMES : [];
+        const featuredIds = new Set(FEATURED_THEMES.map((t) => t.id));
         const mergedThemes = [
-          STARSEED_THEME,
-          ...baseThemes.filter((t) => t.id !== STARSEED_THEME.id),
+          ...FEATURED_THEMES,
+          ...baseThemes.filter((t) => !featuredIds.has(t.id)),
         ];
         instance = mod.initThemePicker({
           mountElement: mountEl,

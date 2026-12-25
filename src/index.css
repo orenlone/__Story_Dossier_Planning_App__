@@ -14,9 +14,172 @@
 
 /* ==========================================================================
    THEME: Starseed (starseed) — Featured #1 Default Theme
-   Deep cosmic indigo, cobalt vaults, luminous teal & seafoam accents
+   Exact palette & surfaces delivered by Stitch:
+   #10022A cosmic indigo canvas, #000000 obsidian cards, #04055D cobalt header
+   & selected cards, #0E033E sidebar, #00C6BF cyan & #69F0C7 seafoam accents
    ========================================================================== */
 [data-theme="starseed"] {
+  color-scheme: dark;
+
+  /* Tier 1 Base Tokens */
+  --bg-primary: #10022A;
+  --bg-reading: #10022A;
+  --bg-secondary: #0E033E;
+  --bg-sidebar-alt: #0E033E;
+  --bg-topnav: #04055D;
+  --border-topnav: #00C6BF;
+  --text-topnav-title: #69F0C7;
+  --bg-topnav-btn: #000000;
+  --border-topnav-btn: #004A9B;
+  --text-topnav-btn: #e0f8ff;
+
+  --bg-sidebar1: #0E033E;
+  --border-sidebar1: #004A9B;
+  --bg-sidebar1-header: #0E033E;
+  --sidebar1-brand: #69F0C7;
+  --sidebar1-sub: #00A3CA;
+  --sidebar1-group: #00A3CA;
+  --sidebar1-item-text: #e0f8ff;
+  --sidebar1-item-hover-bg: #04055D;
+  --sidebar1-item-hover-text: #e0f8ff;
+  --sidebar1-item-active-bg: rgba(0, 74, 155, 0.35);
+  --sidebar1-item-active-border: #00C6BF;
+  --sidebar1-item-active-text: #e0f8ff;
+
+  --bg-card: #000000;
+  --bg-card-hover: #04055D;
+  --bg-card-chosen: #04055D;
+  --border-card: #002C7B;
+  --border-card-chosen: #00C6BF;
+  --border-chosen: #00C6BF;
+  --card-glow: 0 0 18px -2px rgba(0, 198, 191, 0.35);
+  --shadow-hover: 0 0 16px -2px rgba(0, 198, 191, 0.28);
+  --bg-hero: #04055D;
+
+  --bg-search-input: #000000;
+  --border-search: #002C7B;
+  --border-search-focus: #00C6BF;
+  --text-search: #e0f8ff;
+
+  --accent: #69F0C7;
+  --accent-hover: #00C6BF;
+  --accent-secondary: #69F0C7;
+  --accent-tertiary: #00C6BF;
+  --accent-quaternary: #69F0C7;
+  --accent-subtle: rgba(0, 198, 191, 0.16);
+  --accent-glow: rgba(0, 198, 191, 0.35);
+
+  --text-main: #e0f8ff;
+  --text-muted: #00A3CA;
+  --text-bright: #e0f8ff;
+  --text-bold: #ffffff;
+  --border-color: #002C7B;
+  --border-hr: #002C7B;
+
+  --bg-quote: #04055D;
+  --border-quote: #00C6BF;
+  --text-quote: #e0f8ff;
+  --bg-code: #000000;
+  --border-code: #002C7B;
+  --text-code: #69F0C7;
+
+  --chip-bg: rgba(4, 5, 93, 0.8);
+  --chip-border: rgba(0, 198, 191, 0.4);
+  --chip-text: #e0f8ff;
+  --bg-badge: rgba(4, 5, 93, 0.75);
+  --border-badge: rgba(0, 198, 191, 0.35);
+  --text-badge: #00C6BF;
+  --bg-tag: rgba(105, 240, 199, 0.15);
+  --border-tag: rgba(105, 240, 199, 0.4);
+  --text-tag: #69F0C7;
+
+  --status-saved: #69F0C7;
+  --status-saving: #fbbf24;
+  --status-unsaved: #fb7185;
+
+  --scrollbar-track: #0E033E;
+  --scrollbar-thumb: #002C7B;
+  --scrollbar-thumb-hover: #00C6BF;
+
+  /* Tier 2 Semantic Role Overrides */
+  --theme-canvas-bg: #10022A;
+  --theme-canvas-text: #e0f8ff;
+  --theme-canvas-muted: #00A3CA;
+  --theme-canvas-bright: #e0f8ff;
+
+  --theme-surface-bg: #000000;
+  --theme-surface-hover: #04055D;
+  --theme-surface-border: #002C7B;
+  --theme-surface-glow: 0 0 18px -2px rgba(0, 198, 191, 0.35);
+  --theme-surface-chosen: #04055D;
+  --theme-surface-border-chosen: #00C6BF;
+
+  --theme-header-bg: #04055D;
+  --theme-header-border: #00C6BF;
+  --theme-header-text: #69F0C7;
+
+  --theme-nav-primary-bg: #0E033E;
+  --theme-nav-primary-border: #004A9B;
+  --theme-nav-primary-brand: #69F0C7;
+  --theme-nav-primary-sub: #00A3CA;
+  --theme-nav-primary-item: #e0f8ff;
+  --theme-nav-primary-item-hover-bg: #04055D;
+  --theme-nav-primary-item-active-bg: rgba(0, 74, 155, 0.35);
+  --theme-nav-primary-item-active-text: #e0f8ff;
+
+  --theme-field-bg: #000000;
+  --theme-field-border: #002C7B;
+  --theme-field-focus: #00C6BF;
+  --theme-field-text: #e0f8ff;
+  --theme-field-placeholder: #00A3CA;
+
+  --theme-hero-bg: #04055D;
+  --theme-hero-border: #00C6BF;
+
+  --theme-accent-primary: #69F0C7;
+  --theme-accent-secondary: #00C6BF;
+  --theme-accent-tertiary: #00A3CA;
+  --theme-accent-quaternary: #69F0C7;
+  --theme-text-bold: #ffffff;
+  --theme-quote-bg: rgba(4, 5, 93, 0.55);
+  --theme-quote-border: #00C6BF;
+  --theme-quote-text: #e0f8ff;
+  --theme-code-bg: #000000;
+  --theme-code-border: #002C7B;
+  --theme-code-text: #69F0C7;
+  --theme-divider: #002C7B;
+
+  --theme-chip-bg: rgba(4, 5, 93, 0.8);
+  --theme-chip-border: rgba(0, 198, 191, 0.4);
+  --theme-chip-text: #e0f8ff;
+  --theme-badge-bg: rgba(4, 5, 93, 0.75);
+  --theme-badge-border: rgba(0, 198, 191, 0.35);
+  --theme-badge-text: #00C6BF;
+  --theme-tag-bg: rgba(105, 240, 199, 0.15);
+  --theme-tag-border: rgba(105, 240, 199, 0.4);
+  --theme-tag-text: #69F0C7;
+
+  --theme-status-saved: #69F0C7;
+  --theme-status-saving: #fbbf24;
+  --theme-status-unsaved: #fb7185;
+
+  --theme-scrollbar-track: #0E033E;
+  --theme-scrollbar-thumb: #002C7B;
+  --theme-scrollbar-thumb-hover: #00C6BF;
+}
+
+.theme-opt-item[data-theme-id="starseed"] {
+  --item-accent: #69F0C7;
+  --item-bg: rgba(105, 240, 199, 0.14);
+  --item-border: #00C6BF;
+  --item-glow: rgba(0, 198, 191, 0.28);
+}
+
+/* ==========================================================================
+   THEME: Abyssal Halo (abyssal-halo) — Featured #2 Theme
+   Cosmic indigo with luminous teal top radial wash, #030513 cards & cobalt vaults
+   ========================================================================== */
+[data-theme="abyssal-halo"] {
   color-scheme: dark;
 
   /* Tier 1 Base Tokens */
@@ -99,7 +262,7 @@
   --scrollbar-thumb: #004a9b;
   --scrollbar-thumb-hover: #00c6bf;
 
-  /* Tier 2 Semantic Role Overrides (explicit so Starseed always resolves cleanly) */
+  /* Tier 2 Semantic Role Overrides */
   --theme-canvas-bg: #10022a;
   --theme-canvas-text: #e0f8ff;
   --theme-canvas-muted: #00a3ca;
@@ -166,7 +329,7 @@
   --theme-scrollbar-thumb-hover: #00c6bf;
 }
 
-.theme-opt-item[data-theme-id="starseed"] {
+.theme-opt-item[data-theme-id="abyssal-halo"] {
   --item-accent: #00c6bf;
   --item-bg: rgba(0, 198, 191, 0.14);
   --item-border: #69f0c7;
