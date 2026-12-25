@@ -1,18 +1,45 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="midnight">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Google AI Studio App</title>
-    <meta name="description" content="An application built with Google AI Studio." />
-    <meta property="og:title" content="My Google AI Studio App" />
-    <meta property="og:description" content="An application built with Google AI Studio." />
+    <title>5e + Agro Base Kit Adventure Dossier Builder</title>
+    <meta
+      name="description"
+      content="A stateful, forward-only 7-pass studio for crafting D&D 5e and Agro Base Kit adventure dossiers seeded with Severed Valleys lore and Field Matrix recipes."
+    />
+    <meta property="og:title" content="5e + Agro Base Kit Adventure Dossier Builder" />
+    <meta
+      property="og:description"
+      content="A stateful, forward-only 7-pass studio for crafting D&D 5e and Agro Base Kit adventure dossiers seeded with Severed Valleys lore and Field Matrix recipes."
+    />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- 1. Universal Anti-FOUC Bootloader (Executes before CSS) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('adventure-dossier-builder-theme') || 'midnight';
+          document.documentElement.setAttribute('data-theme', saved);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- 2. Typography (Display: Fraunces, Body: Plus Jakarta Sans, Mono: JetBrains Mono) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- 3. Standalone Themes_App 102-Theme Engine & Picker (Strict Load Order) -->
+    <link rel="stylesheet" href="/vendor/themes/themes.all.css" />
+    <link rel="stylesheet" href="/vendor/themes/themes.picker.css" />
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-

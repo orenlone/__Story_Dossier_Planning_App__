@@ -1,0 +1,216 @@
+/* ==========================================================================
+   STANDALONE THEME PICKER COMPONENT STYLES
+   ========================================================================== */
+
+.theme-picker-container {
+  position: relative;
+  display: inline-block;
+  font-family: inherit;
+  font-size: 14px;
+  user-select: none;
+}
+
+/* Toggle Trigger Button */
+.theme-switcher-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-card, #151b23);
+  border: 1px solid var(--border-card, #2c3646);
+  border-radius: 6px;
+  padding: 6px 12px;
+  color: var(--text-bright, #ffffff);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  line-height: 1.4;
+}
+
+.theme-switcher-btn:hover,
+.theme-switcher-btn[aria-expanded="true"] {
+  border-color: var(--accent, #f59e0b);
+  background: var(--bg-card-hover, #1b232e);
+  box-shadow: 0 0 10px var(--accent-glow, rgba(245, 158, 11, 0.28));
+}
+
+.theme-btn-icon {
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.theme-btn-label {
+  white-space: nowrap;
+}
+
+.dropdown-arrow {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  transition: transform 0.2s ease;
+}
+
+.theme-switcher-btn[aria-expanded="true"] .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu Overlay */
+.theme-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 310px;
+  background: var(--bg-card, #151b23);
+  border: 1px solid var(--border-card, #2c3646);
+  border-radius: 10px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--border-color, #242c39);
+  padding: 8px;
+  display: none;
+  flex-direction: column;
+  gap: 3px;
+  z-index: 2500;
+  backdrop-filter: blur(10px);
+  animation: themeDropFade 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+.theme-dropdown.show {
+  display: flex;
+}
+
+@keyframes themeDropFade {
+  from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.theme-dropdown-header {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent, #f59e0b);
+  padding: 6px 10px 8px;
+  border-bottom: 1px solid var(--border-color, #242c39);
+  margin-bottom: 4px;
+}
+
+.theme-dropdown-divider {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent, #f59e0b);
+  padding: 8px 10px 4px;
+  border-top: 1px solid var(--border-color, #242c39);
+  margin-top: 6px;
+  margin-bottom: 2px;
+}
+
+.theme-dropdown-divider:first-child {
+  border-top: none;
+  margin-top: 0;
+  padding-top: 4px;
+}
+
+/* Option Row Item */
+.theme-opt-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-main, #e2e8f0);
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+  transition: all 0.12s ease;
+  width: 100%;
+}
+
+.theme-opt-left {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  flex: 1;
+}
+
+.theme-opt-icon {
+  font-size: 1.05rem;
+  line-height: 1;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.theme-opt-meta {
+  min-width: 0;
+  flex: 1;
+}
+
+.theme-opt-name {
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.15s ease;
+}
+
+.theme-opt-mood {
+  font-size: 0.68rem;
+  color: var(--text-muted, #94a3b8);
+  line-height: 1.2;
+  margin-top: 1px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.15s ease;
+}
+
+.theme-opt-swatches {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+.theme-swatch-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Hover and Active Dynamic Theme Rendering */
+.theme-opt-item:hover,
+.theme-opt-item.active {
+  background: var(--item-bg, rgba(245, 158, 11, 0.12));
+  border-color: var(--item-border, #f59e0b);
+  box-shadow: 0 0 14px var(--item-glow, rgba(245, 158, 11, 0.25));
+}
+
+.theme-opt-item:hover .theme-opt-name,
+.theme-opt-item.active .theme-opt-name {
+  color: var(--item-accent, #f59e0b);
+}
+
+.theme-opt-item:hover .theme-opt-mood,
+.theme-opt-item.active .theme-opt-mood {
+  color: var(--item-accent, #f59e0b);
+  opacity: 0.95;
+}
+
+.theme-opt-item:hover .theme-opt-icon,
+.theme-opt-item.active .theme-opt-icon {
+  transform: scale(1.15);
+}
+
+.theme-opt-item:focus-visible {
+  outline: 2px solid var(--accent, #f59e0b);
+  outline-offset: 1px;
+}

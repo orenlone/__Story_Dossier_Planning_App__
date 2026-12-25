@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "5e + Agro Base Kit Adventure Dossier Builder",
+  "description": "A stateful, forward-only 7-pass studio for crafting D&D 5e and Agro Base Kit adventure dossiers seeded with Severed Valleys lore and Field Matrix recipes.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

@@ -1,0 +1,47 @@
+/* ==========================================================================
+   THEME: Midnight Slate (midnight)
+   Group: Classic
+   Mood: Nordic slate, gold highlights
+   ========================================================================== */
+
+:root, [data-theme="midnight"] {
+  --bg-primary: #0b0f15;
+  --bg-secondary: #10151c;
+  --bg-sidebar-alt: #0d1218;
+  --bg-card: #151b23;
+  --bg-card-hover: #1b232e;
+  --bg-card-chosen: #1a202a;
+  --bg-hero: #131821;
+  --bg-inset: rgba(0, 0, 0, 0.32);
+  --border-color: #242c39;
+  --border-card: #2c3646;
+  --border-chosen: #f59e0b;
+  --accent: #f59e0b;
+  --accent-hover: #fbbf24;
+  --accent-subtle: rgba(245, 158, 11, 0.14);
+  --accent-glow: rgba(245, 158, 11, 0.28);
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+  --text-bright: #ffffff;
+  --chip-bg: #1c2430;
+  --chip-text: #cbd5e1;
+  --chip-border: #303b4d;
+  --chip-level: #f59e0b;
+  --chip-duration: #38bdf8;
+  --chip-setting: #94a3b8;
+  --chip-monster: #f87171;
+  --status-saved: #10b981;
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 10px 28px -4px rgba(245, 158, 11, 0.22);
+  --scrollbar-track: #0b0f15;
+  --scrollbar-thumb: #283344;
+  --scrollbar-thumb-hover: #f59e0b;
+}
+
+/* Theme Dropdown Option Styling */
+.theme-opt-item[data-theme-id="midnight"] {
+  --item-accent: #f59e0b;
+  --item-bg: rgba(245, 158, 11, 0.12);
+  --item-border: #f59e0b;
+  --item-glow: rgba(245, 158, 11, 0.22);
+}

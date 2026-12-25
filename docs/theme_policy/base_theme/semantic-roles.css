@@ -1,0 +1,130 @@
+/* ==========================================================================
+   TIER 2: SEMANTIC VISUAL ROLE CONTRACT & UNIVERSAL BRIDGE
+   ========================================================================== */
+
+:root, [data-theme] {
+  /* ------------------------------------------------------------------------
+     1. CANVAS & READING AREA
+     ------------------------------------------------------------------------ */
+  --theme-canvas-bg: var(--bg-reading, var(--bg-primary, #0b0f15));
+  --theme-canvas-text: var(--text-main, #e2e8f0);
+  --theme-canvas-muted: var(--text-muted, #94a3b8);
+  --theme-canvas-bright: var(--text-bright, #ffffff);
+
+  /* ------------------------------------------------------------------------
+     2. SURFACES & CONTENT CARDS
+     ------------------------------------------------------------------------ */
+  --theme-surface-bg: var(--bg-card, #151b23);
+  --theme-surface-hover: var(--bg-card-hover, #1b232e);
+  --theme-surface-border: var(--border-card, #2c3646);
+  --theme-surface-glow: var(--card-glow, var(--shadow-hover, 0 10px 28px -4px rgba(245, 158, 11, 0.22)));
+  --theme-surface-chosen: var(--bg-card-chosen, #1a202a);
+  --theme-surface-border-chosen: var(--border-card-chosen, var(--border-chosen, var(--accent, #f59e0b)));
+
+  /* ------------------------------------------------------------------------
+     3. HEADER & NAVIGATION SURFACES
+     ------------------------------------------------------------------------ */
+  --theme-header-bg: var(--bg-topnav, var(--bg-secondary, #10151c));
+  --theme-header-border: var(--border-topnav, var(--border-color, #242c39));
+  --theme-header-text: var(--text-topnav-title, var(--accent, #f59e0b));
+
+  --theme-nav-primary-bg: var(--bg-sidebar1, var(--bg-secondary, #10151c));
+  --theme-nav-primary-border: var(--border-sidebar1, var(--border-color, #242c39));
+  --theme-nav-primary-brand: var(--sidebar1-brand, var(--accent, #f59e0b));
+  --theme-nav-primary-sub: var(--sidebar1-sub, var(--text-muted, #94a3b8));
+  --theme-nav-primary-item: var(--sidebar1-item-text, var(--text-main, #e2e8f0));
+  --theme-nav-primary-item-hover-bg: var(--sidebar1-item-hover-bg, var(--bg-card-hover, #1b232e));
+  --theme-nav-primary-item-active-bg: var(--sidebar1-item-active-bg, var(--accent-subtle, rgba(245, 158, 11, 0.14)));
+  --theme-nav-primary-item-active-text: var(--sidebar1-item-active-text, var(--accent, #f59e0b));
+
+  --theme-nav-secondary-bg: var(--bg-sidebar2, var(--bg-sidebar-alt, #0d1218));
+  --theme-nav-secondary-border: var(--border-sidebar2, var(--border-color, #242c39));
+  --theme-nav-secondary-header: var(--text-toc-header, var(--accent, #f59e0b));
+  --theme-nav-secondary-item: var(--toc-item-text, var(--text-muted, #94a3b8));
+  --theme-nav-secondary-item-hover-bg: var(--toc-item-hover-bg, var(--bg-card-hover, #1b232e));
+  --theme-nav-secondary-item-active-bg: var(--toc-item-active-bg, var(--accent-subtle, rgba(245, 158, 11, 0.14)));
+  --theme-nav-secondary-item-active-text: var(--toc-item-active-text, var(--accent, #f59e0b));
+
+  /* ------------------------------------------------------------------------
+     4. FORM FIELDS & SEARCH CONTROLS
+     ------------------------------------------------------------------------ */
+  --theme-field-bg: var(--bg-search-input, var(--bg-card, #151b23));
+  --theme-field-border: var(--border-search, var(--border-card, #2c3646));
+  --theme-field-focus: var(--border-search-focus, var(--accent, #f59e0b));
+  --theme-field-text: var(--text-search, var(--text-main, #e2e8f0));
+  --theme-field-placeholder: var(--text-muted, #94a3b8);
+
+  /* ------------------------------------------------------------------------
+     5. HERO & CALLOUTS
+     ------------------------------------------------------------------------ */
+  --theme-hero-bg: var(--bg-hero, var(--bg-card, #131821));
+  --theme-hero-border: var(--accent, #f59e0b);
+
+  /* ------------------------------------------------------------------------
+     6. TYPOGRAPHY & PROSE HIERARCHY
+     ------------------------------------------------------------------------ */
+  --theme-accent-primary: var(--accent, #f59e0b);
+  --theme-accent-secondary: var(--accent-secondary, #fabd2f);
+  --theme-accent-tertiary: var(--accent-tertiary, #38bdf8);
+  --theme-accent-quaternary: var(--accent-quaternary, #34d399);
+  --theme-text-bold: var(--text-bold, var(--text-bright, #ffffff));
+  --theme-quote-bg: var(--bg-quote, rgba(0, 0, 0, 0.25));
+  --theme-quote-border: var(--border-quote, var(--accent, #f59e0b));
+  --theme-quote-text: var(--text-quote, var(--text-main, #e2e8f0));
+  --theme-code-bg: var(--bg-code, rgba(0, 0, 0, 0.4));
+  --theme-code-border: var(--border-code, var(--border-card, #2c3646));
+  --theme-code-text: var(--text-code, var(--accent, #f59e0b));
+  --theme-divider: var(--border-hr, var(--border-color, #242c39));
+
+  /* ------------------------------------------------------------------------
+     7. METADATA CHIPS, BADGES & TAGS
+     ------------------------------------------------------------------------ */
+  --theme-chip-bg: var(--chip-bg, #1c2430);
+  --theme-chip-border: var(--chip-border, #303b4d);
+  --theme-chip-text: var(--chip-text, #cbd5e1);
+  --theme-badge-bg: var(--bg-badge, var(--chip-bg, #1c2430));
+  --theme-badge-border: var(--border-badge, var(--chip-border, #303b4d));
+  --theme-badge-text: var(--text-badge, var(--accent, #f59e0b));
+  --theme-tag-bg: var(--bg-tag, var(--chip-bg, #1c2430));
+  --theme-tag-border: var(--border-tag, var(--chip-border, #303b4d));
+  --theme-tag-text: var(--text-tag, var(--text-muted, #94a3b8));
+
+  /* ------------------------------------------------------------------------
+     8. STATUS & INTERACTION FEEDBACK
+     ------------------------------------------------------------------------ */
+  --theme-status-saved: var(--status-saved, #10b981);
+  --theme-status-saving: var(--status-saving, #fbbf24);
+  --theme-status-unsaved: var(--status-unsaved, #f87171);
+
+  /* ------------------------------------------------------------------------
+     9. SCROLLBARS
+     ------------------------------------------------------------------------ */
+  --theme-scrollbar-track: var(--scrollbar-track, var(--bg-primary, #0b0f15));
+  --theme-scrollbar-thumb: var(--scrollbar-thumb, #283344);
+  --theme-scrollbar-thumb-hover: var(--scrollbar-thumb-hover, var(--accent, #f59e0b));
+}
+
+/* Base custom scrollbar styling utilizing semantic role tokens */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--theme-scrollbar-thumb) var(--theme-scrollbar-track);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--theme-scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--theme-scrollbar-thumb);
+  border-radius: 4px;
+  border: 2px solid var(--theme-scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-scrollbar-thumb-hover);
+}
