@@ -1,7 +1,11 @@
 # Page 01 — Strategy Selection & Lore-Seeded Premise
 
 ## What This Page Does
-This is Step 1 of a 7-step forward-only adventure design workflow. On this page, the user chooses one or more writing strategy reference documents, optionally fills out creative direction preferences for a Dungeons & Dragons 5e adventure set in the Severed Valleys, and generates a premise grounded in the local lore catalog. After a premise is generated, the user can iterate on it or approve and lock Step 1 to unlock Step 2.
+This is Step 1 of a 7-step forward-only adventure design workflow. On this page, the user chooses one or more writing strategy reference documents, optionally fills out creative direction preferences for a Dungeons & Dragons 5e adventure set in the Severed Valleys, and generates a premise grounded in the local lore catalog. After a premise is generated, the user can review and iterate on it or approve and lock Step 1 to unlock Step 2.
+
+## Screenshots Included in This Folder
+- **`screenshot.png`:** Shows the initial Step 1 input state where the user checks writing strategy documents, fills in optional creative brief fields, and clicks **Generate Premise**.
+- **`screenshot-result.png`:** Shows the Step 1 review/results state displayed after a premise is generated. It presents the generated Working Title, Tone & Style, Core Premise, Stakes & Tension, 5e Adventure Goal, woven-in Severed Valleys Lore Seeds, the list of Writing Strategies copied into the job folder, and the post-generation iteration and approval controls (**Re-roll**, **Remix**, **Fine Tune**, **Reset**, and **Approve & Lock Pass 1**).
 
 ## Buttons, Controls, and Form Fields
 
