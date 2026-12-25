@@ -18,7 +18,10 @@ function formatDateYmd(iso?: string | null): string {
 }
 
 export function compileDossierMarkdown(job: FullJobState): Pass7ExportPreview {
-  const title = job.pass1.result?.workingTitle || job.meta.workingTitle || 'Untitled Adventure';
+  const title =
+    (job.meta.customTitleLocked
+      ? job.meta.workingTitle
+      : job.pass1.result?.workingTitle || job.meta.workingTitle) || 'Untitled Adventure';
   const dateStamp = formatDateYmd(job.meta.exportedAt || job.meta.updatedAt);
   const filename = `${dateStamp}_${slugifyTitle(title)}_Dossier.md`;
 

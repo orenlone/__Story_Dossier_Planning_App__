@@ -30,7 +30,7 @@ export function PassHeader({ passNumber, title, subtitle, isLocked, lockedAt }: 
         </div>
 
         {isLocked && (
-          <div className="flex items-center gap-2 px-3 py-1.5 rounded-md theme-surface text-xs font-medium text-status-saved shrink-0">
+          <div className="flex items-center gap-2 px-3 py-1.5 rounded-md theme-badge-canon text-xs font-semibold shrink-0">
             <Lock className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Approved &amp; Locked</span>
           </div>

@@ -1,5 +1,14 @@
 import { useEffect, useRef } from 'react';
 
+interface ThemeOption {
+  id: string;
+  name: string;
+  group: string;
+  icon: string;
+  mood: string;
+  swatches: string[];
+}
+
 interface ThemePickerInstance {
   setTheme: (id: string) => void;
   getTheme: () => string;
@@ -7,15 +16,26 @@ interface ThemePickerInstance {
 }
 
 interface ThemePickerModule {
+  THEMES?: ThemeOption[];
   initThemePicker: (options: {
     mountElement: HTMLElement;
     storageKey: string;
     defaultTheme: string;
+    themes?: ThemeOption[];
   }) => ThemePickerInstance | null;
 }
 
 const STORAGE_KEY = 'adventure-dossier-builder-theme';
-const DEFAULT_THEME = 'midnight';
+const DEFAULT_THEME = 'starseed';
+
+const STARSEED_THEME: ThemeOption = {
+  id: 'starseed',
+  name: 'Starseed',
+  group: 'Featured',
+  icon: '✦',
+  mood: 'Deep cosmic indigo, cobalt vaults, luminous teal & seafoam',
+  swatches: ['#10022a', '#041b5c', '#00c6bf', '#69f0c7'],
+};
 
 export function ThemePickerSlot() {
   const containerRef = useRef<HTMLDivElement | null>(null);
@@ -31,10 +51,16 @@ export function ThemePickerSlot() {
     import(/* @vite-ignore */ moduleUrl)
       .then((mod: ThemePickerModule) => {
         if (cancelled || !mountEl) return;
+        const baseThemes = Array.isArray(mod.THEMES) ? mod.THEMES : [];
+        const mergedThemes = [
+          STARSEED_THEME,
+          ...baseThemes.filter((t) => t.id !== STARSEED_THEME.id),
+        ];
         instance = mod.initThemePicker({
           mountElement: mountEl,
           storageKey: STORAGE_KEY,
           defaultTheme: DEFAULT_THEME,
+          themes: mergedThemes,
         });
       })
       .catch((err) => {

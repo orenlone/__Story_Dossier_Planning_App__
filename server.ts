@@ -78,6 +78,17 @@ app.get('/api/jobs/:jobId', (req, res) => {
   }
 });
 
+app.patch('/api/jobs/:jobId/title', (req, res) => {
+  try {
+    const title = typeof req.body?.title === 'string' ? req.body.title : '';
+    const updated = jobRepo.renameJob(req.params.jobId, title);
+    res.json(updated);
+  } catch (err) {
+    const msg = err instanceof Error ? err.message : 'Failed to rename job.';
+    res.status(msg.includes('not found') ? 404 : 400).json({ error: msg });
+  }
+});
+
 app.delete('/api/jobs/:jobId', (req, res) => {
   try {
     jobRepo.deleteJob(req.params.jobId);

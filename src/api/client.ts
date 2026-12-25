@@ -49,6 +49,12 @@ export const api = {
 
   getJob: (jobId: string) => requestJson<FullJobState>(`/api/jobs/${encodeURIComponent(jobId)}`),
 
+  renameJob: (jobId: string, title: string) =>
+    requestJson<FullJobState>(`/api/jobs/${encodeURIComponent(jobId)}/title`, {
+      method: 'PATCH',
+      body: JSON.stringify({ title }),
+    }),
+
   deleteJob: (jobId: string) =>
     requestJson<{ ok: boolean }>(`/api/jobs/${encodeURIComponent(jobId)}`, { method: 'DELETE' }),
 

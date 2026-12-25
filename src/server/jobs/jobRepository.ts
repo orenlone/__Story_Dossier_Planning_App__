@@ -134,6 +134,7 @@ export class JobRepository {
     const meta: JobMetadata = {
       jobId,
       workingTitle: 'Untitled Adventure Dossier',
+      customTitleLocked: false,
       status: 'in_progress',
       currentPass: 1,
       lockedPasses: [],
@@ -213,6 +214,44 @@ export class JobRepository {
       fs.rmSync(jobDir, { recursive: true, force: true });
     }
     this.clearActiveRequestPointerIfMatches(jobId);
+  }
+
+  renameJob(jobId: string, rawTitle: string): FullJobState {
+    const cleaned = rawTitle.replace(/\s+/g, ' ').trim();
+    if (!cleaned) {
+      throw new Error('Adventure name cannot be empty.');
+    }
+    if (cleaned.length > 120) {
+      throw new Error('Adventure name must be 120 characters or fewer.');
+    }
+
+    const state = this.getJob(jobId);
+    const jobDir = this.assertJobDir(jobId);
+    const now = new Date().toISOString();
+
+    const updatedMeta: JobMetadata = {
+      ...state.meta,
+      workingTitle: cleaned,
+      customTitleLocked: true,
+      updatedAt: now,
+    };
+
+    this.writeJson(this.assertFileInJob(jobDir, 'job.json'), updatedMeta);
+
+    // Keep ACTIVE_REQUEST.json in sync if this job has a pending handoff
+    const pointerPath = path.resolve(this.baseDir, 'ACTIVE_REQUEST.json');
+    if (fs.existsSync(pointerPath)) {
+      try {
+        const existing = JSON.parse(fs.readFileSync(pointerPath, 'utf8')) as Record<string, unknown>;
+        if (existing && existing.jobId === jobId) {
+          this.writeJson(pointerPath, { ...existing, workingTitle: cleaned });
+        }
+      } catch {
+        // Ignore malformed pointer file
+      }
+    }
+
+    return { ...state, meta: updatedMeta };
   }
 
   getJobStrategiesDir(jobId: string): string {
@@ -401,7 +440,9 @@ export class JobRepository {
 
     const updatedMeta: JobMetadata = {
       ...state.meta,
-      workingTitle: data.result?.workingTitle?.trim() || state.meta.workingTitle,
+      workingTitle: state.meta.customTitleLocked
+        ? state.meta.workingTitle
+        : data.result?.workingTitle?.trim() || state.meta.workingTitle,
       updatedAt: new Date().toISOString(),
     };
     this.writeJson(this.assertFileInJob(jobDir, 'pass_1.json'), data);
@@ -490,7 +531,7 @@ export class JobRepository {
     const updatedMeta: JobMetadata = {
       ...state.meta,
       workingTitle:
-        passNum === 1 && state.pass1.result?.workingTitle
+        !state.meta.customTitleLocked && passNum === 1 && state.pass1.result?.workingTitle
           ? state.pass1.result.workingTitle
           : state.meta.workingTitle,
       currentPass: nextPass,

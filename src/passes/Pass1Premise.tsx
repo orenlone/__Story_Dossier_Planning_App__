@@ -1,4 +1,14 @@
-import { Check, Lock, RefreshCw, RotateCcw, Shuffle, SlidersHorizontal, Sparkles } from 'lucide-react';
+import {
+  ArrowRight,
+  Check,
+  FileText,
+  Lock,
+  RefreshCw,
+  RotateCcw,
+  Shuffle,
+  SlidersHorizontal,
+  Sparkles,
+} from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import type {
   LocationOption,
@@ -120,6 +130,20 @@ export function Pass1Premise({
     );
   };
 
+  const handleSelectRecommended = () => {
+    setValidationError(null);
+    const preferred = strategies.filter((s) => {
+      const lower = `${s.filename} ${s.title}`.toLowerCase();
+      return (
+        lower.includes('c.o.d.a') ||
+        lower.includes('01_adventure_concept') ||
+        lower.includes('03_mystery_evidence')
+      );
+    });
+    const picks = (preferred.length > 0 ? preferred : strategies.slice(0, 2)).map((s) => s.filename);
+    setSelectedFiles(picks);
+  };
+
   const handleLocationChange = (locId: string) => {
     const matched = locations.find((l) => l.id === locId);
     setBrief((prev) => ({
@@ -180,43 +204,42 @@ export function Pass1Premise({
         <div className="space-y-8">
           {/* Primary Result Display */}
           <article className="p-6 sm:p-8 rounded-xl theme-hero space-y-6">
-            <div className="space-y-2">
-              <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
-                <span className="text-accent-primary font-semibold">Working Title</span>
-                <span aria-hidden="true">·</span>
-                <span>{data.result.toneAndStyle}</span>
+            <div className="space-y-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="theme-micro-label text-accent-primary mr-1">Working Title</span>
+                <span className="px-2.5 py-0.5 rounded-full text-xs theme-chip">
+                  {data.result.toneAndStyle}
+                </span>
                 {data.briefInputs.locationTitle && (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span>{data.briefInputs.locationTitle}</span>
-                  </>
+                  <span className="px-2.5 py-0.5 rounded-full text-xs theme-chip">
+                    {data.briefInputs.locationTitle}
+                  </span>
                 )}
                 {data.briefInputs.partyLevel && (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span>{data.briefInputs.partyLevel}</span>
-                  </>
+                  <span className="px-2.5 py-0.5 rounded-full text-xs theme-chip">
+                    {data.briefInputs.partyLevel}
+                  </span>
                 )}
               </div>
-              <h2 className="text-2xl sm:text-3xl font-semibold text-bright">
+              <h2 className="text-2xl sm:text-3xl font-semibold text-bright tracking-tight">
                 {data.result.workingTitle}
               </h2>
             </div>
 
             <div className="space-y-2">
-              <h3 className="text-sm font-semibold text-accent-secondary">Core Premise</h3>
+              <h3 className="theme-micro-label text-accent-primary">Core Premise</h3>
               <p className="text-base text-canvas leading-relaxed whitespace-pre-line max-w-[75ch]">
                 {data.result.corePremise}
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t theme-divider">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-5 border-t theme-divider md:divide-x md:divide-[var(--theme-divider)]">
               <div className="space-y-1.5">
-                <h3 className="text-sm font-semibold text-accent-tertiary">Stakes &amp; Tension</h3>
+                <h3 className="theme-micro-label text-accent-primary">Stakes &amp; Tension</h3>
                 <p className="text-sm text-canvas leading-relaxed">{data.result.stakesAndTension}</p>
               </div>
-              <div className="space-y-1.5">
-                <h3 className="text-sm font-semibold text-accent-quaternary">5e Adventure Goal</h3>
+              <div className="space-y-1.5 md:pl-6">
+                <h3 className="theme-micro-label text-accent-secondary">5e Adventure Goal</h3>
                 <p className="text-sm text-canvas leading-relaxed">{data.result.adventureGoal}</p>
               </div>
             </div>
@@ -232,14 +255,19 @@ export function Pass1Premise({
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {data.result.loreSeedsUsed.map((seed) => (
-                <div key={seed.id} className="p-4 rounded-lg theme-surface space-y-1.5">
-                  <div className="flex items-baseline justify-between gap-2">
-                    <span className="font-semibold text-sm text-bright">{seed.title}</span>
-                    <span className="text-xs text-muted shrink-0">
-                      {seed.recordType} · {seed.editorialStatus}
-                    </span>
+                <div key={seed.id} className="p-4 sm:p-5 rounded-xl theme-surface space-y-2">
+                  <div className="flex items-start justify-between gap-2">
+                    <span className="font-semibold text-sm text-bright leading-snug">{seed.title}</span>
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      <span className="px-2 py-0.5 rounded text-[10px] font-mono-tabular uppercase font-semibold theme-badge">
+                        {seed.recordType}
+                      </span>
+                      <span className="px-2 py-0.5 rounded text-[10px] font-mono-tabular uppercase font-semibold theme-badge-canon">
+                        {seed.editorialStatus}
+                      </span>
+                    </div>
                   </div>
-                  <div className="text-xs font-mono-tabular text-accent-tertiary truncate">{seed.id}</div>
+                  <div className="text-xs font-mono-tabular text-accent-primary truncate">{seed.id}</div>
                   <p className="text-sm text-canvas leading-relaxed">{seed.roleInPremise}</p>
                 </div>
               ))}
@@ -247,17 +275,19 @@ export function Pass1Premise({
           </div>
 
           {/* Strategies Copied to Job Folder */}
-          <div className="p-4 rounded-lg theme-surface space-y-2">
-            <div className="text-xs font-semibold text-muted">
+          <div className="p-5 rounded-xl theme-surface space-y-3">
+            <div className="theme-micro-label text-accent-primary">
               Writing Strategies Copied to Job Folder ({data.selectedStrategies.length})
             </div>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-canvas">
-              {data.selectedStrategies.map((s, idx) => (
-                <span key={s.filename} className="inline-flex items-center gap-1.5">
-                  {idx > 0 && <span className="text-muted" aria-hidden="true">·</span>}
-                  <span>{s.title}</span>
-                  <span className="font-mono-tabular text-muted">({s.copiedPath})</span>
-                </span>
+            <div className="divide-y divide-[var(--theme-divider)]">
+              {data.selectedStrategies.map((s) => (
+                <div key={s.filename} className="py-2.5 first:pt-1 last:pb-0 flex items-start gap-2.5">
+                  <FileText className="w-4 h-4 text-accent-primary shrink-0 mt-0.5" aria-hidden="true" />
+                  <div className="min-w-0">
+                    <div className="text-sm font-medium text-bright leading-snug">{s.title}</div>
+                    <div className="text-xs font-mono-tabular text-muted truncate">{s.copiedPath}</div>
+                  </div>
+                </div>
               ))}
             </div>
           </div>
@@ -296,12 +326,13 @@ export function Pass1Premise({
                   <SlidersHorizontal className="w-4 h-4" />
                   <span>Fine Tune</span>
                 </button>
+                <span className="hidden sm:inline-block h-5 w-px bg-[var(--theme-divider)] mx-1" aria-hidden="true" />
                 <button
                   type="button"
                   disabled={busy}
                   onClick={handleReset}
                   title="Clear all choices and start the form fresh"
-                  className="inline-flex items-center gap-2 px-4 py-2 text-sm rounded-md theme-btn-ghost whitespace-nowrap"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 text-sm rounded-md theme-btn-ghost whitespace-nowrap"
                 >
                   <RotateCcw className="w-4 h-4" />
                   <span>Reset</span>
@@ -316,6 +347,7 @@ export function Pass1Premise({
               >
                 <Lock className="w-4 h-4" />
                 <span>Approve &amp; Lock Pass 1</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>
           )}
@@ -340,10 +372,28 @@ export function Pass1Premise({
                   Check one or more white papers. Checked files are copied into this job folder and fed directly to the AI.
                 </p>
               </div>
-              <div className="flex items-center gap-3">
-                <span className="text-xs font-medium text-accent-primary tabular-nums">
+              <div className="flex flex-wrap items-center gap-3">
+                <span className="text-xs font-semibold text-accent-primary tabular-nums">
                   {selectedFiles.length} selected
                 </span>
+                {selectedFiles.length > 0 && (
+                  <button
+                    type="button"
+                    disabled={busy || isLocked}
+                    onClick={() => setSelectedFiles([])}
+                    className="text-xs text-muted hover:text-bright underline-offset-2 hover:underline"
+                  >
+                    Clear all
+                  </button>
+                )}
+                <button
+                  type="button"
+                  disabled={busy || isLocked}
+                  onClick={handleSelectRecommended}
+                  className="text-xs text-accent-primary hover:text-bright underline-offset-2 hover:underline"
+                >
+                  Select recommended
+                </button>
                 <input
                   type="search"
                   value={strategyFilter}
@@ -355,13 +405,13 @@ export function Pass1Premise({
               </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 max-h-[360px] overflow-y-auto pr-1">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {filteredStrategies.map((strategy) => {
                 const checked = selectedFiles.includes(strategy.filename);
                 return (
                   <label
                     key={strategy.filename}
-                    className={`flex items-start gap-3 p-3.5 rounded-lg cursor-pointer select-none ${
+                    className={`flex items-start gap-3 p-3.5 rounded-xl cursor-pointer select-none ${
                       checked ? 'theme-surface-chosen' : 'theme-surface-interactive'
                     }`}
                   >
@@ -370,14 +420,24 @@ export function Pass1Premise({
                       checked={checked}
                       disabled={busy || isLocked}
                       onChange={() => toggleStrategy(strategy.filename)}
-                      className="mt-1 h-4 w-4 shrink-0 cursor-pointer accent-current"
+                      className="sr-only"
                     />
+                    <span
+                      aria-hidden="true"
+                      className={`mt-0.5 h-4 w-4 rounded flex items-center justify-center shrink-0 border ${
+                        checked
+                          ? 'bg-[var(--theme-accent-primary)] border-[var(--theme-accent-primary)] text-[var(--theme-canvas-bg)]'
+                          : 'border-[var(--theme-field-border)] bg-[var(--theme-field-bg)]'
+                      }`}
+                    >
+                      {checked && <Check className="w-3 h-3 stroke-[3]" />}
+                    </span>
                     <div className="min-w-0 flex-1 space-y-1">
-                      <div className="flex items-baseline justify-between gap-2">
+                      <div className="flex items-start justify-between gap-2">
                         <span className="text-sm font-medium text-bright leading-snug">
                           {strategy.title}
                         </span>
-                        <span className="text-[11px] font-mono-tabular text-muted uppercase shrink-0">
+                        <span className="px-1.5 py-0.5 rounded text-[10px] font-mono-tabular uppercase shrink-0 theme-badge-format">
                           {strategy.format}
                         </span>
                       </div>
@@ -464,33 +524,33 @@ export function Pass1Premise({
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="space-y-1.5">
-                <div className="flex items-center justify-between gap-2">
-                  <label htmlFor="brief-location" className="block text-xs font-medium text-canvas">
-                    Severed Valleys Location
-                  </label>
+                <label htmlFor="brief-location" className="block text-xs font-medium text-canvas">
+                  Severed Valleys Location
+                </label>
+                <div className="flex items-center gap-2">
                   <input
                     type="search"
                     value={locationFilter}
                     onChange={(e) => setLocationFilter(e.target.value)}
                     placeholder="Filter locations..."
                     aria-label="Filter Severed Valleys locations"
-                    className="px-2 py-0.5 text-xs rounded theme-field w-36"
+                    className="px-2.5 py-2 text-xs rounded-md theme-field w-36 shrink-0"
                   />
+                  <select
+                    id="brief-location"
+                    value={brief.locationId}
+                    disabled={busy}
+                    onChange={(e) => handleLocationChange(e.target.value)}
+                    className="flex-1 min-w-0 px-3 py-2 text-sm rounded-md theme-field"
+                  >
+                    <option value="">Any location in Severed Valleys ({locations.length} indexed)</option>
+                    {filteredLocations.map((loc) => (
+                      <option key={loc.id} value={loc.id}>
+                        {loc.title} ({loc.locationKind})
+                      </option>
+                    ))}
+                  </select>
                 </div>
-                <select
-                  id="brief-location"
-                  value={brief.locationId}
-                  disabled={busy}
-                  onChange={(e) => handleLocationChange(e.target.value)}
-                  className="w-full px-3 py-2 text-sm rounded-md theme-field"
-                >
-                  <option value="">Any location in Severed Valleys ({locations.length} indexed)</option>
-                  {filteredLocations.map((loc) => (
-                    <option key={loc.id} value={loc.id}>
-                      {loc.title} ({loc.locationKind})
-                    </option>
-                  ))}
-                </select>
               </div>
 
               <div className="space-y-1.5">
@@ -549,14 +609,21 @@ export function Pass1Premise({
               )}
             </div>
 
-            <button
-              type="submit"
-              disabled={busy}
-              className="inline-flex items-center gap-2 px-5 py-2.5 text-sm rounded-md theme-btn-primary whitespace-nowrap"
-            >
-              <Sparkles className={`w-4 h-4 ${busy ? 'animate-spin' : ''}`} />
-              <span>{busy ? 'Generating Premise...' : 'Generate Premise'}</span>
-            </button>
+            <div className="flex items-center gap-3.5">
+              <span className="text-xs text-muted tabular-nums">
+                {selectedFiles.length > 0
+                  ? `${selectedFiles.length} ${selectedFiles.length === 1 ? 'strategy' : 'strategies'} selected · Ready`
+                  : 'Select at least 1 strategy'}
+              </span>
+              <button
+                type="submit"
+                disabled={busy}
+                className="inline-flex items-center gap-2 px-5 py-2.5 text-sm rounded-md theme-btn-primary whitespace-nowrap"
+              >
+                <Sparkles className={`w-4 h-4 ${busy ? 'animate-spin' : ''}`} />
+                <span>{busy ? 'Generating Premise...' : 'Generate Premise'}</span>
+              </button>
+            </div>
           </div>
         </form>
       )}

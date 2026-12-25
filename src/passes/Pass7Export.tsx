@@ -105,9 +105,12 @@ export function Pass7Export({ job, busy, onExported, onStartNewJob }: Pass7Expor
       <div className="space-y-6">
         {/* Export Action Bar */}
         <div className="p-6 rounded-xl theme-hero flex flex-wrap items-center justify-between gap-4">
-          <div className="space-y-1 min-w-0">
-            <div className="text-xs font-semibold text-accent-primary">Standardized Archival Dossier</div>
-            <div className="text-sm font-mono-tabular text-bright truncate">
+          <div className="space-y-1.5 min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="theme-micro-label text-accent-primary">Standardized Archival Dossier</span>
+              {job.meta.status === 'exported' && <span className="theme-badge-canon">Archived</span>}
+            </div>
+            <div className="text-sm font-mono-tabular font-semibold text-bright truncate">
               {preview?.filename || 'Compiling filename...'}
             </div>
             <div className="text-xs text-muted">
@@ -142,12 +145,17 @@ export function Pass7Export({ job, busy, onExported, onStartNewJob }: Pass7Expor
 
         {/* Live Verbatim Markdown Preview */}
         <div className="rounded-xl theme-surface overflow-hidden">
-          <div className="px-4 py-3 border-b theme-divider flex items-center justify-between text-xs text-muted">
-            <span className="font-semibold text-canvas">Verbatim Markdown Dossier Preview</span>
+          <div className="px-4 py-3 border-b theme-divider flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="theme-micro-label text-bright">Verbatim Markdown Dossier Preview</span>
             {preview && (
-              <span className="font-mono-tabular">
-                {preview.markdown.split(/\s+/).filter(Boolean).length} words · {preview.markdown.split('\n').length} lines
-              </span>
+              <div className="flex items-center gap-2">
+                <span className="theme-chip font-mono-tabular">
+                  {preview.markdown.split(/\s+/).filter(Boolean).length} words
+                </span>
+                <span className="theme-chip font-mono-tabular">
+                  {preview.markdown.split('\n').length} lines
+                </span>
+              </div>
             )}
           </div>
           <div className="p-5 max-h-[540px] overflow-y-auto theme-code">
@@ -163,13 +171,13 @@ export function Pass7Export({ job, busy, onExported, onStartNewJob }: Pass7Expor
 
         {/* Start New Adventure Job */}
         <div className="pt-6 border-t theme-divider flex flex-wrap items-center justify-between gap-4">
-          <p className="text-xs text-muted max-w-xl">
+          <p className="text-xs text-muted max-w-xl leading-relaxed">
             Starting a new adventure creates a fresh job folder while keeping this completed job archived in your Jobs list.
           </p>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2.5">
             {confirmNew && (
-              <span className="text-xs text-status-saving mr-1">
+              <span className="text-xs text-status-saving">
                 Not yet downloaded — click again to start a new job anyway.
               </span>
             )}

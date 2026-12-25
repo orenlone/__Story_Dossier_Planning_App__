@@ -41,13 +41,13 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
       ) : (
         <div className="space-y-8">
           {/* Opening Entry Point */}
-          <div className="p-6 rounded-xl theme-hero space-y-2.5">
-            <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
-              <span className="font-semibold text-accent-primary">Opening Entry Point</span>
-              <span aria-hidden="true">·</span>
-              <span className="text-bright font-medium">{data.result.openingEntryPoint.location}</span>
-              <span aria-hidden="true">·</span>
-              <span className="font-mono-tabular text-accent-tertiary">
+          <div className="p-6 sm:p-7 rounded-xl theme-hero space-y-3">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="theme-micro-label text-accent-primary mr-1">Opening Entry Point</span>
+              <span className="px-2.5 py-0.5 rounded-full text-xs font-medium theme-chip">
+                {data.result.openingEntryPoint.location}
+              </span>
+              <span className="px-2.5 py-0.5 rounded-full text-xs font-mono-tabular theme-badge">
                 Initial leads: {data.result.openingEntryPoint.initialNodeIds.join(', ')}
               </span>
             </div>
@@ -57,14 +57,17 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
           </div>
 
           {/* Non-Linear Connectivity Overview */}
-          <div className="p-4 rounded-lg theme-surface space-y-2">
-            <div className="text-xs font-semibold text-muted">Node Web Connectivity</div>
-            <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs">
+          <div className="p-4 sm:p-5 rounded-xl theme-surface space-y-2.5">
+            <div className="theme-micro-label text-accent-primary">Node Web Connectivity</div>
+            <div className="flex flex-wrap gap-2.5 text-xs">
               {data.result.nodes.map((node) => (
-                <div key={node.nodeId} className="inline-flex items-center gap-1.5">
+                <div
+                  key={node.nodeId}
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md theme-chip"
+                >
                   <span className="font-mono-tabular font-semibold text-accent-primary">{node.nodeId}</span>
                   <ArrowRight className="w-3 h-3 text-muted" aria-hidden="true" />
-                  <span className="font-mono-tabular text-canvas">
+                  <span className="font-mono-tabular text-bright">
                     {node.connections.length > 0
                       ? node.connections.map((c) => c.targetNodeId).join(', ')
                       : 'Convergence'}
@@ -78,35 +81,37 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
           <div className="space-y-6">
             {data.result.nodes.map((node) => (
               <article key={node.nodeId} className="p-6 rounded-xl theme-surface space-y-5">
-                <div className="flex flex-wrap items-baseline justify-between gap-2 pb-3 border-b theme-divider">
-                  <h2 className="text-lg font-semibold text-bright">
-                    <span className="font-mono-tabular text-accent-primary mr-2">{node.nodeId}</span>
-                    {node.title}
-                  </h2>
-                  <span className="text-xs font-mono-tabular text-muted">
+                <div className="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b theme-divider">
+                  <div className="flex flex-wrap items-center gap-2.5">
+                    <span className="px-2 py-0.5 rounded text-xs font-mono-tabular font-semibold theme-badge">
+                      {node.nodeId}
+                    </span>
+                    <h2 className="text-lg font-semibold text-bright">{node.title}</h2>
+                  </div>
+                  <span className="px-2.5 py-0.5 rounded-full text-xs font-mono-tabular theme-chip">
                     Links to: {node.connections.map((c) => c.targetNodeId).join(', ') || 'Reveal'}
                   </span>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                  <div className="space-y-1">
-                    <div className="text-xs font-semibold text-muted">Surface Expectation (Misunderstanding)</div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:divide-x md:divide-[var(--theme-divider)]">
+                  <div className="space-y-1.5">
+                    <div className="theme-micro-label text-muted">Surface Expectation (Misunderstanding)</div>
                     <p className="text-sm text-canvas leading-relaxed">{node.surfaceExpectation}</p>
                   </div>
-                  <div className="space-y-1">
-                    <div className="text-xs font-semibold text-accent-secondary">Hidden Truth Fragment</div>
+                  <div className="space-y-1.5 md:pl-5">
+                    <div className="theme-micro-label text-accent-secondary">Hidden Truth Fragment</div>
                     <p className="text-sm text-bright leading-relaxed">{node.hiddenTruthFragment}</p>
                   </div>
                 </div>
 
                 {node.catalogEntitiesPresent.length > 0 && (
-                  <div className="space-y-1.5 pt-3 border-t theme-divider">
-                    <div className="text-xs font-semibold text-accent-tertiary">Catalog Entities Present</div>
+                  <div className="space-y-2 pt-3.5 border-t theme-divider">
+                    <div className="theme-micro-label text-accent-primary">Catalog Entities Present</div>
                     <ul className="space-y-1.5 text-sm text-canvas">
                       {node.catalogEntitiesPresent.map((ent, idx) => (
                         <li key={`${ent.catalogId}-${idx}`} className="leading-relaxed">
                           <strong className="text-bright">{ent.name}</strong>{' '}
-                          <span className="text-xs font-mono-tabular text-muted">({ent.catalogId})</span> —{' '}
+                          <span className="text-xs font-mono-tabular text-accent-tertiary">({ent.catalogId})</span> —{' '}
                           {ent.behaviorSignal}
                         </li>
                       ))}
@@ -114,9 +119,9 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
                   </div>
                 )}
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-5 pt-3 border-t theme-divider text-sm">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-5 pt-3.5 border-t theme-divider text-sm">
                   <div className="space-y-1.5">
-                    <div className="text-xs font-semibold text-accent-primary">NPC Cues</div>
+                    <div className="theme-micro-label text-accent-primary">NPC Cues</div>
                     <ul className="space-y-1.5 list-disc list-inside text-canvas">
                       {node.discoveryChannels.npcCues.map((cue, idx) => (
                         <li key={idx} className="leading-relaxed">
@@ -127,7 +132,7 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
                   </div>
 
                   <div className="space-y-1.5">
-                    <div className="text-xs font-semibold text-accent-quaternary">Environmental Cues</div>
+                    <div className="theme-micro-label text-accent-quaternary">Environmental Cues</div>
                     <ul className="space-y-1.5 list-disc list-inside text-canvas">
                       {node.discoveryChannels.environmentalCues.map((env, idx) => (
                         <li key={idx} className="leading-relaxed">
@@ -138,7 +143,7 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
                   </div>
 
                   <div className="space-y-1.5">
-                    <div className="text-xs font-semibold text-accent-secondary">Literal Handouts</div>
+                    <div className="theme-micro-label text-accent-secondary">Literal Handouts</div>
                     <ul className="space-y-2 text-canvas">
                       {node.discoveryChannels.literalHandouts.map((h, idx) => (
                         <li key={idx} className="leading-relaxed">
@@ -150,15 +155,15 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
                 </div>
 
                 {node.connections.length > 0 && (
-                  <div className="pt-3 border-t theme-divider space-y-1 text-xs">
-                    <div className="font-semibold text-muted">Connections &amp; Leads</div>
-                    <ul className="space-y-1 text-canvas">
+                  <div className="pt-3.5 border-t theme-divider space-y-1.5 text-xs">
+                    <div className="theme-micro-label text-muted">Connections &amp; Leads</div>
+                    <ul className="space-y-1.5 text-canvas">
                       {node.connections.map((conn, idx) => (
-                        <li key={idx}>
-                          <span className="font-mono-tabular font-semibold text-accent-primary">
+                        <li key={idx} className="flex items-start gap-2">
+                          <span className="px-1.5 py-0.5 rounded font-mono-tabular font-semibold theme-badge shrink-0">
                             {conn.targetNodeId}
-                          </span>{' '}
-                          — {conn.leadOrTrigger}
+                          </span>
+                          <span className="leading-relaxed">{conn.leadOrTrigger}</span>
                         </li>
                       ))}
                     </ul>
@@ -169,21 +174,21 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
           </div>
 
           {/* Convergence & Reveal */}
-          <div className="p-6 rounded-xl theme-hero space-y-4">
-            <h2 className="text-lg font-semibold text-accent-primary">Convergence &amp; Reveal Trigger</h2>
-            <div className="space-y-2 text-sm text-canvas">
-              <p>
+          <div className="p-6 sm:p-7 rounded-xl theme-hero space-y-4">
+            <h2 className="theme-micro-label text-accent-primary">Convergence &amp; Reveal Trigger</h2>
+            <div className="space-y-2.5 text-sm sm:text-base text-canvas">
+              <p className="leading-relaxed">
                 <strong className="text-bright">Trigger Condition:</strong> {data.result.convergenceAndReveal.triggerCondition}
               </p>
-              <p>
+              <p className="leading-relaxed">
                 <strong className="text-bright">Revelation Synthesis:</strong> {data.result.convergenceAndReveal.revelationSynthesis}
               </p>
             </div>
-            <div className="space-y-1.5 pt-2 border-t theme-divider">
-              <div className="text-xs font-semibold text-accent-secondary">Decisive Party Choices</div>
-              <ul className="space-y-1 list-disc list-inside text-sm text-canvas">
+            <div className="space-y-2 pt-3 border-t theme-divider">
+              <div className="theme-micro-label text-accent-secondary">Decisive Party Choices</div>
+              <ul className="space-y-1.5 list-disc list-inside text-sm text-canvas">
                 {data.result.convergenceAndReveal.decisiveChoices.map((choice, idx) => (
-                  <li key={idx}>{choice}</li>
+                  <li key={idx} className="leading-relaxed">{choice}</li>
                 ))}
               </ul>
             </div>
@@ -209,6 +214,7 @@ export function Pass4NonlinearNodes({ data, busy, onGenerate, onLock }: Pass4Non
               >
                 <Lock className="w-4 h-4" />
                 <span>Approve &amp; Lock Pass 4</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>
           )}

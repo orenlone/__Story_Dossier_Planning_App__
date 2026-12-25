@@ -285,6 +285,7 @@ export interface PendingAgentHandoff {
 export interface JobMetadata {
   jobId: string;
   workingTitle: string;
+  customTitleLocked?: boolean;
   status: JobStatus;
   currentPass: PassNumber;
   lockedPasses: PassNumber[];

@@ -1,4 +1,4 @@
-import { CheckCircle2, FolderOpen, Lock, Menu, Plus, X } from 'lucide-react';
+import { Check, CheckCircle2, FolderOpen, Lock, Menu, Pencil, Plus, X } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { api } from './api/client';
 import { AgentHandoffPanel } from './components/AgentHandoffPanel';
@@ -50,7 +50,11 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const [jobsModalOpen, setJobsModalOpen] = useState(false);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
+  const [editingTitle, setEditingTitle] = useState(false);
+  const [titleDraft, setTitleDraft] = useState('');
+  const [savingTitle, setSavingTitle] = useState(false);
   const mainRef = useRef<HTMLElement | null>(null);
+  const titleInputRef = useRef<HTMLInputElement | null>(null);
 
   const refreshJobList = useCallback(async () => {
     const res = await api.listJobs();
@@ -61,12 +65,54 @@ export default function App() {
   const openJob = useCallback((job: FullJobState) => {
     setActiveJob(job);
     setViewedPass(job.meta.currentPass);
+    setEditingTitle(false);
+    setTitleDraft(job.meta.workingTitle);
     try {
       localStorage.setItem(LAST_JOB_KEY, job.meta.jobId);
     } catch {
       // ignore storage failure
     }
   }, []);
+
+  const startEditingTitle = () => {
+    if (!activeJob) return;
+    setTitleDraft(activeJob.meta.workingTitle);
+    setEditingTitle(true);
+    window.requestAnimationFrame(() => {
+      titleInputRef.current?.focus();
+      titleInputRef.current?.select();
+    });
+  };
+
+  const cancelEditingTitle = () => {
+    setEditingTitle(false);
+    setTitleDraft(activeJob?.meta.workingTitle ?? '');
+  };
+
+  const saveEditedTitle = async () => {
+    if (!activeJob || savingTitle) return;
+    const trimmed = titleDraft.replace(/\s+/g, ' ').trim();
+    if (!trimmed) {
+      cancelEditingTitle();
+      return;
+    }
+    if (trimmed === activeJob.meta.workingTitle && activeJob.meta.customTitleLocked) {
+      setEditingTitle(false);
+      return;
+    }
+    setSavingTitle(true);
+    setError(null);
+    try {
+      const updated = await api.renameJob(activeJob.meta.jobId, trimmed);
+      setActiveJob(updated);
+      setEditingTitle(false);
+      await refreshJobList();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to rename adventure.');
+    } finally {
+      setSavingTitle(false);
+    }
+  };
 
   const createAndOpenJob = useCallback(async () => {
     setBusy(true);
@@ -247,10 +293,75 @@ export default function App() {
           </span>
         </div>
 
-        <div className="hidden md:flex items-center gap-2 text-xs theme-header-sub min-w-0 truncate">
-          <span className="truncate font-medium">
-            {activeJob?.meta.workingTitle || 'Loading job...'}
-          </span>
+        <div className="hidden md:flex items-center gap-1.5 text-xs theme-header-sub min-w-0">
+          {activeJob && editingTitle ? (
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                void saveEditedTitle();
+              }}
+              className="flex items-center gap-1 min-w-0"
+            >
+              <input
+                ref={titleInputRef}
+                type="text"
+                value={titleDraft}
+                maxLength={120}
+                disabled={savingTitle}
+                onChange={(e) => setTitleDraft(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Escape') {
+                    e.preventDefault();
+                    cancelEditingTitle();
+                  }
+                }}
+                aria-label="Adventure name"
+                className="w-48 lg:w-64 px-2 py-1 text-xs rounded theme-field font-medium"
+              />
+              <button
+                type="submit"
+                disabled={savingTitle || !titleDraft.trim()}
+                aria-label="Save adventure name"
+                title="Save name"
+                className="p-1 rounded theme-btn-primary shrink-0"
+              >
+                <Check className="w-3.5 h-3.5" />
+              </button>
+              <button
+                type="button"
+                disabled={savingTitle}
+                onClick={cancelEditingTitle}
+                aria-label="Cancel renaming adventure"
+                title="Cancel"
+                className="p-1 rounded theme-btn-ghost shrink-0"
+              >
+                <X className="w-3.5 h-3.5" />
+              </button>
+            </form>
+          ) : (
+            <div className="flex items-center gap-1.5 min-w-0">
+              <span
+                className="truncate font-medium"
+                onDoubleClick={() => {
+                  if (activeJob) startEditingTitle();
+                }}
+                title={activeJob ? activeJob.meta.workingTitle : undefined}
+              >
+                {activeJob?.meta.workingTitle || 'Loading job...'}
+              </span>
+              {activeJob && (
+                <button
+                  type="button"
+                  onClick={startEditingTitle}
+                  aria-label="Edit adventure name"
+                  title="Rename adventure"
+                  className="p-1 rounded theme-btn-ghost shrink-0 opacity-80 hover:opacity-100"
+                >
+                  <Pencil className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
+          )}
           {activeJob && (
             <>
               <span aria-hidden="true">·</span>
@@ -298,9 +409,9 @@ export default function App() {
           }`}
         >
           <div className="space-y-5">
-            <div className="px-2 space-y-0.5">
-              <div className="text-xs font-semibold nav-primary-brand">7-Pass Pipeline</div>
-              <p className="text-xs nav-primary-sub">
+            <div className="px-2 space-y-1">
+              <div className="theme-micro-label nav-primary-brand">7-Pass Pipeline</div>
+              <p className="text-xs nav-primary-sub leading-relaxed">
                 Approve &amp; lock each gateway to unlock the next pass.
               </p>
             </div>
@@ -345,7 +456,7 @@ export default function App() {
                       ) : !unlocked ? (
                         <Lock className="w-3.5 h-3.5 nav-step-lock-icon" />
                       ) : isCurrent ? (
-                        <span className="text-[11px] font-semibold nav-step-status-label">Active</span>
+                        <span className="nav-active-badge">Active</span>
                       ) : null}
                     </span>
                   </button>

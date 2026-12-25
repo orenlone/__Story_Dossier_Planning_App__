@@ -123,15 +123,13 @@ export function Pass5SceneRouting({
       ) : (
         <div className="space-y-8">
           {/* Summary Strip */}
-          <div className="flex flex-wrap items-center justify-between gap-4 p-4 rounded-lg theme-surface text-xs">
-            <div className="flex flex-wrap items-center gap-3 tabular-nums">
-              <span className="font-semibold text-bright">{manifest.length} Scenes Routed</span>
-              <span className="text-muted" aria-hidden="true">·</span>
-              <span className="text-accent-tertiary font-medium">{f5eCount} Vanilla Foundry 5e</span>
-              <span className="text-muted" aria-hidden="true">·</span>
-              <span className="text-accent-primary font-medium">{bkCount} Agro Base Kit</span>
+          <div className="flex flex-wrap items-center justify-between gap-4 p-4 rounded-xl theme-surface text-xs">
+            <div className="flex flex-wrap items-center gap-2 tabular-nums">
+              <span className="theme-chip font-semibold text-bright">{manifest.length} Scenes Routed</span>
+              <span className="theme-badge-format text-accent-tertiary">{f5eCount} Vanilla Foundry 5e</span>
+              <span className="theme-badge text-accent-primary">{bkCount} Agro Base Kit</span>
             </div>
-            <span className="text-muted">Strict 1-engine-per-scene rule enforced</span>
+            <span className="theme-micro-label text-muted">Strict 1-Engine-Per-Scene Rule Enforced</span>
           </div>
 
           {/* Scene Routing Manifest */}
@@ -144,21 +142,22 @@ export function Pass5SceneRouting({
               );
 
               return (
-                <article key={item.nodeId} className="p-5 rounded-xl theme-surface space-y-4">
+                <article key={item.nodeId} className="p-5 sm:p-6 rounded-xl theme-surface space-y-4">
                   <div className="flex flex-wrap items-start justify-between gap-4">
-                    <div className="space-y-1 min-w-0">
-                      <div className="flex flex-wrap items-center gap-2 text-xs text-muted">
-                        <span className="font-mono-tabular font-semibold text-bright">{item.nodeId}</span>
-                        <span aria-hidden="true">·</span>
-                        <span>Archetype: {item.encounterArchetype}</span>
+                    <div className="space-y-1.5 min-w-0">
+                      <div className="flex flex-wrap items-center gap-2 text-xs">
+                        <span className="theme-badge font-mono-tabular">{item.nodeId}</span>
+                        <span className="theme-chip text-muted">
+                          <span className="font-semibold text-canvas">Archetype:</span> {item.encounterArchetype}
+                        </span>
                       </div>
                       <h2 className="text-lg font-semibold text-bright">{item.title}</h2>
                     </div>
 
                     {isLocked ? (
                       <div
-                        className={`text-xs font-semibold shrink-0 ${
-                          isBaseKit ? 'text-accent-primary' : 'text-accent-tertiary'
+                        className={`shrink-0 ${
+                          isBaseKit ? 'theme-badge' : 'theme-badge-format text-accent-tertiary'
                         }`}
                       >
                         {item.assignedEngine}
@@ -192,8 +191,8 @@ export function Pass5SceneRouting({
                   <p className="text-sm text-canvas leading-relaxed">{item.routingRationale}</p>
 
                   {/* Selected Tags for On-Demand Pass 6 Loading */}
-                  <div className="pt-3 border-t theme-divider space-y-2.5">
-                    <div className="text-xs font-semibold text-muted">
+                  <div className="pt-3.5 border-t theme-divider space-y-2.5">
+                    <div className="theme-micro-label text-muted">
                       Approved {item.assignedEngine} Capability / Recipe Tags
                     </div>
 
@@ -201,12 +200,11 @@ export function Pass5SceneRouting({
                       {item.selectedTags.map((tag) => (
                         <div
                           key={tag.tagId}
-                          className="flex items-center justify-between gap-3 py-1.5 px-3 rounded theme-code text-xs"
+                          className="flex items-center justify-between gap-3 py-2 px-3 rounded-lg theme-code text-xs"
                         >
                           <div className="min-w-0 flex flex-wrap items-center gap-2">
-                            <span className="font-mono-tabular font-semibold">{tag.tagId}</span>
-                            <span className="text-muted" aria-hidden="true">·</span>
-                            <span className="text-canvas">{tag.label}</span>
+                            <span className="theme-badge-format font-mono-tabular">{tag.tagId}</span>
+                            <span className="text-canvas font-medium">{tag.label}</span>
                           </div>
                           {!isLocked && item.selectedTags.length > 1 && (
                             <button
@@ -257,8 +255,8 @@ export function Pass5SceneRouting({
           </div>
 
           {/* Handoff & Chapter Flow */}
-          <div className="p-6 rounded-xl theme-hero space-y-2">
-            <h2 className="text-base font-semibold text-accent-primary">Handoff &amp; Chapter Flow Summary</h2>
+          <div className="p-6 rounded-xl theme-hero space-y-2.5">
+            <h2 className="theme-micro-label text-accent-primary">Handoff &amp; Chapter Flow Summary</h2>
             <p className="text-sm text-canvas leading-relaxed whitespace-pre-line">{handoff}</p>
           </div>
 
@@ -281,7 +279,7 @@ export function Pass5SceneRouting({
                 className="inline-flex items-center gap-2 px-5 py-2.5 text-sm rounded-md theme-btn-success whitespace-nowrap"
               >
                 <Lock className="w-4 h-4" />
-                <span>Approve &amp; Lock Pass 5</span>
+                <span>Approve &amp; Lock Pass 5 -&gt;</span>
               </button>
             </div>
           )}

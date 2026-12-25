@@ -493,3 +493,48 @@ test('Agent handoff mode deactivates Gemini by default, writes prompt package, a
     fs.rmSync(tmpJobsDir, { recursive: true, force: true });
   }
 });
+
+test('JobRepository.renameJob permanently overrides workingTitle across Pass 1 and Pass 7 export', () => {
+  const tmpJobsDir = fs.mkdtempSync(path.join(os.tmpdir(), 'agro-rename-test-'));
+  try {
+    const repo = new JobRepository(tmpJobsDir);
+    const created = repo.createJob();
+    assert.equal(created.meta.workingTitle, 'Untitled Adventure Dossier');
+
+    assert.throws(() => repo.renameJob(created.meta.jobId, '   '));
+
+    const renamed = repo.renameJob(created.meta.jobId, '  The Sunken Watchtower  ');
+    assert.equal(renamed.meta.workingTitle, 'The Sunken Watchtower');
+    assert.equal(renamed.meta.customTitleLocked, true);
+
+    // Persisted on disk across reloads
+    const reloaded = repo.getJob(created.meta.jobId);
+    assert.equal(reloaded.meta.workingTitle, 'The Sunken Watchtower');
+    assert.equal(reloaded.meta.customTitleLocked, true);
+
+    // Saving & locking Pass 1 with a different AI workingTitle must NOT overwrite the human-chosen name
+    repo.savePass1Draft(created.meta.jobId, {
+      status: 'draft',
+      lockedAt: null,
+      selectedStrategies: [],
+      briefInputs: createEmptyBriefInputs(),
+      result: {
+        workingTitle: 'AI Suggested Title',
+        toneAndStyle: 'Mystery',
+        loreSeedsUsed: [],
+        corePremise: 'Premise',
+        stakesAndTension: 'Stakes',
+        adventureGoal: 'Goal',
+      },
+    });
+    const afterLock = repo.lockPass(created.meta.jobId, 1);
+    assert.equal(afterLock.meta.workingTitle, 'The Sunken Watchtower');
+    assert.equal(afterLock.meta.customTitleLocked, true);
+
+    const compiled = compileDossierMarkdown(afterLock);
+    assert.match(compiled.filename, /^\d{4}-\d{2}-\d{2}_the_sunken_watchtower_Dossier\.md$/);
+    assert.ok(compiled.markdown.startsWith('# The Sunken Watchtower\n'));
+  } finally {
+    fs.rmSync(tmpJobsDir, { recursive: true, force: true });
+  }
+});

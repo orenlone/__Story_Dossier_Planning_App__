@@ -1,4 +1,4 @@
-import { Lock, RefreshCw, Sparkles } from 'lucide-react';
+import { ArrowRight, Lock, RefreshCw, Sparkles } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import type { OpeningCandidate, Pass3Data } from '../shared/types';
 import { PassHeader } from '../components/PassHeader';
@@ -40,27 +40,27 @@ export function Pass3FlawedOpenings({ data, busy, onGenerate, onLock }: Pass3Fla
       />
 
       {isLocked && data.selectedOpening ? (
-        <article className="p-6 sm:p-8 rounded-xl theme-hero space-y-5">
-          <div className="space-y-1">
-            <div className="text-xs font-semibold text-accent-primary">Locked Opening Angle</div>
-            <h2 className="text-2xl font-semibold text-bright">{data.selectedOpening.angleType}</h2>
+        <article className="p-6 sm:p-8 rounded-xl theme-hero space-y-6">
+          <div className="space-y-2">
+            <div className="theme-micro-label text-accent-primary">Locked Opening Angle</div>
+            <h2 className="text-2xl sm:text-3xl font-semibold text-bright">{data.selectedOpening.angleType}</h2>
           </div>
           <div className="space-y-2">
-            <h3 className="text-sm font-semibold text-accent-secondary">Surface Premise (What the Party Believes)</h3>
+            <h3 className="theme-micro-label text-accent-secondary">Surface Premise (What the Party Believes)</h3>
             <p className="text-base text-canvas leading-relaxed">{data.selectedOpening.surfacePremise}</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4 border-t theme-divider">
-            <div className="space-y-1">
-              <h3 className="text-xs font-semibold text-accent-tertiary">Party Hook</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-5 border-t theme-divider md:divide-x md:divide-[var(--theme-divider)]">
+            <div className="space-y-1.5">
+              <h3 className="theme-micro-label text-accent-primary">Party Hook</h3>
               <p className="text-sm text-canvas leading-relaxed">{data.selectedOpening.partyHook}</p>
             </div>
-            <div className="space-y-1">
-              <h3 className="text-xs font-semibold text-accent-quaternary">Apparent Goal</h3>
+            <div className="space-y-1.5 md:pl-6">
+              <h3 className="theme-micro-label text-accent-secondary">Apparent Goal</h3>
               <p className="text-sm text-canvas leading-relaxed">{data.selectedOpening.apparentGoal}</p>
             </div>
           </div>
-          <div className="pt-4 border-t theme-divider space-y-1">
-            <h3 className="text-xs font-semibold text-muted">Reveal Alignment</h3>
+          <div className="pt-4 border-t theme-divider space-y-1.5">
+            <h3 className="theme-micro-label text-accent-tertiary">Reveal Alignment</h3>
             <p className="text-sm text-canvas leading-relaxed">{data.selectedOpening.revealAlignment}</p>
           </div>
         </article>
@@ -83,44 +83,73 @@ export function Pass3FlawedOpenings({ data, busy, onGenerate, onLock }: Pass3Fla
       ) : (
         <div className="space-y-8">
           <fieldset className="space-y-4">
-            <legend className="text-sm font-semibold text-bright mb-2">
-              Select One Flawed Opening Premise ({data.candidates.length} candidates)
-            </legend>
+            <div className="flex items-center justify-between">
+              <legend className="text-sm font-semibold text-bright">
+                Select One Flawed Opening Premise
+              </legend>
+              <span className="px-2.5 py-0.5 rounded-full text-xs tabular-nums theme-chip">
+                {data.candidates.length} candidates
+              </span>
+            </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {data.candidates.map((cand) => {
+              {data.candidates.map((cand, idx) => {
                 const chosen = cand.id === selectedId;
                 return (
                   <label
                     key={cand.id}
-                    className={`block p-5 rounded-xl cursor-pointer space-y-3 ${
+                    className={`block p-5 rounded-xl cursor-pointer space-y-3.5 ${
                       chosen ? 'theme-surface-chosen' : 'theme-surface-interactive'
                     }`}
                   >
+                    <input
+                      type="radio"
+                      name="pass3-candidate"
+                      value={cand.id}
+                      checked={chosen}
+                      disabled={busy}
+                      onChange={() => handleSelectCandidate(cand)}
+                      className="sr-only"
+                    />
                     <div className="flex items-start gap-3">
-                      <input
-                        type="radio"
-                        name="pass3-candidate"
-                        value={cand.id}
-                        checked={chosen}
-                        disabled={busy}
-                        onChange={() => handleSelectCandidate(cand)}
-                        className="mt-1 h-4 w-4 shrink-0 cursor-pointer accent-current"
-                      />
-                      <div className="space-y-1 min-w-0">
-                        <div className="text-sm font-semibold text-bright">{cand.angleType}</div>
+                      <span
+                        aria-hidden="true"
+                        className={`mt-1 h-4 w-4 rounded-full border flex items-center justify-center shrink-0 ${
+                          chosen
+                            ? 'border-[var(--theme-accent-primary)]'
+                            : 'border-[var(--theme-field-border)]'
+                        }`}
+                      >
+                        {chosen && (
+                          <span className="h-2 w-2 rounded-full bg-[var(--theme-accent-primary)]" />
+                        )}
+                      </span>
+                      <div className="space-y-1.5 min-w-0 flex-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <div className="text-sm font-semibold text-bright">{cand.angleType}</div>
+                          <span
+                            className={`px-2 py-0.5 rounded text-[10px] font-mono-tabular uppercase font-semibold shrink-0 ${
+                              chosen ? 'theme-badge-canon' : 'theme-badge-format'
+                            }`}
+                          >
+                            {chosen ? 'Selected' : `Option 0${idx + 1}`}
+                          </span>
+                        </div>
                         <p className="text-sm text-canvas leading-relaxed">{cand.surfacePremise}</p>
                       </div>
                     </div>
 
-                    <div className="pl-7 space-y-2 pt-2 border-t theme-divider text-xs">
-                      <p className="text-canvas">
-                        <strong className="text-accent-tertiary">Hook:</strong> {cand.partyHook}
+                    <div className="pl-7 space-y-2 pt-3 border-t theme-divider text-xs">
+                      <p className="text-canvas leading-relaxed">
+                        <strong className="theme-micro-label text-accent-primary mr-1.5">Hook:</strong>
+                        {cand.partyHook}
                       </p>
-                      <p className="text-canvas">
-                        <strong className="text-accent-quaternary">Apparent Goal:</strong> {cand.apparentGoal}
+                      <p className="text-canvas leading-relaxed">
+                        <strong className="theme-micro-label text-accent-secondary mr-1.5">Apparent Goal:</strong>
+                        {cand.apparentGoal}
                       </p>
-                      <p className="text-muted">
-                        <strong className="text-canvas">Reveal Alignment:</strong> {cand.revealAlignment}
+                      <p className="text-muted leading-relaxed">
+                        <strong className="theme-micro-label text-canvas mr-1.5">Reveal Alignment:</strong>
+                        {cand.revealAlignment}
                       </p>
                     </div>
                   </label>
@@ -131,18 +160,23 @@ export function Pass3FlawedOpenings({ data, busy, onGenerate, onLock }: Pass3Fla
 
           {/* Optional Pre-Lock Tweaks on Chosen Opening */}
           {draftEdit && (
-            <div className="p-5 rounded-xl theme-surface space-y-4">
-              <div>
-                <h3 className="text-sm font-semibold text-bright">
-                  Optional Tweak Before Locking ({draftEdit.angleType})
-                </h3>
-                <p className="text-xs text-muted mt-0.5">
-                  Adjust wording if desired before locking Pass 3 into the job folder.
-                </p>
+            <div className="p-5 sm:p-6 rounded-xl theme-surface space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h3 className="text-sm font-semibold text-bright">
+                    Optional Tweak Before Locking
+                  </h3>
+                  <p className="text-xs text-muted mt-0.5">
+                    Adjust wording if desired before locking Pass 3 into the job folder.
+                  </p>
+                </div>
+                <span className="px-2.5 py-0.5 rounded-full text-xs theme-chip">
+                  {draftEdit.angleType}
+                </span>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-1">
-                  <label htmlFor="p3-surface" className="text-xs font-medium text-canvas">
+                <div className="space-y-1.5">
+                  <label htmlFor="p3-surface" className="block text-xs font-medium text-canvas">
                     Surface Premise
                   </label>
                   <textarea
@@ -153,8 +187,8 @@ export function Pass3FlawedOpenings({ data, busy, onGenerate, onLock }: Pass3Fla
                     className="w-full px-3 py-2 text-sm rounded-md theme-field"
                   />
                 </div>
-                <div className="space-y-1">
-                  <label htmlFor="p3-hook" className="text-xs font-medium text-canvas">
+                <div className="space-y-1.5">
+                  <label htmlFor="p3-hook" className="block text-xs font-medium text-canvas">
                     Party Hook &amp; Apparent Goal
                   </label>
                   <textarea
@@ -188,6 +222,7 @@ export function Pass3FlawedOpenings({ data, busy, onGenerate, onLock }: Pass3Fla
             >
               <Lock className="w-4 h-4" />
               <span>Approve &amp; Lock Pass 3</span>
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </button>
           </div>
         </div>

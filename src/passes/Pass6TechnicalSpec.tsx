@@ -44,26 +44,31 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
         <div className="space-y-8">
           {/* On-Demand Loaded Recipes Disclosure */}
           {data.loadedRecipeRefs.length > 0 && (
-            <div className="rounded-lg theme-surface overflow-hidden">
+            <div className="rounded-xl theme-surface overflow-hidden">
               <button
                 type="button"
                 onClick={() => setShowLoadedRecipes((v) => !v)}
                 aria-expanded={showLoadedRecipes}
-                className="w-full px-4 py-3 flex items-center justify-between text-left text-xs font-medium text-canvas"
+                className="w-full px-4 py-3 flex items-center justify-between gap-3 text-left"
               >
-                <span className="tabular-nums">
-                  On-Demand Technical Docs Loaded ({data.loadedRecipeRefs.length} approved references)
-                </span>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="theme-micro-label text-accent-primary">On-Demand Technical Docs Loaded</span>
+                  <span className="theme-chip font-mono-tabular">
+                    {data.loadedRecipeRefs.length} approved references
+                  </span>
+                </div>
                 {showLoadedRecipes ? (
-                  <ChevronUp className="w-4 h-4 text-muted" />
+                  <ChevronUp className="w-4 h-4 text-muted shrink-0" />
                 ) : (
-                  <ChevronDown className="w-4 h-4 text-muted" />
+                  <ChevronDown className="w-4 h-4 text-muted shrink-0" />
                 )}
               </button>
               {showLoadedRecipes && (
-                <div className="px-4 pb-4 pt-2 border-t theme-divider flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-mono-tabular text-muted">
+                <div className="px-4 pb-4 pt-3 border-t theme-divider flex flex-wrap gap-2 text-xs font-mono-tabular">
                   {data.loadedRecipeRefs.map((ref) => (
-                    <span key={ref}>{ref}</span>
+                    <span key={ref} className="theme-badge-format">
+                      {ref}
+                    </span>
                   ))}
                 </div>
               )}
@@ -76,23 +81,26 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
               const isBaseKit = spec.assignedEngine === 'Agro Base Kit';
               return (
                 <article key={spec.nodeId} className="p-6 rounded-xl theme-surface space-y-5">
-                  <div className="flex flex-wrap items-baseline justify-between gap-3 pb-3 border-b theme-divider">
-                    <div>
+                  <div className="flex flex-wrap items-start justify-between gap-3 pb-4 border-b theme-divider">
+                    <div className="space-y-1.5">
                       <div className="flex flex-wrap items-center gap-2 text-xs">
-                        <span className="font-mono-tabular font-semibold text-bright">{spec.nodeId}</span>
-                        <span className="text-muted" aria-hidden="true">·</span>
+                        <span className="theme-badge font-mono-tabular">{spec.nodeId}</span>
                         <span
-                          className={`font-semibold ${
-                            isBaseKit ? 'text-accent-primary' : 'text-accent-tertiary'
-                          }`}
+                          className={
+                            isBaseKit ? 'theme-badge-canon' : 'theme-badge-format text-accent-tertiary'
+                          }
                         >
                           {spec.assignedEngine}
                         </span>
                       </div>
-                      <h2 className="text-xl font-semibold text-bright mt-0.5">{spec.title}</h2>
+                      <h2 className="text-xl font-semibold text-bright">{spec.title}</h2>
                     </div>
-                    <div className="text-xs font-mono-tabular text-muted">
-                      {spec.appliedTags.join(' · ')}
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {spec.appliedTags.map((tag) => (
+                        <span key={tag} className="theme-chip font-mono-tabular">
+                          {tag}
+                        </span>
+                      ))}
                     </div>
                   </div>
 
@@ -104,21 +112,21 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                       </blockquote>
 
                       <div className="space-y-1.5">
-                        <h3 className="text-xs font-semibold text-accent-secondary">The Situation</h3>
+                        <h3 className="theme-micro-label text-accent-secondary">The Situation</h3>
                         <p className="text-sm text-canvas leading-relaxed">{spec.foundry5eSpec.situation}</p>
                       </div>
 
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                        <div className="space-y-1.5">
-                          <h3 className="text-xs font-semibold text-accent-primary">Dialogue &amp; Inquiry Beats</h3>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-0 md:divide-x theme-divider">
+                        <div className="space-y-1.5 md:pr-6">
+                          <h3 className="theme-micro-label text-accent-primary">Dialogue &amp; Inquiry Beats</h3>
                           <ul className="space-y-1.5 list-disc list-inside text-sm text-canvas">
                             {spec.foundry5eSpec.dialogueAndInquiryBeats.map((b, i) => (
                               <li key={i}>{b}</li>
                             ))}
                           </ul>
                         </div>
-                        <div className="space-y-1.5">
-                          <h3 className="text-xs font-semibold text-accent-tertiary">Skill Checks &amp; Hazards</h3>
+                        <div className="space-y-1.5 md:pl-6">
+                          <h3 className="theme-micro-label text-accent-tertiary">Skill Checks &amp; Hazards</h3>
                           <ul className="space-y-1.5 list-disc list-inside text-sm text-canvas">
                             {spec.foundry5eSpec.skillChecksAndHazards.map((h, i) => (
                               <li key={i}>{h}</li>
@@ -129,8 +137,8 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
 
                       {spec.foundry5eSpec.handoutDelivery.length > 0 && (
                         <div className="space-y-1.5">
-                          <h3 className="text-xs font-semibold text-accent-quaternary">Handout Delivery</h3>
-                          <ul className="space-y-1 list-disc list-inside text-sm text-canvas">
+                          <h3 className="theme-micro-label text-accent-quaternary">Handout Delivery</h3>
+                          <ul className="space-y-1.5 list-disc list-inside text-sm text-canvas">
                             {spec.foundry5eSpec.handoutDelivery.map((h, i) => (
                               <li key={i}>{h}</li>
                             ))}
@@ -139,24 +147,24 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                       )}
 
                       {spec.foundry5eSpec.tacticalCombatSetup && (
-                        <div className="p-4 rounded-lg theme-code space-y-1">
-                          <h3 className="text-xs font-semibold text-accent-primary">Tactical 5e Combat Setup</h3>
+                        <div className="p-4 rounded-lg theme-code space-y-1.5">
+                          <h3 className="theme-micro-label text-accent-primary">Tactical 5e Combat Setup</h3>
                           <p className="text-sm text-canvas leading-relaxed">
                             {spec.foundry5eSpec.tacticalCombatSetup}
                           </p>
                         </div>
                       )}
 
-                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-3 border-t theme-divider text-sm">
-                        <div>
-                          <span className="text-xs font-semibold text-status-saved block mb-1">Success</span>
-                          <p className="text-canvas">{spec.foundry5eSpec.outcomes.success}</p>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-0 md:divide-x pt-4 border-t theme-divider text-sm">
+                        <div className="md:pr-6">
+                          <span className="theme-micro-label text-status-saved block mb-1">Success</span>
+                          <p className="text-canvas leading-relaxed">{spec.foundry5eSpec.outcomes.success}</p>
                         </div>
-                        <div>
-                          <span className="text-xs font-semibold text-status-saving block mb-1">
+                        <div className="md:pl-6">
+                          <span className="theme-micro-label text-status-saving block mb-1">
                             Failure / Escalation
                           </span>
-                          <p className="text-canvas">{spec.foundry5eSpec.outcomes.failure}</p>
+                          <p className="text-canvas leading-relaxed">{spec.foundry5eSpec.outcomes.failure}</p>
                         </div>
                       </div>
                     </div>
@@ -165,8 +173,8 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                   {/* 5-Point Agro Base Kit Spec Layout */}
                   {spec.assignedEngine === 'Agro Base Kit' && spec.baseKitSpec && (
                     <div className="space-y-5">
-                      <div className="space-y-1">
-                        <h3 className="text-xs font-semibold text-accent-primary">
+                      <div className="space-y-1.5">
+                        <h3 className="theme-micro-label text-accent-primary">
                           1. Scene Role &amp; Reveal Fragment
                         </h3>
                         <p className="text-sm text-canvas leading-relaxed">
@@ -174,15 +182,19 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                         </p>
                       </div>
 
-                      <div className="space-y-2 pt-3 border-t theme-divider">
-                        <h3 className="text-xs font-semibold text-accent-secondary">
+                      <div className="space-y-2.5 pt-4 border-t theme-divider">
+                        <h3 className="theme-micro-label text-accent-secondary">
                           2. Connected Areas &amp; Environmental Cues
                         </h3>
-                        <p className="text-sm text-bright">
-                          <strong>Areas:</strong> {spec.baseKitSpec.connectedAreasAndEnvCues.areas.join(' · ')}
-                        </p>
-                        <p className="text-sm text-canvas">
-                          <strong>Atmosphere &amp; Audio/VFX:</strong>{' '}
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {spec.baseKitSpec.connectedAreasAndEnvCues.areas.map((area) => (
+                            <span key={area} className="theme-chip text-bright">
+                              {area}
+                            </span>
+                          ))}
+                        </div>
+                        <p className="text-sm text-canvas leading-relaxed">
+                          <strong className="text-bright">Atmosphere &amp; Audio/VFX:</strong>{' '}
                           {spec.baseKitSpec.connectedAreasAndEnvCues.atmosphereAndAudioVfx}
                         </p>
                         <ul className="space-y-1 list-disc list-inside text-sm text-canvas">
@@ -192,8 +204,8 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                         </ul>
                       </div>
 
-                      <div className="space-y-2 pt-3 border-t theme-divider">
-                        <h3 className="text-xs font-semibold text-accent-tertiary">
+                      <div className="space-y-2.5 pt-4 border-t theme-divider">
+                        <h3 className="theme-micro-label text-accent-tertiary">
                           3. World Catalog NPCs &amp; Physical Roles
                         </h3>
                         <ul className="space-y-2 text-sm text-canvas">
@@ -206,11 +218,11 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                         </ul>
                       </div>
 
-                      <div className="space-y-2 pt-3 border-t theme-divider">
-                        <h3 className="text-xs font-semibold text-accent-quaternary">
+                      <div className="space-y-2.5 pt-4 border-t theme-divider">
+                        <h3 className="theme-micro-label text-accent-quaternary">
                           4. Objectives, Handouts &amp; Hidden Discovery
                         </h3>
-                        <p className="text-sm text-canvas">
+                        <p className="text-sm text-canvas leading-relaxed">
                           <strong className="text-bright">Primary Goal:</strong>{' '}
                           {spec.baseKitSpec.objectivesHandoutsAndHiddenDiscovery.primaryGoal}
                         </p>
@@ -219,28 +231,28 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                             <li key={i}>{h}</li>
                           ))}
                         </ul>
-                        <p className="text-sm text-canvas">
+                        <p className="text-sm text-canvas leading-relaxed">
                           <strong className="text-bright">Flanking / Secret Door Discovery:</strong>{' '}
                           {spec.baseKitSpec.objectivesHandoutsAndHiddenDiscovery.flankingOrSecretDiscovery}
                         </p>
                       </div>
 
-                      <div className="space-y-2 pt-3 border-t theme-divider">
-                        <h3 className="text-xs font-semibold text-accent-primary">5. Outcomes Back to 5e</h3>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
-                          <div>
-                            <span className="text-xs font-semibold text-status-saved block mb-1">Clean Success</span>
-                            <p className="text-canvas">{spec.baseKitSpec.outcomesBackTo5e.cleanSuccess}</p>
+                      <div className="space-y-2.5 pt-4 border-t theme-divider">
+                        <h3 className="theme-micro-label text-accent-primary">5. Outcomes Back to 5e</h3>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-0 md:divide-x theme-divider text-sm">
+                          <div className="md:pr-5">
+                            <span className="theme-micro-label text-status-saved block mb-1">Clean Success</span>
+                            <p className="text-canvas leading-relaxed">{spec.baseKitSpec.outcomesBackTo5e.cleanSuccess}</p>
                           </div>
-                          <div>
-                            <span className="text-xs font-semibold text-status-saving block mb-1">Messy Success</span>
-                            <p className="text-canvas">{spec.baseKitSpec.outcomesBackTo5e.messySuccess}</p>
+                          <div className="md:px-5">
+                            <span className="theme-micro-label text-status-saving block mb-1">Messy Success</span>
+                            <p className="text-canvas leading-relaxed">{spec.baseKitSpec.outcomesBackTo5e.messySuccess}</p>
                           </div>
-                          <div>
-                            <span className="text-xs font-semibold text-status-unsaved block mb-1">
+                          <div className="md:pl-5">
+                            <span className="theme-micro-label text-status-unsaved block mb-1">
                               Caught / Retreat
                             </span>
-                            <p className="text-canvas">{spec.baseKitSpec.outcomesBackTo5e.caughtOrRetreat}</p>
+                            <p className="text-canvas leading-relaxed">{spec.baseKitSpec.outcomesBackTo5e.caughtOrRetreat}</p>
                           </div>
                         </div>
                       </div>
@@ -248,13 +260,13 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                   )}
 
                   {/* Clean Chapter Handoff Footer */}
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4 border-t theme-divider text-xs">
-                    <div>
-                      <span className="font-semibold text-muted block mb-0.5">Entry State</span>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-0 md:divide-x pt-4 border-t theme-divider text-xs">
+                    <div className="md:pr-6">
+                      <span className="theme-micro-label text-muted block mb-1">Entry State</span>
                       <p className="text-canvas leading-relaxed">{spec.entryState}</p>
                     </div>
-                    <div>
-                      <span className="font-semibold text-muted block mb-0.5">Exit Handoff State</span>
+                    <div className="md:pl-6">
+                      <span className="theme-micro-label text-muted block mb-1">Exit Handoff State</span>
                       <p className="text-canvas leading-relaxed">{spec.exitHandoffState}</p>
                     </div>
                   </div>
@@ -282,7 +294,7 @@ export function Pass6TechnicalSpec({ data, busy, onGenerate, onLock }: Pass6Tech
                 className="inline-flex items-center gap-2 px-5 py-2.5 text-sm rounded-md theme-btn-success whitespace-nowrap"
               >
                 <Lock className="w-4 h-4" />
-                <span>Approve &amp; Lock Pass 6</span>
+                <span>Approve &amp; Lock Pass 6 -&gt;</span>
               </button>
             </div>
           )}
